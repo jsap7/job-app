@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { JOBS, COMPANIES, APPLICATIONS, ARCHIVED } from "@/lib/data";
+import { initials } from "@/lib/profile-shape";
 
 // ---------- small inline icons (16px, stroked) ----------
 const Icon = ({ d, fill }) => (
@@ -19,7 +20,7 @@ const IconArchive = () => <Icon d="M2 4h12v3H2V4zM3 7v6h10V7M6.5 9.5h3" />;
 const IconSearch = () => <Icon d="M7 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM10.5 10.5l3 3" />;
 const IconImport = () => <Icon d="M8 2.5v7M5 6.5L8 9.5l3-3M3 11.5v1a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1" />;
 
-export function Sidebar({ page, setPage }) {
+export function Sidebar({ page, setPage, profile }) {
   const primary = [
     { id: "jobs", label: "Jobs", Icon: IconJobs, count: JOBS.length, dot: true },
     { id: "companies", label: "Companies", Icon: IconCo, count: COMPANIES.length },
@@ -82,10 +83,10 @@ export function Sidebar({ page, setPage }) {
 
       <div className="sb-foot">
         <div className="sb-user">
-          <div className="sb-avatar">MH</div>
+          <div className="sb-avatar">{initials(profile?.name)}</div>
           <div>
-            <div className="sb-user-name">Mara Holloway</div>
-            <div className="sb-user-email">mara@hey.com</div>
+            <div className="sb-user-name">{profile?.name || "Your profile"}</div>
+            <div className="sb-user-email">{profile?.title || "Import a résumé"}</div>
           </div>
         </div>
       </div>

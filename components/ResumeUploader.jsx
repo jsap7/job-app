@@ -1,13 +1,15 @@
 "use client";
 
 import { useState, useRef, useCallback } from "react";
+import Link from "next/link";
 import { extractPdfText } from "@/lib/pdf";
-
-const SENIORITY = ["junior", "mid", "senior"];
-
-const EMPTY_EXPERIENCE = { company: "", role: "", duration: "", highlights: [] };
-const EMPTY_PROJECT = { name: "", description: "", tech: [] };
-const EMPTY_EDUCATION = { school: "", degree: "", year: "" };
+import {
+  SENIORITY,
+  EMPTY_EXPERIENCE,
+  EMPTY_PROJECT,
+  EMPTY_EDUCATION,
+  normalizeProfile,
+} from "@/lib/profile-shape";
 
 // ---------- small editable primitives ----------
 
@@ -150,12 +152,22 @@ export function ResumeUploader() {
     setSaved(false);
   };
 
-  const save = () => {
+  const save = async () => {
+    setError("");
     try {
-      localStorage.setItem("ply.profile", JSON.stringify(profile));
+      const res = await fetch("/api/profile", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(profile),
+      });
+      if (!res.ok) {
+        const json = await res.json().catch(() => ({}));
+        setError(json?.error || "Failed to save profile.");
+        return;
+      }
       setSaved(true);
     } catch {
-      setSaved(true);
+      setError("Failed to save profile.");
     }
   };
 
@@ -228,11 +240,14 @@ export function ResumeUploader() {
           <h1 className="page-title">Review your profile</h1>
           <p className="page-sub mono">parsed from {fileName} · every field is editable</p>
         </div>
-        <div style={{ marginLeft: "auto", display: "flex", gap: 8 }}>
+        <div style={{ marginLeft: "auto", display: "flex", gap: 8, alignItems: "center" }}>
+          {saved && <Link href="/#profile" className="rz-add-link">View profile →</Link>}
           <button className="tb-btn" onClick={reset}>Start over</button>
           <button className="tb-btn primary" onClick={save}>{saved ? "Saved ✓" : "Save profile"}</button>
         </div>
       </div>
+
+      {error && <div className="rz-error" style={{ marginBottom: 16 }}>{error}</div>}
 
       {/* Header / identity */}
       <div className="aside-card rz-card">
@@ -337,35 +352,4 @@ function Section({ title, count, action, children }) {
       {children}
     </section>
   );
-}
-
-// Defensive: ensure every field/shape exists so the editor never hits undefined.
-function normalizeProfile(raw) {
-  const r = raw || {};
-  const arr = (v) => (Array.isArray(v) ? v : []);
-  const str = (v) => (typeof v === "string" ? v : "");
-  return {
-    name: str(r.name),
-    title: str(r.title),
-    summary: str(r.summary),
-    seniority: SENIORITY.includes(r.seniority) ? r.seniority : "mid",
-    skills: arr(r.skills).map(str),
-    domains: arr(r.domains).map(str),
-    experience: arr(r.experience).map((e) => ({
-      company: str(e?.company),
-      role: str(e?.role),
-      duration: str(e?.duration),
-      highlights: arr(e?.highlights).map(str),
-    })),
-    projects: arr(r.projects).map((pr) => ({
-      name: str(pr?.name),
-      description: str(pr?.description),
-      tech: arr(pr?.tech).map(str),
-    })),
-    education: arr(r.education).map((ed) => ({
-      school: str(ed?.school),
-      degree: str(ed?.degree),
-      year: str(ed?.year),
-    })),
-  };
 }
