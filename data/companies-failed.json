@@ -1,0 +1,1374 @@
+[
+  {
+    "name": "OpenAI",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "size"
+    ],
+    "wikidataId": "Q124605186",
+    "wikidataLabel": "OpenAI"
+  },
+  {
+    "name": "xAI",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q120599684",
+    "wikidataLabel": "SpaceXAI"
+  },
+  {
+    "name": "Mistral",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q2981505",
+    "wikidataLabel": "Mistral"
+  },
+  {
+    "name": "Cohere",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q110363143",
+    "wikidataLabel": "Cohere"
+  },
+  {
+    "name": "ElevenLabs",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded"
+    ],
+    "wikidataId": "Q116798355",
+    "wikidataLabel": "ElevenLabs"
+  },
+  {
+    "name": "Runway",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q123367593",
+    "wikidataLabel": "Runway"
+  },
+  {
+    "name": "Cursor",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q131980386",
+    "wikidataLabel": "Cursor"
+  },
+  {
+    "name": "Cognition",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q2200417",
+    "wikidataLabel": "cognition"
+  },
+  {
+    "name": "Harvey",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q19767733",
+    "wikidataLabel": "Harvey"
+  },
+  {
+    "name": "Glean",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q19824680",
+    "wikidataLabel": "Glean"
+  },
+  {
+    "name": "Hebbia",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q135708791",
+    "wikidataLabel": "Hebbia"
+  },
+  {
+    "name": "Vercel",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q56069184",
+    "wikidataLabel": "Vercel Inc."
+  },
+  {
+    "name": "Supabase",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q136776342",
+    "wikidataLabel": "Supabase"
+  },
+  {
+    "name": "Linear",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q735603",
+    "wikidataLabel": "Lincoln Near-Earth Asteroid Research"
+  },
+  {
+    "name": "Figma",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q138548226",
+    "wikidataLabel": "Figma Inc"
+  },
+  {
+    "name": "Retool",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q2478616",
+    "wikidataLabel": "retooling"
+  },
+  {
+    "name": "Postman",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q105538901",
+    "wikidataLabel": "Postman"
+  },
+  {
+    "name": "Datadog",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q16248637",
+    "wikidataLabel": "Datadog"
+  },
+  {
+    "name": "MongoDB",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q1165204",
+    "wikidataLabel": "MongoDB"
+  },
+  {
+    "name": "Temporal",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q98889848",
+    "wikidataLabel": "Temporal"
+  },
+  {
+    "name": "PlanetScale",
+    "reason": "not found",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size",
+      "description"
+    ]
+  },
+  {
+    "name": "Ramp",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q37568717",
+    "wikidataLabel": "Ramp"
+  },
+  {
+    "name": "Brex",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q60741065",
+    "wikidataLabel": "Brex"
+  },
+  {
+    "name": "Plaid",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q30610132",
+    "wikidataLabel": "Plaid"
+  },
+  {
+    "name": "Robinhood",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q18155123",
+    "wikidataLabel": "Robinhood"
+  },
+  {
+    "name": "Chime",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q85752013",
+    "wikidataLabel": "Chime"
+  },
+  {
+    "name": "Carta",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q37486942",
+    "wikidataLabel": "Carta"
+  },
+  {
+    "name": "Rippling",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q134882419",
+    "wikidataLabel": "Rippling"
+  },
+  {
+    "name": "Deel",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q1238720",
+    "wikidataLabel": "volume"
+  },
+  {
+    "name": "Mercury",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "size"
+    ],
+    "wikidataId": "Q613883",
+    "wikidataLabel": "Mercury"
+  },
+  {
+    "name": "Citi",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q857063",
+    "wikidataLabel": "Citibank"
+  },
+  {
+    "name": "Capital One",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q1034654",
+    "wikidataLabel": "Capital One"
+  },
+  {
+    "name": "PayPal",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q135683185",
+    "wikidataLabel": "PayPal"
+  },
+  {
+    "name": "Citadel",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q5122370",
+    "wikidataLabel": "Citadel"
+  },
+  {
+    "name": "Jane Street",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q17630723",
+    "wikidataLabel": "Jane Street Capital"
+  },
+  {
+    "name": "Two Sigma",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q18355352",
+    "wikidataLabel": "Two Sigma"
+  },
+  {
+    "name": "Spotify",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q87067874",
+    "wikidataLabel": "Spotify"
+  },
+  {
+    "name": "McKinsey",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q30265133",
+    "wikidataLabel": "McKinsey and Company (Germany)"
+  },
+  {
+    "name": "BCG",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q1151284",
+    "wikidataLabel": "brightest cluster galaxy"
+  },
+  {
+    "name": "Bain",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q16479730",
+    "wikidataLabel": "Bain"
+  },
+  {
+    "name": "Deloitte",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q18046528",
+    "wikidataLabel": "Deloitte Netherlands"
+  },
+  {
+    "name": "Booz Allen Hamilton",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q893221",
+    "wikidataLabel": "Booz Allen Hamilton"
+  },
+  {
+    "name": "Delta Air Lines",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q188920",
+    "wikidataLabel": "Delta Air Lines"
+  },
+  {
+    "name": "United Airlines",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q174769",
+    "wikidataLabel": "United Airlines"
+  },
+  {
+    "name": "American Airlines",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q32396",
+    "wikidataLabel": "American Airlines"
+  },
+  {
+    "name": "AT&T",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q2843047",
+    "wikidataLabel": "AT&T Corporation"
+  },
+  {
+    "name": "Comcast",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q1113804",
+    "wikidataLabel": "Comcast"
+  },
+  {
+    "name": "Best Buy",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q533415",
+    "wikidataLabel": "Best Buy"
+  },
+  {
+    "name": "Lowes",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q37134526",
+    "wikidataLabel": "Lowes"
+  },
+  {
+    "name": "Wayfair",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q3540193",
+    "wikidataLabel": "Wayfair"
+  },
+  {
+    "name": "Etsy",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q1353939",
+    "wikidataLabel": "Etsy"
+  },
+  {
+    "name": "Chick-fil-A",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q491516",
+    "wikidataLabel": "Chick-fil-A"
+  },
+  {
+    "name": "Sweetgreen",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q18636413",
+    "wikidataLabel": "Sweetgreen"
+  },
+  {
+    "name": "Toast",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q96471760",
+    "wikidataLabel": "Toast"
+  },
+  {
+    "name": "Walgreens",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q18712620",
+    "wikidataLabel": "Walgreens Boots Alliance"
+  },
+  {
+    "name": "Rite Aid",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q3433273",
+    "wikidataLabel": "Rite Aid"
+  },
+  {
+    "name": "DoorDash",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q20714323",
+    "wikidataLabel": "DoorDash"
+  },
+  {
+    "name": "Instacart",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q22909236",
+    "wikidataLabel": "Instacart"
+  },
+  {
+    "name": "Lyft",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q17077936",
+    "wikidataLabel": "Lyft"
+  },
+  {
+    "name": "UPS",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q1318737",
+    "wikidataLabel": "UPS Airlines"
+  },
+  {
+    "name": "Convoy",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q2081811",
+    "wikidataLabel": "Convoy"
+  },
+  {
+    "name": "Motive",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q2574811",
+    "wikidataLabel": "cause"
+  },
+  {
+    "name": "Roblox",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q692989",
+    "wikidataLabel": "Roblox"
+  },
+  {
+    "name": "Unity",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q63966",
+    "wikidataLabel": "Unity"
+  },
+  {
+    "name": "Niantic",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q13462819",
+    "wikidataLabel": "Niantic Games Team"
+  },
+  {
+    "name": "L3Harris",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q30291091",
+    "wikidataLabel": "L3Harris Technologies"
+  },
+  {
+    "name": "Anduril",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q14917772",
+    "wikidataLabel": "Andúril"
+  },
+  {
+    "name": "TikTok",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q48938223",
+    "wikidataLabel": "TikTok"
+  },
+  {
+    "name": "Snapchat",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q123864841",
+    "wikidataLabel": "Snapchat"
+  },
+  {
+    "name": "Pinterest",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q138771889",
+    "wikidataLabel": "Pinterest"
+  },
+  {
+    "name": "Reddit",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q111759432",
+    "wikidataLabel": "Reddit Inc."
+  },
+  {
+    "name": "Duolingo",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q2918660",
+    "wikidataLabel": "Duolingo"
+  },
+  {
+    "name": "Bumble",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q21233433",
+    "wikidataLabel": "Bumble"
+  },
+  {
+    "name": "Match Group",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q23133268",
+    "wikidataLabel": "Match Group"
+  },
+  {
+    "name": "Calm",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q37479482",
+    "wikidataLabel": "Calm"
+  },
+  {
+    "name": "Headspace",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q16927669",
+    "wikidataLabel": "Headspace"
+  },
+  {
+    "name": "Strava",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q13884156",
+    "wikidataLabel": "Strava"
+  },
+  {
+    "name": "AllTrails",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q65935799",
+    "wikidataLabel": "AllTrails"
+  },
+  {
+    "name": "SoundCloud",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q568769",
+    "wikidataLabel": "SoundCloud"
+  },
+  {
+    "name": "Whatnot",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q131936300",
+    "wikidataLabel": "Whatnot"
+  },
+  {
+    "name": "StockX",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "size"
+    ],
+    "wikidataId": "Q67814111",
+    "wikidataLabel": "stockX"
+  },
+  {
+    "name": "GOAT",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q2934",
+    "wikidataLabel": "goat"
+  },
+  {
+    "name": "Expedia",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q8085893",
+    "wikidataLabel": "Expedia Group"
+  },
+  {
+    "name": "Zillow",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q8071921",
+    "wikidataLabel": "Zillow"
+  },
+  {
+    "name": "Redfin",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q7305846",
+    "wikidataLabel": "Redfin"
+  },
+  {
+    "name": "Squarespace",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q7582097",
+    "wikidataLabel": "Squarespace"
+  },
+  {
+    "name": "Webflow",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q114688252",
+    "wikidataLabel": "Webflow Inc."
+  },
+  {
+    "name": "Canva",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q23498528",
+    "wikidataLabel": "Canva"
+  },
+  {
+    "name": "Miro",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q3858893",
+    "wikidataLabel": "Miro"
+  },
+  {
+    "name": "Loom",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q77327490",
+    "wikidataLabel": "LOOM"
+  },
+  {
+    "name": "Airtable",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q23016614",
+    "wikidataLabel": "Airtable"
+  },
+  {
+    "name": "Asana",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q4468073",
+    "wikidataLabel": "Asana"
+  },
+  {
+    "name": "Monday.com",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q65073369",
+    "wikidataLabel": "monday.com"
+  },
+  {
+    "name": "Twilio",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q7858039",
+    "wikidataLabel": "Twilio"
+  },
+  {
+    "name": "Okta",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q20000875",
+    "wikidataLabel": "Oktay"
+  },
+  {
+    "name": "PagerDuty",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q48989804",
+    "wikidataLabel": "PagerDuty"
+  },
+  {
+    "name": "Framer",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q8565306",
+    "wikidataLabel": "framer"
+  },
+  {
+    "name": "New York Times",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q2529982",
+    "wikidataLabel": "The New York Times Company"
+  },
+  {
+    "name": "The Athletic",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q39087006",
+    "wikidataLabel": "The Athletic"
+  },
+  {
+    "name": "Warner Bros",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q126399",
+    "wikidataLabel": "Warner Bros. Entertainment"
+  },
+  {
+    "name": "Paramount",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q159846",
+    "wikidataLabel": "Paramount Pictures"
+  },
+  {
+    "name": "ESPN",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q17085515",
+    "wikidataLabel": "ESPN, LLC"
+  },
+  {
+    "name": "Genius Sports",
+    "reason": "incomplete",
+    "missing": [
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q60741157",
+    "wikidataLabel": "Genius Sports"
+  },
+  {
+    "name": "Stats Perform",
+    "reason": "incomplete",
+    "missing": [
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q7394692",
+    "wikidataLabel": "Stats Perform"
+  },
+  {
+    "name": "DraftKings",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q21189310",
+    "wikidataLabel": "DraftKings"
+  },
+  {
+    "name": "FanDuel",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q7672185",
+    "wikidataLabel": "FanDuel TV"
+  },
+  {
+    "name": "Epic Systems",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q5382468",
+    "wikidataLabel": "Epic"
+  },
+  {
+    "name": "Veeva Systems",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q24204493",
+    "wikidataLabel": "Veeva Systems"
+  },
+  {
+    "name": "Doximity",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q5303699",
+    "wikidataLabel": "Doximity"
+  },
+  {
+    "name": "Hims & Hers",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q64363662",
+    "wikidataLabel": "Hims & Hers Health"
+  },
+  {
+    "name": "Ro",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q218",
+    "wikidataLabel": "Romania"
+  },
+  {
+    "name": "Oscar Health",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q24204297",
+    "wikidataLabel": "Oscar Health"
+  },
+  {
+    "name": "Devoted Health",
+    "reason": "not found",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size",
+      "description"
+    ]
+  },
+  {
+    "name": "Noom",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q107377464",
+    "wikidataLabel": "Noom"
+  },
+  {
+    "name": "Whoop",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q49001",
+    "wikidataLabel": "Whoopi Goldberg"
+  },
+  {
+    "name": "Oura",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q65241898",
+    "wikidataLabel": "Oura Health"
+  },
+  {
+    "name": "Lemonade",
+    "reason": "incomplete",
+    "missing": [
+      "website",
+      "logo",
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q23905116",
+    "wikidataLabel": "Lemonade"
+  },
+  {
+    "name": "Allstate",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q2645636",
+    "wikidataLabel": "Allstate"
+  },
+  {
+    "name": "Geico",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q1498689",
+    "wikidataLabel": "GEICO"
+  },
+  {
+    "name": "Rivian",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q7338847",
+    "wikidataLabel": "Rivian Automotive"
+  },
+  {
+    "name": "Toyota Research Institute",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q24874330",
+    "wikidataLabel": "Toyota Research Institute"
+  },
+  {
+    "name": "Snowflake",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q104889222",
+    "wikidataLabel": "Snowflake ID"
+  },
+  {
+    "name": "HashiCorp",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q21463167",
+    "wikidataLabel": "HashiCorp"
+  },
+  {
+    "name": "Grafana",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q43399271",
+    "wikidataLabel": "Grafana"
+  },
+  {
+    "name": "SentinelOne",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q104844406",
+    "wikidataLabel": "SentinelOne"
+  },
+  {
+    "name": "Wiz",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "founded",
+      "size"
+    ],
+    "wikidataId": "Q1995054",
+    "wikidataLabel": "Jarkko Oikarinen"
+  },
+  {
+    "name": "Coursera",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q499962",
+    "wikidataLabel": "Coursera"
+  },
+  {
+    "name": "Chegg",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q5089544",
+    "wikidataLabel": "Chegg"
+  },
+  {
+    "name": "Khan Academy",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q94887",
+    "wikidataLabel": "Khan Academy"
+  },
+  {
+    "name": "Quizlet",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q7272716",
+    "wikidataLabel": "Quizlet"
+  },
+  {
+    "name": "Commonwealth Fusion Systems",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q55316454",
+    "wikidataLabel": "Commonwealth Fusion Systems"
+  },
+  {
+    "name": "Arcadia",
+    "reason": "incomplete",
+    "missing": [
+      "hq",
+      "size"
+    ],
+    "wikidataId": "Q597261",
+    "wikidataLabel": "Arcadia"
+  },
+  {
+    "name": "Rocket Lab",
+    "reason": "incomplete",
+    "missing": [
+      "size"
+    ],
+    "wikidataId": "Q116319",
+    "wikidataLabel": "Rocket Lab"
+  }
+]
