@@ -62,6 +62,16 @@ export function ProfilePage({ profile, loading, onProfileSaved }) {
     );
   }
 
+  const clearProfile = async () => {
+    if (!window.confirm("Clear your saved profile? This deletes data/profile.json and can't be undone.")) return;
+    try {
+      const res = await fetch("/api/profile", { method: "DELETE" });
+      if (res.ok) onProfileSaved?.(null);
+    } catch {
+      /* ignore — the user can retry */
+    }
+  };
+
   const p = profile;
   return (
     <>
@@ -261,6 +271,10 @@ export function ProfilePage({ profile, loading, onProfileSaved }) {
                 </div>
               </div>
             )}
+
+            <button className="prof-clear" onClick={clearProfile}>
+              Clear profile <span className="mono">(testing)</span>
+            </button>
           </aside>
         </div>
       </div>

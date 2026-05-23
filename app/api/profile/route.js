@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { readProfile, writeProfile } from "@/lib/profile-store";
+import { readProfile, writeProfile, deleteProfile } from "@/lib/profile-store";
 import { normalizeProfile } from "@/lib/profile-shape";
 
 export const runtime = "nodejs";
@@ -31,5 +31,14 @@ export async function POST(req) {
     return NextResponse.json({ ok: true, profile });
   } catch {
     return NextResponse.json({ error: "Could not save the profile." }, { status: 500 });
+  }
+}
+
+export async function DELETE() {
+  try {
+    await deleteProfile();
+    return NextResponse.json({ ok: true });
+  } catch {
+    return NextResponse.json({ error: "Could not clear the profile." }, { status: 500 });
   }
 }
