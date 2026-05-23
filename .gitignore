@@ -1,2 +1,16 @@
 .DS_Store
 .claude/settings.local.json
+
+# dependencies
+/node_modules
+
+# next.js
+/.next
+/out
+
+# build/debug
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

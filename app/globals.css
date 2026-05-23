@@ -25,14 +25,14 @@ html, body {
   margin: 0; padding: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: 'Geist', 'Inter', system-ui, sans-serif;
+  font-family: var(--font-geist), 'Inter', system-ui, sans-serif;
   font-size: 14px;
   line-height: 1.45;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-.mono { font-family: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace; }
+.mono { font-family: var(--font-geist-mono), ui-monospace, 'SF Mono', Menlo, monospace; }
 
 button, input, textarea {
   font: inherit;
@@ -79,7 +79,7 @@ a { color: inherit; text-decoration: none; }
   color: #0a0a0b;
   font-weight: 700;
   font-size: 13px;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
 }
 .sb-brand-name {
   font-weight: 600;
@@ -88,7 +88,7 @@ a { color: inherit; text-decoration: none; }
 }
 .sb-brand-tag {
   margin-left: auto;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 10px;
   color: var(--text-dim);
   padding: 2px 6px;
@@ -110,7 +110,7 @@ a { color: inherit; text-decoration: none; }
 .sb-search:hover { border-color: var(--border-strong); }
 .sb-search .kbd {
   margin-left: auto;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 10px;
   color: var(--text-dim);
   padding: 1px 5px;
@@ -122,7 +122,7 @@ a { color: inherit; text-decoration: none; }
   padding: 14px 14px 4px;
 }
 .sb-section-title {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -168,7 +168,7 @@ a { color: inherit; text-decoration: none; }
 .sb-link:hover .sb-icon { color: var(--text-muted); }
 .sb-count {
   margin-left: auto;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   color: var(--text-dim);
 }
@@ -197,7 +197,7 @@ a { color: inherit; text-decoration: none; }
   border-radius: 50%;
   background: linear-gradient(135deg, #3a3b40, #1a1b1e);
   display: grid; place-items: center;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   color: var(--text);
   border: 1px solid var(--border-strong);
@@ -211,7 +211,7 @@ a { color: inherit; text-decoration: none; }
   font-size: 11px;
   color: var(--text-dim);
   line-height: 1.2;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
 }
 
 /* ========== MAIN ========== */
@@ -304,7 +304,7 @@ a { color: inherit; text-decoration: none; }
 }
 .stat:last-child { border-right: none; }
 .stat-label {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -312,14 +312,14 @@ a { color: inherit; text-decoration: none; }
   margin-bottom: 8px;
 }
 .stat-val {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 22px;
   font-weight: 500;
   color: var(--text);
   letter-spacing: -0.01em;
 }
 .stat-delta {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   color: var(--good);
   margin-left: 8px;
@@ -355,7 +355,7 @@ a { color: inherit; text-decoration: none; }
   color: var(--accent-strong);
 }
 .chip .count {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 10px;
   color: var(--text-dim);
 }
@@ -373,7 +373,7 @@ a { color: inherit; text-decoration: none; }
   display: inline-flex; align-items: center; gap: 6px;
 }
 .filters .sort .key {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   color: var(--text);
 }
 
@@ -400,7 +400,7 @@ a { color: inherit; text-decoration: none; }
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   display: grid; place-items: center;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 14px;
   font-weight: 600;
   color: var(--text);
@@ -419,7 +419,7 @@ a { color: inherit; text-decoration: none; }
   display: flex; align-items: center; gap: 10px;
   font-size: 12.5px;
   color: var(--text-muted);
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   flex-wrap: wrap;
 }
 .job-meta .co { color: var(--text); }
@@ -437,7 +437,7 @@ a { color: inherit; text-decoration: none; }
   flex-wrap: nowrap;
 }
 .tag {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   padding: 2px 8px;
   border: 1px solid var(--border);
@@ -464,7 +464,7 @@ a { color: inherit; text-decoration: none; }
   background: var(--accent);
 }
 .match-pct {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 14px;
   font-weight: 500;
   color: var(--text);
@@ -491,7 +491,7 @@ a { color: inherit; text-decoration: none; }
   background: linear-gradient(135deg, #1a1b1e, #0a0a0b);
   border: 1px solid var(--border-strong);
   display: grid; place-items: center;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 32px;
   color: var(--text);
 }
@@ -508,7 +508,7 @@ a { color: inherit; text-decoration: none; }
 }
 .profile-meta {
   display: flex; align-items: center; gap: 16px;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 12px;
   color: var(--text-muted);
   flex-wrap: wrap;
@@ -526,7 +526,7 @@ a { color: inherit; text-decoration: none; }
   border-radius: 999px;
   background: rgba(127, 209, 168, 0.08);
   border: 1px solid rgba(127, 209, 168, 0.25);
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   color: var(--good);
 }
@@ -548,7 +548,7 @@ a { color: inherit; text-decoration: none; }
   margin-bottom: 36px;
 }
 .section-title {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -580,7 +580,7 @@ a { color: inherit; text-decoration: none; }
   gap: 16px;
 }
 .skill-group-label {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   color: var(--text-dim);
   margin-bottom: 8px;
@@ -589,7 +589,7 @@ a { color: inherit; text-decoration: none; }
   display: flex; flex-wrap: wrap; gap: 6px;
 }
 .skill {
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 12px;
   padding: 4px 9px;
   border: 1px solid var(--border);
@@ -643,7 +643,7 @@ a { color: inherit; text-decoration: none; }
 }
 .exp-date {
   margin-left: auto;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11.5px;
   color: var(--text-dim);
 }
@@ -686,7 +686,7 @@ a { color: inherit; text-decoration: none; }
 }
 .proj-link {
   margin-left: auto;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   color: var(--text-dim);
 }
@@ -699,7 +699,7 @@ a { color: inherit; text-decoration: none; }
 }
 .proj-foot {
   display: flex; align-items: center; gap: 12px;
-  font-family: 'Geist Mono', monospace;
+  font-family: var(--font-geist-mono), monospace;
   font-size: 11px;
   color: var(--text-dim);
 }
@@ -723,7 +723,7 @@ a { color: inherit; text-decoration: none; }
 }
 .aside-row:last-child { border-bottom: none; }
 .aside-row .k { color: var(--text-muted); }
-.aside-row .v { font-family: 'Geist Mono', monospace; color: var(--text); }
+.aside-row .v { font-family: var(--font-geist-mono), monospace; color: var(--text); }
 
 .bar-row { padding: 8px 0; }
 .bar-row .label {
@@ -731,7 +731,7 @@ a { color: inherit; text-decoration: none; }
   font-size: 12px; color: var(--text-muted);
   margin-bottom: 6px;
 }
-.bar-row .label .pct { font-family: 'Geist Mono', monospace; color: var(--text); }
+.bar-row .label .pct { font-family: var(--font-geist-mono), monospace; color: var(--text); }
 .bar {
   height: 4px; background: var(--bg-elevated); border-radius: 2px; overflow: hidden;
 }

@@ -1,13 +1,16 @@
-/* global React */
-const { useState: useStateP } = React;
+"use client";
 
-function ProfilePage() {
-  const p = window.PROFILE;
-  const [tab, setTab] = useStateP("overview");
+import React, { useState } from "react";
+import { PROFILE } from "@/lib/data";
+import { Topbar } from "./Topbar";
+
+export function ProfilePage() {
+  const p = PROFILE;
+  const [tab, setTab] = useState("overview");
 
   return (
     <>
-      <window.Topbar
+      <Topbar
         crumbs={["Workspace", "Profile", p.name]}
         actions={<>
           <button className="tb-btn">View as recruiter</button>
@@ -216,5 +219,3 @@ function ProfilePage() {
     </>
   );
 }
-
-window.ProfilePage = ProfilePage;

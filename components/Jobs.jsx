@@ -1,24 +1,11 @@
-/* global React */
-const { useState: useStateJobs, useMemo } = React;
+"use client";
 
-function Topbar({ crumbs, actions }) {
-  return (
-    <div className="topbar">
-      <div className="crumbs">
-        {crumbs.map((c, i) => (
-          <React.Fragment key={i}>
-            <span className={i === crumbs.length - 1 ? "here" : ""}>{c}</span>
-            {i < crumbs.length - 1 && <span className="sep">/</span>}
-          </React.Fragment>
-        ))}
-      </div>
-      <div className="tb-actions">{actions}</div>
-    </div>
-  );
-}
+import { useState, useMemo } from "react";
+import { JOBS } from "@/lib/data";
+import { Topbar } from "./Topbar";
 
 function StatStrip() {
-  const all = window.JOBS;
+  const all = JOBS;
   const total = all.length;
   const best = all.filter(j => j.match >= 85).length;
   const avg = Math.round(all.reduce((s, j) => s + j.match, 0) / total);
@@ -44,7 +31,7 @@ function StatStrip() {
 }
 
 function Filters({ filter, setFilter }) {
-  const all = window.JOBS;
+  const all = JOBS;
   const fs = [
     { id: "all", label: "All", count: all.length },
     { id: "best", label: "Best fit", count: all.filter(j => j.match >= 85).length },
@@ -105,10 +92,10 @@ function JobRow({ job }) {
   );
 }
 
-function JobsPage() {
-  const [filter, setFilter] = useStateJobs("all");
+export function JobsPage() {
+  const [filter, setFilter] = useState("all");
   const filtered = useMemo(() => {
-    const all = window.JOBS;
+    const all = JOBS;
     if (filter === "best") return all.filter(j => j.match >= 85);
     if (filter === "new") return all.filter(j => j.isNew);
     if (filter === "remote") return all.filter(j => /remote/i.test(j.location));
@@ -132,7 +119,7 @@ function JobsPage() {
           <div>
             <h1 className="page-title">Matched for you</h1>
             <p className="page-sub">
-              <span className="mono" style={{color:"var(--text)"}}>{window.JOBS.length}</span> roles surfaced from
+              <span className="mono" style={{color:"var(--text)"}}>{JOBS.length}</span> roles surfaced from
               <span className="mono" style={{color:"var(--text)"}}> 412</span> postings · refreshed
               <span className="mono" style={{color:"var(--text)"}}> 6 min</span> ago
             </p>
@@ -149,6 +136,3 @@ function JobsPage() {
     </>
   );
 }
-
-window.JobsPage = JobsPage;
-window.Topbar = Topbar;

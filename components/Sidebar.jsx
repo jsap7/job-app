@@ -1,5 +1,6 @@
-/* global React */
-const { useState } = React;
+"use client";
+
+import { JOBS } from "@/lib/data";
 
 // ---------- small inline icons (16px, stroked) ----------
 const Icon = ({ d, fill }) => (
@@ -14,15 +15,11 @@ const IconProfile = () => <Icon d="M8 8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM3
 const IconSaved = () => <Icon d="M4 3h8v10l-4-2.5L4 13V3z" />;
 const IconApplied = () => <Icon d="M2.5 8l3 3 8-8" />;
 const IconArchive = () => <Icon d="M2 4h12v3H2V4zM3 7v6h10V7M6.5 9.5h3" />;
-const IconCmd = () => <Icon d="M4.5 6a1.5 1.5 0 1 1 1.5 1.5H4.5V6zM10 6a1.5 1.5 0 1 0-1.5 1.5H10V6zM10 10a1.5 1.5 0 1 1-1.5-1.5H10V10zM6 8.5h4M6 8.5v-1M10 8.5v-1M6 8.5v1M10 8.5v1" />;
 const IconSearch = () => <Icon d="M7 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM10.5 10.5l3 3" />;
 
-const ICONS = { IconJobs, IconCo, IconProfile, IconSaved, IconApplied, IconArchive, IconSearch };
-
-// ---------- Sidebar ----------
-function Sidebar({ page, setPage }) {
+export function Sidebar({ page, setPage }) {
   const primary = [
-    { id: "jobs", label: "Jobs", Icon: IconJobs, count: window.JOBS.length, dot: true },
+    { id: "jobs", label: "Jobs", Icon: IconJobs, count: JOBS.length, dot: true },
     { id: "companies", label: "Companies", Icon: IconCo, count: 20 },
     { id: "profile", label: "Profile", Icon: IconProfile },
   ];
@@ -89,6 +86,3 @@ function Sidebar({ page, setPage }) {
     </aside>
   );
 }
-
-window.Sidebar = Sidebar;
-window.PlyIcons = ICONS;
