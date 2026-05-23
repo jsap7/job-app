@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { JOBS, COMPANIES, APPLICATIONS, ARCHIVED } from "@/lib/data";
 
 // ---------- small inline icons (16px, stroked) ----------
@@ -16,6 +17,7 @@ const IconSaved = () => <Icon d="M4 3h8v10l-4-2.5L4 13V3z" />;
 const IconApplied = () => <Icon d="M2.5 8l3 3 8-8" />;
 const IconArchive = () => <Icon d="M2 4h12v3H2V4zM3 7v6h10V7M6.5 9.5h3" />;
 const IconSearch = () => <Icon d="M7 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM10.5 10.5l3 3" />;
+const IconImport = () => <Icon d="M8 2.5v7M5 6.5L8 9.5l3-3M3 11.5v1a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1" />;
 
 export function Sidebar({ page, setPage }) {
   const primary = [
@@ -56,6 +58,10 @@ export function Sidebar({ page, setPage }) {
               {l.dot && page !== l.id && <span className="sb-dot" style={{marginLeft: 6}} />}
             </div>
           ))}
+          <Link href="/resume" className="sb-link">
+            <span className="sb-icon"><IconImport /></span>
+            <span>Import résumé</span>
+          </Link>
         </nav>
       </div>
 
