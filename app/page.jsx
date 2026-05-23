@@ -43,7 +43,7 @@ export default function App() {
 
   let body;
   if (page === "profile") {
-    body = <ProfilePage profile={profile} loading={loadingProfile} />;
+    body = <ProfilePage profile={profile} loading={loadingProfile} onProfileSaved={setProfile} />;
   } else {
     const Body = PAGES[page] ?? JobsPage;
     body = <Body />;

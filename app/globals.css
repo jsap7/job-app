@@ -1100,3 +1100,62 @@ a { color: inherit; text-decoration: none; }
   color: var(--text-muted); font-size: 12.5px; padding: 4px 0;
 }
 .rz-add-link:hover { color: var(--accent); }
+
+/* ========== IMPROVE YOUR PROFILE — SOURCE CARDS ========== */
+.src-list { display: flex; flex-direction: column; gap: 10px; }
+.src-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  padding: 12px;
+}
+.src-card.disabled { opacity: 0.55; }
+.src-head {
+  display: flex; align-items: center; gap: 8px;
+}
+.src-name { font-size: 13.5px; color: var(--text); font-weight: 500; }
+.src-status {
+  margin-left: auto;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  color: var(--text-dim);
+}
+.src-status.on {
+  color: var(--good);
+  border-color: rgba(127, 209, 168, 0.3);
+  background: rgba(127, 209, 168, 0.08);
+}
+.src-status.off { color: var(--text-muted); }
+.src-status.soon { color: var(--text-dim); }
+
+.src-form { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; }
+.src-input-row {
+  display: flex; align-items: center; gap: 6px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding-left: 8px;
+}
+.src-input-row:focus-within { border-color: rgba(120, 192, 224, 0.5); }
+.src-at { color: var(--text-dim); font-size: 13px; }
+.src-input-row .rz-input {
+  border: none; background: transparent; padding-left: 0;
+}
+.src-input-row .rz-input:focus { border: none; }
+.src-connect { justify-content: center; }
+.src-connected {
+  margin-top: 10px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 12.5px; color: var(--text);
+}
+.src-error {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--bad);
+  line-height: 1.4;
+}

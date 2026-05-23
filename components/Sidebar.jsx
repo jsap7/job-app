@@ -59,10 +59,12 @@ export function Sidebar({ page, setPage, profile }) {
               {l.dot && page !== l.id && <span className="sb-dot" style={{marginLeft: 6}} />}
             </div>
           ))}
-          <Link href="/resume" className="sb-link">
-            <span className="sb-icon"><IconImport /></span>
-            <span>Import résumé</span>
-          </Link>
+          {!profile && (
+            <Link href="/resume" className="sb-link">
+              <span className="sb-icon"><IconImport /></span>
+              <span>Import résumé</span>
+            </Link>
+          )}
         </nav>
       </div>
 
@@ -82,7 +84,13 @@ export function Sidebar({ page, setPage, profile }) {
       </div>
 
       <div className="sb-foot">
-        <div className="sb-user">
+        <div
+          className="sb-user"
+          role="button"
+          tabIndex={0}
+          onClick={() => setPage("profile")}
+          onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setPage("profile"); } }}
+        >
           <div className="sb-avatar">{initials(profile?.name)}</div>
           <div>
             <div className="sb-user-name">{profile?.name || "Your profile"}</div>

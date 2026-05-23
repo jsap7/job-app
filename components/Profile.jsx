@@ -1,17 +1,41 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { Topbar } from "./Topbar";
+import { ProfileEditor } from "./ProfileEditor";
 import { initials } from "@/lib/profile-shape";
 
-export function ProfilePage({ profile, loading }) {
+export function ProfilePage({ profile, loading, onProfileSaved }) {
+  // When set, we're reviewing an enriched/edited profile in the editor.
+  const [editing, setEditing] = useState(null);
+
+  if (editing) {
+    return (
+      <>
+        <Topbar crumbs={["Workspace", "Profile", "Review"]} actions={null} />
+        <div className="page">
+          <ProfileEditor
+            initialProfile={editing.profile}
+            title={editing.title}
+            subtitle={editing.subtitle}
+            cancelLabel="Cancel"
+            onCancel={() => setEditing(null)}
+            onSaved={(saved) => {
+              onProfileSaved?.(saved);
+              setEditing(null);
+            }}
+          />
+        </div>
+      </>
+    );
+  }
+
   if (loading) {
     return (
       <>
         <Topbar crumbs={["Workspace", "Profile"]} actions={null} />
-        <div className="page">
-          <p className="page-sub mono">Loading profile…</p>
-        </div>
+        <div className="page"><p className="page-sub mono">Loading profile…</p></div>
       </>
     );
   }
@@ -43,7 +67,7 @@ export function ProfilePage({ profile, loading }) {
     <>
       <Topbar
         crumbs={["Workspace", "Profile", p.name || "Candidate"]}
-        actions={<Link href="/resume" className="tb-btn primary">Re-import résumé</Link>}
+        actions={<Link href="/resume" className="tb-btn">Re-import résumé</Link>}
       />
       <div className="page" data-screen-label="02 Profile">
         <div className="profile-head">
@@ -153,8 +177,19 @@ export function ProfilePage({ profile, loading }) {
             )}
           </div>
 
-          {/* RIGHT COLUMN — real, derived from the profile */}
+          {/* RIGHT COLUMN */}
           <aside className="prof-aside">
+            <ImproveSection
+              profile={p}
+              onEnriched={(enriched, username) =>
+                setEditing({
+                  profile: enriched,
+                  title: "Review enriched profile",
+                  subtitle: `enriched from GitHub @${username} · review and save`,
+                })
+              }
+            />
+
             <div className="aside-card">
               <h3 className="section-title" style={{ margin: "0 0 10px" }}>Profile</h3>
               <div className="aside-row"><span className="k">Seniority</span><span className="v">{p.seniority}</span></div>
@@ -176,5 +211,98 @@ export function ProfilePage({ profile, loading }) {
         </div>
       </div>
     </>
+  );
+}
+
+// ---------- "Improve your profile" right-rail section ----------
+
+function ImproveSection({ profile, onEnriched }) {
+  return (
+    <div className="aside-card">
+      <h3 className="section-title" style={{ margin: "0 0 12px" }}>Improve your profile</h3>
+      <div className="src-list">
+        <GitHubSource profile={profile} onEnriched={onEnriched} />
+        <SourceCard name="LinkedIn" statusKind="soon" statusLabel="Coming soon" disabled />
+        <SourceCard name="Portfolio" statusKind="soon" statusLabel="Coming soon" disabled />
+      </div>
+    </div>
+  );
+}
+
+function SourceCard({ name, statusKind, statusLabel, disabled, children }) {
+  return (
+    <div className={"src-card" + (disabled ? " disabled" : "")}>
+      <div className="src-head">
+        <span className="src-name">{name}</span>
+        <span className={"src-status " + statusKind}>{statusLabel}</span>
+      </div>
+      {children}
+    </div>
+  );
+}
+
+function GitHubSource({ profile, onEnriched }) {
+  const connected = Boolean(profile.githubUsername);
+  const [username, setUsername] = useState(profile.githubUsername || "");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+
+  const connect = async (name) => {
+    const u = (name || "").trim().replace(/^@/, "");
+    if (!u) { setError("Enter a GitHub username."); return; }
+    setBusy(true);
+    setError("");
+    try {
+      const res = await fetch("/api/github", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ username: u, profile }),
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setError(json?.error || "Failed to connect GitHub.");
+        return;
+      }
+      onEnriched(json.profile, u);
+    } catch {
+      setError("Failed to connect GitHub.");
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <SourceCard
+      name="GitHub"
+      statusKind={connected ? "on" : "off"}
+      statusLabel={connected ? "Connected" : "Not connected"}
+    >
+      {connected ? (
+        <div className="src-connected">
+          <span className="mono">@{profile.githubUsername}</span>
+          <button className="rz-add-link" disabled={busy} onClick={() => connect(profile.githubUsername)}>
+            {busy ? "Analyzing GitHub…" : "Re-analyze"}
+          </button>
+        </div>
+      ) : (
+        <div className="src-form">
+          <div className="src-input-row">
+            <span className="src-at mono">@</span>
+            <input
+              className="rz-input"
+              placeholder="github-username"
+              value={username}
+              disabled={busy}
+              onChange={(e) => setUsername(e.target.value)}
+              onKeyDown={(e) => { if (e.key === "Enter") connect(username); }}
+            />
+          </div>
+          <button className="tb-btn primary src-connect" disabled={busy} onClick={() => connect(username)}>
+            {busy ? "Analyzing GitHub…" : "Connect"}
+          </button>
+        </div>
+      )}
+      {error && <div className="src-error">{error}</div>}
+    </SourceCard>
   );
 }

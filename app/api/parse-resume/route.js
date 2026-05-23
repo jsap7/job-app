@@ -1,11 +1,10 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { NextResponse } from "next/server";
+import { PROFILE_TOOL } from "@/lib/profile-schema";
 
 export const runtime = "nodejs";
 
-// The candidate model. Note: claude-sonnet-4-20250514 is deprecated (retires
-// 2026-06-15). Swap to "claude-sonnet-4-6" here to move to current Sonnet.
-const MODEL = "claude-sonnet-4-20250514";
+const MODEL = "claude-sonnet-4-6";
 const MAX_RESUME_CHARS = 50000;
 
 const client = new Anthropic(); // reads ANTHROPIC_API_KEY from the environment
@@ -19,71 +18,6 @@ Analyze it and produce a single structured candidate profile by calling the save
 - "seniority" must be inferred from years of experience, scope, and titles: "junior" (~0-2 yrs), "mid" (~3-6 yrs), "senior" (7+ yrs or lead/staff/principal titles).
 - "domains" are 2-5 high-level areas the candidate works in (e.g. "AI/ML", "Frontend", "Distributed Systems", "Consumer Apps").
 - If a section has no supporting information, return an empty array (or empty string for scalar fields). Never fabricate to fill a field.`;
-
-const PROFILE_TOOL = {
-  name: "save_candidate_profile",
-  description: "Save the structured candidate profile extracted from the resume.",
-  input_schema: {
-    type: "object",
-    additionalProperties: false,
-    properties: {
-      name: { type: "string", description: "Candidate full name" },
-      title: { type: "string", description: 'Professional title, e.g. "Full Stack Engineer"' },
-      summary: { type: "string", description: "2-3 sentence realistic summary of the candidate" },
-      skills: {
-        type: "array",
-        description: "Concrete skills mentioned in the resume",
-        items: { type: "string" },
-      },
-      experience: {
-        type: "array",
-        items: {
-          type: "object",
-          additionalProperties: false,
-          properties: {
-            company: { type: "string" },
-            role: { type: "string" },
-            duration: { type: "string", description: 'e.g. "2021 — present" or "2 yrs"' },
-            highlights: { type: "array", items: { type: "string" } },
-          },
-          required: ["company", "role", "duration", "highlights"],
-        },
-      },
-      projects: {
-        type: "array",
-        items: {
-          type: "object",
-          additionalProperties: false,
-          properties: {
-            name: { type: "string" },
-            description: { type: "string" },
-            tech: { type: "array", items: { type: "string" } },
-          },
-          required: ["name", "description", "tech"],
-        },
-      },
-      education: {
-        type: "array",
-        items: {
-          type: "object",
-          additionalProperties: false,
-          properties: {
-            school: { type: "string" },
-            degree: { type: "string" },
-            year: { type: "string" },
-          },
-          required: ["school", "degree", "year"],
-        },
-      },
-      seniority: { type: "string", enum: ["junior", "mid", "senior"] },
-      domains: { type: "array", items: { type: "string" } },
-    },
-    required: [
-      "name", "title", "summary", "skills", "experience",
-      "projects", "education", "seniority", "domains",
-    ],
-  },
-};
 
 export async function POST(req) {
   let body;
