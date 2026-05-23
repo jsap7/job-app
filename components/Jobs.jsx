@@ -3,6 +3,7 @@
 import { useState, useMemo } from "react";
 import { JOBS } from "@/lib/data";
 import { Topbar } from "./Topbar";
+import { Logo } from "./Logo";
 
 function StatStrip() {
   const all = JOBS;
@@ -61,11 +62,11 @@ function Filters({ filter, setFilter }) {
   );
 }
 
-function JobRow({ job }) {
+export function JobRow({ job }) {
   const tier = job.match >= 85 ? "" : job.match >= 75 ? "mid" : "lo";
   return (
     <div className="job">
-      <div className="job-logo">{job.coInit}</div>
+      <Logo co={job.co} domain={job.domain} init={job.coInit} className="job-logo" />
       <div className="job-main">
         <div className="job-title">
           {job.title}

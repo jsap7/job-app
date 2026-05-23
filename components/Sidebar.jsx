@@ -1,6 +1,6 @@
 "use client";
 
-import { JOBS } from "@/lib/data";
+import { JOBS, COMPANIES, APPLICATIONS, ARCHIVED } from "@/lib/data";
 
 // ---------- small inline icons (16px, stroked) ----------
 const Icon = ({ d, fill }) => (
@@ -20,13 +20,13 @@ const IconSearch = () => <Icon d="M7 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM10.5 10.5
 export function Sidebar({ page, setPage }) {
   const primary = [
     { id: "jobs", label: "Jobs", Icon: IconJobs, count: JOBS.length, dot: true },
-    { id: "companies", label: "Companies", Icon: IconCo, count: 20 },
+    { id: "companies", label: "Companies", Icon: IconCo, count: COMPANIES.length },
     { id: "profile", label: "Profile", Icon: IconProfile },
   ];
   const lists = [
-    { id: "saved", label: "Saved", Icon: IconSaved, count: 8 },
-    { id: "applied", label: "Applied", Icon: IconApplied, count: 3 },
-    { id: "archived", label: "Archived", Icon: IconArchive, count: 11 },
+    { id: "saved", label: "Saved", Icon: IconSaved, count: JOBS.filter(j => j.saved).length },
+    { id: "applied", label: "Applied", Icon: IconApplied, count: APPLICATIONS.length },
+    { id: "archived", label: "Archived", Icon: IconArchive, count: ARCHIVED.length },
   ];
 
   return (
