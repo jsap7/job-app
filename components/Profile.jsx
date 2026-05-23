@@ -99,6 +99,18 @@ export function ProfilePage({ profile, loading, onProfileSaved }) {
               </section>
             )}
 
+            {p.github && p.github.weeks.length > 0 && (
+              <section className="section">
+                <h2 className="section-title">
+                  GitHub activity
+                  {p.github.contributions != null && (
+                    <span className="count mono">{p.github.contributions} contributions / yr</span>
+                  )}
+                </h2>
+                <ContribGraph weeks={p.github.weeks} />
+              </section>
+            )}
+
             {p.skills.length > 0 && (
               <section className="section">
                 <h2 className="section-title">
@@ -106,6 +118,29 @@ export function ProfilePage({ profile, loading, onProfileSaved }) {
                 </h2>
                 <div className="skill-row">
                   {p.skills.map((s) => <span className="skill" key={s}>{s}</span>)}
+                </div>
+              </section>
+            )}
+
+            {p.strengths.length > 0 && (
+              <section className="section">
+                <h2 className="section-title">
+                  Verified strengths <span className="count mono">{p.strengths.length}</span>
+                </h2>
+                <p className="str-note">
+                  Calibrated from GitHub — weighted by your authored commits, recency, and reach, not just repo presence.
+                </p>
+                <div className="str-list">
+                  {p.strengths.map((s, i) => (
+                    <div className="str-row" key={i}>
+                      <div className="str-head">
+                        <span className="str-skill">{s.skill}</span>
+                        <StrengthMeter level={s.level} />
+                        <span className={"str-level " + s.level}>{s.level}</span>
+                      </div>
+                      {s.evidence && <p className="str-ev">{s.evidence}</p>}
+                    </div>
+                  ))}
                 </div>
               </section>
             )}
@@ -198,6 +233,25 @@ export function ProfilePage({ profile, loading, onProfileSaved }) {
               <div className="aside-row"><span className="k">Projects</span><span className="v">{p.projects.length}</span></div>
               <div className="aside-row"><span className="k">Education</span><span className="v">{p.education.length}</span></div>
             </div>
+
+            {p.github && (
+              <div className="aside-card">
+                <h3 className="section-title" style={{ margin: "0 0 10px" }}>GitHub · @{p.github.username}</h3>
+                <div className="aside-row"><span className="k">Followers</span><span className="v">{p.github.followers}</span></div>
+                <div className="aside-row"><span className="k">Public repos</span><span className="v">{p.github.publicRepos}</span></div>
+                <div className="aside-row"><span className="k">Total stars</span><span className="v">{p.github.totalStars}</span></div>
+                {p.github.contributions != null && (
+                  <div className="aside-row"><span className="k">Contributions / yr</span><span className="v">{p.github.contributions}</span></div>
+                )}
+                {p.github.topLanguages.length > 0 && (
+                  <div className="skill-row" style={{ marginTop: 12 }}>
+                    {p.github.topLanguages.map((l) => (
+                      <span className="skill" key={l.name}>{l.name} <span className="yrs">{l.repos}</span></span>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
 
             {p.domains.length > 0 && (
               <div className="aside-card">
@@ -304,5 +358,38 @@ function GitHubSource({ profile, onEnriched }) {
       )}
       {error && <div className="src-error">{error}</div>}
     </SourceCard>
+  );
+}
+
+// ---------- GitHub contribution graph ----------
+
+function contribBucket(count) {
+  if (count <= 0) return 0;
+  if (count <= 2) return 1;
+  if (count <= 5) return 2;
+  if (count <= 9) return 3;
+  return 4;
+}
+
+function ContribGraph({ weeks }) {
+  return (
+    <div className="contrib" role="img" aria-label="GitHub contribution graph for the last year">
+      {weeks.map((week, wi) => (
+        <div className="contrib-col" key={wi}>
+          {week.map((d, di) => (
+            <span key={di} className={"contrib-cell c" + contribBucket(d.count)} title={`${d.date}: ${d.count}`} />
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function StrengthMeter({ level }) {
+  const filled = level === "strong" ? 3 : level === "growing" ? 2 : 1;
+  return (
+    <span className={"str-meter " + level}>
+      {[0, 1, 2].map((i) => <span key={i} className={"str-seg" + (i < filled ? " on" : "")} />)}
+    </span>
   );
 }
