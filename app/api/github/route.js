@@ -259,6 +259,8 @@ export async function POST(req) {
       ...toolUse.input,
       githubUsername: username,
       github: githubStats,
+      portfolioUrl: existingProfile.portfolioUrl,
+      linkedinExported: existingProfile.linkedinExported,
     });
     return NextResponse.json({ profile });
   } catch (err) {

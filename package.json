@@ -10,6 +10,9 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.40.1",
+    "cheerio": "^1.2.0",
+    "csv-parse": "^6.2.1",
+    "jszip": "^3.10.1",
     "next": "^15.1.6",
     "pdfjs-dist": "^4.10.38",
     "react": "^19.0.0",
