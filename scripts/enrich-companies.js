@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from "node:fs/promises";
 
-const companies = [
+export const companies = [
   // AI/ML
   "Anthropic", "OpenAI", "xAI", "Mistral", "Cohere", "Perplexity", "ElevenLabs", "Runway", "Cursor", "Cognition", "Harvey", "Glean", "Hebbia",
 
@@ -167,6 +167,20 @@ const SECTOR_OVERRIDES = {
   "SpaceX": "Space", "Rocket Lab": "Space", "Planet Labs": "Space",
 };
 
+const WIKIDATA_OVERRIDES = {
+  "BCG": "Q135635",
+  "Bain": "Q764850",
+  "Cognition": "Q126095776",
+  "Harvey": "Q132249659",
+  "Mistral": "Q119718658",
+  "Whoop": "Q108907426",
+};
+
+const WIKIDATA_REJECTS = {
+  "Mercury": ["Q613883"],
+  "Retool": ["Q2478616"],
+};
+
 const BATCH_SIZE = 5;
 const BATCH_DELAY_MS = 500;
 const FETCH_DELAY_MS = 750;
@@ -240,24 +254,36 @@ async function fetchJson(url) {
   throw new Error("Request failed after retries");
 }
 
+function searchTermsFor(name) {
+  const terms = [name, `${name} company`];
+  const sector = SECTOR_OVERRIDES[name] || "";
+  if (sector === "AI/ML") terms.push(`${name} AI`, `${name} artificial intelligence`, `${name} startup`);
+  if (["Developer Tools", "Software/SaaS", "Cloud/Infrastructure", "Cybersecurity"].includes(sector)) {
+    terms.push(`${name} software`, `${name} technology`, `${name} startup`);
+  }
+  if (["Fintech", "Traditional Finance"].includes(sector)) terms.push(`${name} fintech`, `${name} financial technology`, `${name} financial services`);
+  if (sector === "Consulting") terms.push(`${name} consulting`, `${name} management consulting`);
+  if (sector === "Healthcare/Health Tech") terms.push(`${name} healthcare`, `${name} health company`);
+  if (sector === "Defense") terms.push(`${name} defense contractor`, `${name} aerospace company`);
+  return [...new Set(terms)];
+}
+
 async function searchWikidata(name) {
+  if (WIKIDATA_OVERRIDES[name]) return { id: WIKIDATA_OVERRIDES[name], label: name, override: true };
+
   const search = async (term) => {
     const url = `https://www.wikidata.org/w/api.php?action=wbsearchentities&search=${encodeURIComponent(term)}&language=en&type=item&format=json`;
     const json = await fetchJson(url);
     return Array.isArray(json.search) ? json.search : [];
   };
 
-  const primary = await search(name);
-  const companyish = primary.find((result) => isCompanyishSearchResult(result, name));
-  if (companyish) return companyish;
-  if (primary[0] && isProbablyExactName(primary[0], name)) return primary[0];
-
-  const secondary = await search(`${name} company`);
-  return secondary.find((result) => isCompanyishSearchResult(result, name)) || primary[0] || secondary[0] || null;
-}
-
-function isProbablyExactName(result, name) {
-  return String(result?.label || "").toLowerCase() === name.toLowerCase();
+  for (const term of searchTermsFor(name)) {
+    const results = await search(term);
+    const rejectedIds = new Set(WIKIDATA_REJECTS[name] || []);
+    const companyish = results.find((result) => !rejectedIds.has(result.id) && isCompanyishSearchResult(result, name));
+    if (companyish) return companyish;
+  }
+  return null;
 }
 
 function isCompanyishSearchResult(result, name) {
@@ -265,8 +291,9 @@ function isCompanyishSearchResult(result, name) {
   const description = String(result?.description || "").toLowerCase();
   const nameLower = name.toLowerCase();
   const hasName = label === nameLower || label.includes(nameLower) || nameLower.includes(label);
-  const hasCompanyWords = /company|corporation|startup|business|software|bank|airline|manufacturer|retailer|studio|platform|technology|media|restaurant|pharmaceutical|insurance|aerospace|telecommunications/.test(description);
-  return hasName && hasCompanyWords;
+  const hasCompanyWords = /company|corporation|startup|business|software|bank|firm|consulting|airline|manufacturer|retailer|studio|platform|technology|media|restaurant|pharmaceutical|insurance|aerospace|telecommunications|financial|healthcare|cybersecurity/.test(description);
+  const hasBadWords = /person|actor|actress|comedian|singer|surname|given name|country|language|state|city|planet|automobile brand|ship|vessel|album|song|disease|vaccine|galaxy|asteroid|star|video game|magazine|airport|railway station|chemical compound|protein-coding gene/.test(description);
+  return hasName && hasCompanyWords && !hasBadWords;
 }
 
 async function fetchEntity(id) {
@@ -398,7 +425,7 @@ function inferStage({ founded, stockExchange, ticker }) {
   return "scaleup";
 }
 
-function missingFields(company) {
+export function missingFields(company) {
   const missing = [];
   for (const field of ["website", "logo", "hq", "founded", "size", "description", "sector"]) {
     if (company[field] == null || company[field] === "" || (Array.isArray(company[field]) && company[field].length === 0)) {
@@ -408,7 +435,33 @@ function missingFields(company) {
   return missing;
 }
 
-async function enrichCompany(name) {
+export function failedRecord(name, result, reason = "incomplete") {
+  return {
+    name,
+    reason,
+    missing: result?.missing || ["wikidata", "wikipedia"],
+    wikidataId: result?.wikidataId || null,
+    wikidataLabel: result?.wikidataLabel || null,
+    partial: result?.company || {
+      id: slugify(name),
+      name,
+      logo: null,
+      website: null,
+      hq: null,
+      founded: null,
+      size: null,
+      description: null,
+      stage: "scaleup",
+      domains: [SECTOR_OVERRIDES[name] || "Technology"],
+      sector: SECTOR_OVERRIDES[name] || "Technology",
+      careersUrl: null,
+      ats: null,
+      atsSlug: null,
+    },
+  };
+}
+
+export async function enrichCompany(name) {
   const searchResult = await searchWikidata(name);
   const entity = searchResult?.id ? await fetchEntity(searchResult.id) : null;
 
@@ -426,7 +479,7 @@ async function enrichCompany(name) {
   const exchangeLabels = entity ? await resolveLabels(entityIds(entity, "P414")) : [];
   const ticker = entity ? stringClaims(entity, "P249")[0] || null : null;
   const stockExchange = exchangeLabels[0] || null;
-  const description = await wikipediaSummary(wikiTitle, name) || truncate(shortDescription || "", 200) || null;
+  const description = entity ? await wikipediaSummary(wikiTitle, name) || truncate(shortDescription || "", 200) || null : null;
   const domains = sectorsForCompany(name, industryLabels);
 
   const company = {
@@ -477,42 +530,20 @@ async function main() {
     results.forEach((result) => {
       const name = result.name;
       if (result.status === "rejected") {
-        failed.push({ name, reason: result.reason?.message || "Unexpected error", missing: ["wikidata", "wikipedia"] });
-        enriched.push({
-          id: slugify(name),
-          name,
-          logo: null,
-          website: null,
-          hq: null,
-          founded: null,
-          size: null,
-          description: null,
-          stage: "scaleup",
-          domains: [SECTOR_OVERRIDES[name] || "Technology"],
-          sector: SECTOR_OVERRIDES[name] || "Technology",
-          careersUrl: null,
-          ats: null,
-          atsSlug: null,
-        });
+        failed.push(failedRecord(name, null, result.reason?.message || "unexpected error"));
         console.log(`✗ ${name} (${result.reason?.message || "failed"})`);
         return;
       }
 
       const value = result.value;
-      enriched.push(value.company);
       if (!value.found) {
-        failed.push({ name, reason: "not found", missing: value.missing });
+        failed.push(failedRecord(name, value, "not found"));
         console.log(`✗ ${name} (not found)`);
       } else if (value.missing.length > 0) {
-        failed.push({
-          name,
-          reason: "incomplete",
-          missing: value.missing,
-          wikidataId: value.wikidataId,
-          wikidataLabel: value.wikidataLabel,
-        });
+        failed.push(failedRecord(name, value));
         console.log(`✗ ${name} (missing ${value.missing.join(", ")})`);
       } else {
+        enriched.push(value.company);
         console.log(`✓ ${name}`);
       }
     });
@@ -531,7 +562,9 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exitCode = 1;
-});
+if (import.meta.url === new URL(process.argv[1], "file:").href) {
+  main().catch((err) => {
+    console.error(err);
+    process.exitCode = 1;
+  });
+}

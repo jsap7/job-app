@@ -18,71 +18,18 @@
     "atsSlug": null
   },
   {
-    "id": "openai",
-    "name": "OpenAI",
-    "logo": null,
-    "website": null,
-    "hq": "San Francisco",
-    "founded": 2020,
-    "size": null,
-    "description": "OpenAI is an American artificial intelligence (AI) research organization headquartered in San Francisco, consisting of a for-profit public benefit corporation (PBC) partially controlled by a...",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "xai",
-    "name": "xAI",
-    "logo": "https://logo.clearbit.com/x.ai",
-    "website": "https://x.ai",
-    "hq": "San Francisco Bay Area",
-    "founded": 2023,
-    "size": null,
-    "description": "SpaceXAI is a division of American aerospace company SpaceX working in the area of artificial intelligence (AI), social media and technology.",
-    "stage": "startup",
-    "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "mistral",
     "name": "Mistral",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Mistral (L9013) is an amphibious assault ship, a type of helicopter carrier, of the French Navy. She is the fourth vessel to bear the name, and is the lead ship of the Mistral-class amphibious...",
-    "stage": "scaleup",
+    "logo": "https://logo.clearbit.com/mistral.ai",
+    "website": "https://mistral.ai/",
+    "hq": "Paris",
+    "founded": 2023,
+    "size": "201-500",
+    "description": "Mistral AI SAS is a French artificial intelligence (AI) company, headquartered in Paris. Founded in 2023, it has open-weight large language models (LLMs), with both open-source and proprietary AI...",
+    "stage": "startup",
     "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "cohere",
-    "name": "Cohere",
-    "logo": "https://logo.clearbit.com/cohere.com",
-    "website": "https://cohere.com/",
-    "hq": "Toronto",
-    "founded": 2019,
-    "size": null,
-    "description": "Cohere Inc. is a Canada-based international technology company focused on artificial intelligence. Cohere specializes in large language models and AI products for regulated industries, particularly...",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML"
+      "AI/ML",
+      "Software/SaaS"
     ],
     "sector": "AI/ML",
     "careersUrl": null,
@@ -108,270 +55,15 @@
     "atsSlug": null
   },
   {
-    "id": "elevenlabs",
-    "name": "ElevenLabs",
-    "logo": "https://logo.clearbit.com/elevenlabs.io",
-    "website": "https://elevenlabs.io/",
-    "hq": null,
-    "founded": null,
-    "size": "1-50",
-    "description": "ElevenLabs Inc. is a software company that specializes in developing natural-sounding speech synthesis software using deep learning.",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "runway",
-    "name": "Runway",
-    "logo": "https://logo.clearbit.com/runwayml.com",
-    "website": "https://runwayml.com/",
-    "hq": "Manhattan",
-    "founded": 2018,
-    "size": null,
-    "description": "Runway AI, Inc. is an American company headquartered in New York City that specializes in generative artificial intelligence research and technologies. The company is primarily focused on creating...",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML",
-      "Software/SaaS",
-      "Developer Tools"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "cursor",
-    "name": "Cursor",
-    "logo": "https://logo.clearbit.com/cursor.com",
-    "website": "https://www.cursor.com",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Cursor is an AI coding agent and development environment for Windows, macOS, and Linux. Cursor is proprietary software and developed by Anysphere, a San Francisco-based startup company founded in...",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "cognition",
-    "name": "Cognition",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Cognition encompasses mental processes that deal with knowledge. It includes psychological activities that acquire, store, retrieve, transform, or apply information. Cognitions are a pervasive part...",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "harvey",
-    "name": "Harvey",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Harvey is a surname, and may refer to:",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "glean",
-    "name": "Glean",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Glean is the seventeenth studio album by American alternative rock band They Might Be Giants, released on April 21, 2015. It is composed entirely of releases from the first four months of the band's...",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "hebbia",
-    "name": "Hebbia",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Hebbia is an American technology company that develops artificial intelligence and automation tools for financial and legal research. The company was founded in 2020 by George Sivulka, a former...",
-    "stage": "scaleup",
-    "domains": [
-      "AI/ML"
-    ],
-    "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "vercel",
-    "name": "Vercel",
-    "logo": "https://logo.clearbit.com/zeit.co",
-    "website": "https://zeit.co",
-    "hq": "San Francisco",
-    "founded": 2015,
-    "size": null,
-    "description": "Vercel Inc. is an American cloud application company. The company created and maintains the Next.js web development framework.",
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "supabase",
-    "name": "Supabase",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "open source backend platform for app development",
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "linear",
     "name": "Linear",
-    "logo": "https://logo.clearbit.com/ll.mit.edu",
-    "website": "http://www.ll.mit.edu/impact/watch-potentially-hazardous-asteroids",
-    "hq": null,
-    "founded": 1996,
-    "size": null,
-    "description": "The Lincoln Near-Earth Asteroid Research (LINEAR) project is a collaboration of the United States Air Force, NASA, and the Massachusetts Institute of Technology's Lincoln Laboratory for the...",
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "figma",
-    "name": "Figma",
-    "logo": "https://logo.clearbit.com/figma.com",
-    "website": "https://figma.com",
-    "hq": "San Francisco",
-    "founded": 2012,
-    "size": null,
-    "description": "Figma is a collaborative web application for interface design, with additional offline features enabled by desktop applications for macOS and Windows. The feature set of Figma focuses on user...",
+    "logo": "https://logo.clearbit.com/linear.com",
+    "website": "http://www.linear.com/",
+    "hq": "Milpitas",
+    "founded": 1981,
+    "size": "1001-5000",
+    "description": "Linear Technology Corporation was an American semiconductor company that designed, manufactured and marketed high performance analog integrated circuits. Applications for the company's products...",
     "stage": "public",
-    "domains": [
-      "Developer Tools",
-      "Software/SaaS"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "retool",
-    "name": "Retool",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Re-tooling or retooling may refer to:Changing tools Tool management change Soft retooling Reboot (fiction)",
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "postman",
-    "name": "Postman",
-    "logo": "https://logo.clearbit.com/postman.com",
-    "website": "https://www.postman.com",
-    "hq": null,
-    "founded": 2013,
-    "size": null,
-    "description": "Postman is an American global software company that offers an API platform for developers to design, build, test, and collaborate on APIs. Over 30 million registered users and 500,000 organizations...",
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "datadog",
-    "name": "Datadog",
-    "logo": "https://logo.clearbit.com/datadoghq.com",
-    "website": "https://www.datadoghq.com/",
-    "hq": "New York City",
-    "founded": 2010,
-    "size": null,
-    "description": "Datadog, Inc. is an American company that provides an observability service for cloud-scale applications, providing monitoring of servers, databases, tools, and services, through a SaaS-based data...",
-    "stage": "public",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "mongodb",
-    "name": "MongoDB",
-    "logo": "https://logo.clearbit.com/mongodb.com",
-    "website": "https://www.mongodb.com/products/platform",
-    "hq": null,
-    "founded": 2009,
-    "size": null,
-    "description": "MongoDB is a source-available, cross-platform, document-oriented database program. Classified as a NoSQL database product, MongoDB uses JSON-like documents with optional schemas. Released in...",
-    "stage": "scaleup",
     "domains": [
       "Developer Tools"
     ],
@@ -412,207 +104,6 @@
     "domains": [
       "Fintech",
       "Traditional Finance"
-    ],
-    "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "temporal",
-    "name": "Temporal",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Temporal may refer to:",
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "planetscale",
-    "name": "PlanetScale",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": null,
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "ramp",
-    "name": "Ramp",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "An inclined plane, also known as a ramp, is a flat supporting surface tilted at an angle from the vertical direction, with one end higher than the other, used as an aid for raising or lowering a...",
-    "stage": "scaleup",
-    "domains": [
-      "Fintech"
-    ],
-    "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "brex",
-    "name": "Brex",
-    "logo": "https://logo.clearbit.com/brex.com",
-    "website": "http://brex.com/",
-    "hq": "San Francisco",
-    "founded": 2017,
-    "size": null,
-    "description": "Brex, a subsidiary of Capital One, is an American fintech company that offers credit cards and cash management accounts as well as a spend management software platform to startup technology companies.",
-    "stage": "scaleup",
-    "domains": [
-      "Fintech"
-    ],
-    "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "plaid",
-    "name": "Plaid",
-    "logo": "https://logo.clearbit.com/plaid.com",
-    "website": "https://plaid.com/",
-    "hq": "San Francisco",
-    "founded": 2013,
-    "size": null,
-    "description": "Plaid Inc. is an American financial services company based in San Francisco, California. The company builds a data transfer network that powers fintech and digital finance products.",
-    "stage": "scaleup",
-    "domains": [
-      "Fintech"
-    ],
-    "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "robinhood",
-    "name": "Robinhood",
-    "logo": "https://logo.clearbit.com/robinhood.com",
-    "website": "https://www.robinhood.com",
-    "hq": "Palo Alto",
-    "founded": 2013,
-    "size": null,
-    "description": "Robinhood Markets, Inc. is an American financial services company based in Menlo Park, California. It provides an electronic trading platform that facilitates trades of stocks, exchange-traded...",
-    "stage": "public",
-    "domains": [
-      "Fintech",
-      "Traditional Finance"
-    ],
-    "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "chime",
-    "name": "Chime",
-    "logo": "https://logo.clearbit.com/chime.com",
-    "website": "http://chime.com/",
-    "hq": "San Francisco",
-    "founded": 2013,
-    "size": null,
-    "description": "Chime Financial, Inc. is an American financial technology company based in San Francisco, California. It provides fee-free mobile banking services through partnerships with two national banks,...",
-    "stage": "scaleup",
-    "domains": [
-      "Fintech",
-      "Traditional Finance"
-    ],
-    "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "carta",
-    "name": "Carta",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Carta may refer to:",
-    "stage": "scaleup",
-    "domains": [
-      "Fintech"
-    ],
-    "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "rippling",
-    "name": "Rippling",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Rippling is a privately owned international software company. Launched in 2017 in San Francisco, California, it operates a cloud-based software platform that allows businesses to manage their HR,...",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "deel",
-    "name": "Deel",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "A volume is a physical book. It may be printed or handwritten. The term is commonly used to identify a single book that is part of a larger collection. Volumes are typically identified sequentially...",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "mercury",
-    "name": "Mercury",
-    "logo": null,
-    "website": null,
-    "hq": "Dearborn",
-    "founded": 1939,
-    "size": null,
-    "description": "Mercury was a brand of medium-priced automobiles that was produced by American manufacturer Ford Motor Company between the 1939 and 2011 motor years. Created by Edsel Ford in 1938, Mercury was...",
-    "stage": "scaleup",
-    "domains": [
-      "Fintech",
-      "Transportation/Automotive"
     ],
     "sector": "Fintech",
     "careersUrl": null,
@@ -711,42 +202,6 @@
     "atsSlug": null
   },
   {
-    "id": "citi",
-    "name": "Citi",
-    "logo": "https://logo.clearbit.com/online.citibank.com",
-    "website": "https://online.citibank.com",
-    "hq": "Sioux Falls",
-    "founded": 1812,
-    "size": null,
-    "description": "Citibank, N.A. is the primary U.S. banking subsidiary of Citigroup, a financial services multinational corporation. Citibank was founded in 1812 as City Bank of New York, and later became First...",
-    "stage": "scaleup",
-    "domains": [
-      "Traditional Finance"
-    ],
-    "sector": "Traditional Finance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "capital-one",
-    "name": "Capital One",
-    "logo": "https://logo.clearbit.com/capitalone.com",
-    "website": "https://www.capitalone.com/",
-    "hq": "McLean",
-    "founded": 1994,
-    "size": null,
-    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the...",
-    "stage": "public",
-    "domains": [
-      "Traditional Finance"
-    ],
-    "sector": "Traditional Finance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "american-express",
     "name": "American Express",
     "logo": "https://logo.clearbit.com/americanexpress.com.tr",
@@ -800,79 +255,6 @@
       "Insurance"
     ],
     "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "paypal",
-    "name": "PayPal",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": 1999,
-    "size": null,
-    "description": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries that support online money transfers; it serves as an...",
-    "stage": "scaleup",
-    "domains": [
-      "Fintech",
-      "Traditional Finance"
-    ],
-    "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "citadel",
-    "name": "Citadel",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Citadel is a computer game developed by Michael Jakobsen for the BBC Micro, and released by Superior Software in 1985. It was also ported to the Acorn Electron. Centred around a castle, this...",
-    "stage": "scaleup",
-    "domains": [
-      "Traditional Finance"
-    ],
-    "sector": "Traditional Finance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "jane-street",
-    "name": "Jane Street",
-    "logo": "https://logo.clearbit.com/janestreet.com",
-    "website": "https://www.janestreet.com",
-    "hq": "New York City",
-    "founded": 2000,
-    "size": null,
-    "description": "Jane Street Capital is an American multinational quantitative trading firm headquartered in New York City. It employs approximately 3,000 people across its global offices, located in New York,...",
-    "stage": "scaleup",
-    "domains": [
-      "Traditional Finance"
-    ],
-    "sector": "Traditional Finance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "two-sigma",
-    "name": "Two Sigma",
-    "logo": "https://logo.clearbit.com/twosigma.com",
-    "website": "https://www.twosigma.com/",
-    "hq": "SoHo",
-    "founded": 2001,
-    "size": null,
-    "description": "Two Sigma Investments, LP is an American hedge fund headquartered in New York City. It uses a variety of technological methods, including artificial intelligence, machine learning, and distributed...",
-    "stage": "scaleup",
-    "domains": [
-      "Traditional Finance"
-    ],
-    "sector": "Traditional Finance",
     "careersUrl": null,
     "ats": null,
     "atsSlug": null
@@ -1022,26 +404,6 @@
     "stage": "public",
     "domains": [
       "Media/Entertainment"
-    ],
-    "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "spotify",
-    "name": "Spotify",
-    "logo": "https://logo.clearbit.com/spotify.com",
-    "website": "https://www.spotify.com",
-    "hq": "Stockholm",
-    "founded": 2006,
-    "size": null,
-    "description": "Spotify is a Swedish music streaming service service provider founded in April 2006 by the businessmen Daniel Ek and Martin Lorentzon. As of March 2026, it was one of the largest providers of music...",
-    "stage": "scaleup",
-    "domains": [
-      "Media/Entertainment",
-      "Software/SaaS",
-      "Developer Tools"
     ],
     "sector": "Media/Entertainment",
     "careersUrl": null,
@@ -1204,11 +566,11 @@
   {
     "id": "mckinsey",
     "name": "McKinsey",
-    "logo": "https://logo.clearbit.com/mckinsey.de",
-    "website": "https://www.mckinsey.de/",
-    "hq": "Düsseldorf",
+    "logo": "https://logo.clearbit.com/mckinsey.com",
+    "website": "https://www.mckinsey.com/",
+    "hq": "New York City",
     "founded": 1926,
-    "size": null,
+    "size": "5000+",
     "description": "McKinsey & Company is an American multinational strategy and management consulting firm that offers professional services to corporations, governments, and other organizations. Founded in 1926 by...",
     "stage": "scaleup",
     "domains": [
@@ -1222,12 +584,12 @@
   {
     "id": "bcg",
     "name": "BCG",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "A brightest cluster galaxy (BCG) is defined as the brightest galaxy in a cluster of galaxies. BCGs include the most massive galaxies in the universe. They are generally elliptical galaxies which lie...",
+    "logo": "https://logo.clearbit.com/bcg.com",
+    "website": "https://www.bcg.com/",
+    "hq": "Boston",
+    "founded": 1963,
+    "size": "5000+",
+    "description": "Boston Consulting Group, Inc. (BCG) is an American global management consulting firm founded in 1963 and headquartered in Boston, Massachusetts. It is one of the \"Big Three\" along with McKinsey &...",
     "stage": "scaleup",
     "domains": [
       "Consulting"
@@ -1240,30 +602,12 @@
   {
     "id": "bain",
     "name": "Bain",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Bain or Bains is an English, French, Punjabi and Scottish surname. It may also be a variant form of a German surname.",
-    "stage": "scaleup",
-    "domains": [
-      "Consulting"
-    ],
-    "sector": "Consulting",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "deloitte",
-    "name": "Deloitte",
-    "logo": "https://logo.clearbit.com/www2.deloitte.com",
-    "website": "http://www2.deloitte.com/nl/nl.html",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Deloitte is a British multinational professional services network based in London, England. It is the largest professional services network in the world by revenue and number of employees, and is...",
+    "logo": "https://logo.clearbit.com/bain.com",
+    "website": "https://www.bain.com/",
+    "hq": "Boston",
+    "founded": 1973,
+    "size": "5000+",
+    "description": "Bain & Company is an American management consulting company headquartered in Boston, Massachusetts. The firm is one of the largest management consultancy firms in the world and provides advice to...",
     "stage": "scaleup",
     "domains": [
       "Consulting"
@@ -1292,68 +636,14 @@
     "atsSlug": null
   },
   {
-    "id": "booz-allen-hamilton",
-    "name": "Booz Allen Hamilton",
-    "logo": "https://logo.clearbit.com/boozallen.com",
-    "website": "http://www.boozallen.com",
-    "hq": "Tysons",
-    "founded": 1914,
-    "size": null,
-    "description": "Booz Allen Hamilton Holding Corporation is the parent of Booz Allen Hamilton Inc., an American company specializing in digital transformation and artificial intelligence. The company is...",
-    "stage": "public",
-    "domains": [
-      "Consulting"
-    ],
-    "sector": "Consulting",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "delta-air-lines",
-    "name": "Delta Air Lines",
-    "logo": "https://logo.clearbit.com/delta.com",
-    "website": "https://www.delta.com/",
-    "hq": "Atlanta",
-    "founded": 1925,
-    "size": null,
-    "description": "Delta Air Lines, Inc. is a major airline in the United States headquartered in Atlanta, Georgia, operating nine hubs, with Hartsfield–Jackson Atlanta International Airport being its largest in terms...",
-    "stage": "public",
-    "domains": [
-      "Airlines"
-    ],
-    "sector": "Airlines",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "united-airlines",
-    "name": "United Airlines",
-    "logo": "https://logo.clearbit.com/united.com",
-    "website": "https://www.united.com/",
-    "hq": "Willis Tower",
-    "founded": 1926,
-    "size": null,
-    "description": "United Airlines, Inc. is a major airline in the United States headquartered in Chicago, Illinois. It operates an extensive domestic and international route network across the United States and to...",
-    "stage": "public",
-    "domains": [
-      "Airlines"
-    ],
-    "sector": "Airlines",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "american-airlines",
     "name": "American Airlines",
     "logo": "https://logo.clearbit.com/aa.com",
-    "website": "https://www.aa.com",
+    "website": "https://www.aa.com/",
     "hq": "Fort Worth",
-    "founded": 1926,
-    "size": null,
-    "description": "American Airlines, Inc. is a major airline in the United States headquartered in Fort Worth, Texas, within the Dallas–Fort Worth metroplex, and is the largest airline in the world in terms of...",
+    "founded": 2013,
+    "size": "5000+",
+    "description": "American Airlines Group Inc. is an American publicly traded airline holding company headquartered in Fort Worth, Texas. It was formed on December 9, 2013, by the merger of AMR Corporation, the...",
     "stage": "public",
     "domains": [
       "Airlines"
@@ -1418,24 +708,6 @@
     "atsSlug": null
   },
   {
-    "id": "at-and-t",
-    "name": "AT&T",
-    "logo": "https://logo.clearbit.com/att.com",
-    "website": "http://www.att.com/",
-    "hq": "Bedminster",
-    "founded": 1885,
-    "size": null,
-    "description": "AT&T Corporation, an abbreviation of its former name, the American Telephone and Telegraph Company, was an American telecommunications company that provided voice, video, data, and Internet...",
-    "stage": "scaleup",
-    "domains": [
-      "Telecom"
-    ],
-    "sector": "Telecom",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "t-mobile",
     "name": "T-Mobile",
     "logo": "https://logo.clearbit.com/t-mobile.com",
@@ -1444,24 +716,6 @@
     "founded": 2001,
     "size": "5000+",
     "description": "T-Mobile US, Inc. is an American wireless network operator headquartered in Bellevue, Washington. Its majority shareholder and namesake is the German telecommunications company Deutsche Telekom....",
-    "stage": "public",
-    "domains": [
-      "Telecom"
-    ],
-    "sector": "Telecom",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "comcast",
-    "name": "Comcast",
-    "logo": "https://logo.clearbit.com/corporate.comcast.com",
-    "website": "http://corporate.comcast.com",
-    "hq": "Philadelphia",
-    "founded": 1963,
-    "size": null,
-    "description": "Comcast Corporation, formerly known as Comcast Holdings, is an American multinational mass media, telecommunications, and entertainment conglomerate. Comcast's corporate headquarters is at the...",
     "stage": "public",
     "domains": [
       "Telecom"
@@ -1508,24 +762,6 @@
     "atsSlug": null
   },
   {
-    "id": "best-buy",
-    "name": "Best Buy",
-    "logo": "https://logo.clearbit.com/bestbuy.com",
-    "website": "https://www.bestbuy.com/",
-    "hq": "Richfield",
-    "founded": 1966,
-    "size": null,
-    "description": "Best Buy Co., Inc. is an American multinational consumer electronics retailer headquartered in Richfield, Minnesota. Originally founded by Richard M. Schulze and James Wheeler in 1966 as an audio...",
-    "stage": "public",
-    "domains": [
-      "Retail/E-commerce"
-    ],
-    "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "home-depot",
     "name": "Home Depot",
     "logo": "https://logo.clearbit.com/homedepot.com",
@@ -1535,24 +771,6 @@
     "size": "5000+",
     "description": "The Home Depot, Inc. is an American multinational home improvement retail corporation which sells tools, construction products, appliances, and services including fuel and transportation rentals....",
     "stage": "public",
-    "domains": [
-      "Retail/E-commerce"
-    ],
-    "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "lowes",
-    "name": "Lowes",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Lowes or similar words may refer to:",
-    "stage": "scaleup",
     "domains": [
       "Retail/E-commerce"
     ],
@@ -1606,42 +824,6 @@
     "founded": 1969,
     "size": "5000+",
     "description": "The Gap, Inc., commonly known as Gap Inc., headquartered in San Francisco, California, is an American multinational clothing and accessories retailer. The company operates four primary divisions:...",
-    "stage": "public",
-    "domains": [
-      "Retail/E-commerce"
-    ],
-    "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "wayfair",
-    "name": "Wayfair",
-    "logo": "https://logo.clearbit.com/wayfair.com",
-    "website": "https://www.wayfair.com/",
-    "hq": "Boston",
-    "founded": 2002,
-    "size": null,
-    "description": "Wayfair Inc. is an American multinational e-commerce company based in Boston, Massachusetts that sells furniture and home goods online. Formerly known as CSN Stores, it was founded in 2002, and...",
-    "stage": "public",
-    "domains": [
-      "Retail/E-commerce"
-    ],
-    "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "etsy",
-    "name": "Etsy",
-    "logo": "https://logo.clearbit.com/etsy.com",
-    "website": "https://www.etsy.com/",
-    "hq": "Dumbo",
-    "founded": 2005,
-    "size": null,
-    "description": "Etsy, Inc. is an American e-commerce company focused on handmade or vintage items and craft supplies. Its marketplace includes categories such as jewelry, apparel, home decor, furniture, toys, and...",
     "stage": "public",
     "domains": [
       "Retail/E-commerce"
@@ -1706,24 +888,6 @@
     "atsSlug": null
   },
   {
-    "id": "chick-fil-a",
-    "name": "Chick-fil-A",
-    "logo": "https://logo.clearbit.com/chick-fil-a.com",
-    "website": "https://www.chick-fil-a.com",
-    "hq": "Georgia",
-    "founded": 1946,
-    "size": null,
-    "description": "Chick-fil-A, Inc. is an American fast food restaurant chain and the largest chain specializing in chicken sandwiches. Headquartered in College Park, Georgia, Chick-fil-A operates restaurants across...",
-    "stage": "scaleup",
-    "domains": [
-      "Food/Restaurant"
-    ],
-    "sector": "Food/Restaurant",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "mcdonald-s",
     "name": "McDonald's",
     "logo": "https://logo.clearbit.com/mcdonalds.com",
@@ -1760,42 +924,6 @@
     "atsSlug": null
   },
   {
-    "id": "sweetgreen",
-    "name": "Sweetgreen",
-    "logo": "https://logo.clearbit.com/sweetgreen.com",
-    "website": "http://sweetgreen.com/",
-    "hq": "Culver City",
-    "founded": 2007,
-    "size": null,
-    "description": "Sweetgreen is an American fast casual restaurant chain that serves salads. It was founded in November 2006 by Nicolas Jammet, Nathaniel Ru, and Jonathan Neman. In August 2007, they opened their...",
-    "stage": "public",
-    "domains": [
-      "Food/Restaurant"
-    ],
-    "sector": "Food/Restaurant",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "toast",
-    "name": "Toast",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Toast most commonly refers to:Toast (food), bread browned with dry heat Toast (honor), a ritual in which a drink is taken",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "cvs-health",
     "name": "CVS Health",
     "logo": "https://logo.clearbit.com/cvshealth.com",
@@ -1815,81 +943,6 @@
     "atsSlug": null
   },
   {
-    "id": "walgreens",
-    "name": "Walgreens",
-    "logo": "https://logo.clearbit.com/walgreensbootsalliance.com",
-    "website": "https://www.walgreensbootsalliance.com/",
-    "hq": "Deerfield",
-    "founded": 2015,
-    "size": null,
-    "description": "Walgreens Boots Alliance, Inc. (WBA) was an American multinational holding company headquartered in Deerfield, Illinois. The company was formed on December 31, 2014, after Walgreens bought the 55%...",
-    "stage": "public",
-    "domains": [
-      "Pharmacy",
-      "Retail/E-commerce"
-    ],
-    "sector": "Pharmacy",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "rite-aid",
-    "name": "Rite Aid",
-    "logo": "https://logo.clearbit.com/riteaid.com",
-    "website": "https://www.riteaid.com/",
-    "hq": "East Pennsboro Township",
-    "founded": 1962,
-    "size": null,
-    "description": "Rite Aid Corporation was an American drugstore chain based in Philadelphia. Founded in 1962 in Scranton, Pennsylvania, at its peak it operated more than 5,000 stores. By May 2025, it operated only...",
-    "stage": "public",
-    "domains": [
-      "Pharmacy",
-      "Retail/E-commerce"
-    ],
-    "sector": "Pharmacy",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "doordash",
-    "name": "DoorDash",
-    "logo": "https://logo.clearbit.com/doordash.com",
-    "website": "https://www.doordash.com/",
-    "hq": "San Francisco",
-    "founded": 2012,
-    "size": null,
-    "description": "DoorDash, Inc. is an American company operating online food ordering and food delivery. It trades under the symbol DASH. With a 56% market share, DoorDash is the largest food delivery platform in...",
-    "stage": "public",
-    "domains": [
-      "Delivery/Logistics"
-    ],
-    "sector": "Delivery/Logistics",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "instacart",
-    "name": "Instacart",
-    "logo": "https://logo.clearbit.com/instacart.com",
-    "website": "https://instacart.com/",
-    "hq": "San Francisco",
-    "founded": 2012,
-    "size": null,
-    "description": "Maplebear Inc., doing business as Instacart, is an American retail media and delivery company based in San Francisco that operates a grocery delivery and pick-up service in the United States and...",
-    "stage": "public",
-    "domains": [
-      "Delivery/Logistics",
-      "Retail/E-commerce"
-    ],
-    "sector": "Delivery/Logistics",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "uber",
     "name": "Uber",
     "logo": "https://logo.clearbit.com/uber.com",
@@ -1898,24 +951,6 @@
     "founded": 2009,
     "size": "5000+",
     "description": "Uber Technologies, Inc. is an American multinational transportation company that provides ride-hailing services, courier services, food delivery, and freight transport. It is headquartered in San...",
-    "stage": "public",
-    "domains": [
-      "Delivery/Logistics"
-    ],
-    "sector": "Delivery/Logistics",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "lyft",
-    "name": "Lyft",
-    "logo": "https://logo.clearbit.com/lyft.com",
-    "website": "https://www.lyft.com/",
-    "hq": "San Francisco",
-    "founded": 2013,
-    "size": null,
-    "description": "Lyft, Inc. is an American company offering ride-hailing services, motorized scooters, and bicycle-sharing systems in the United States and Canada, and, via its Free Now mobile app, Europe. Lyft is...",
     "stage": "public",
     "domains": [
       "Delivery/Logistics"
@@ -1944,24 +979,6 @@
     "atsSlug": null
   },
   {
-    "id": "ups",
-    "name": "UPS",
-    "logo": "https://logo.clearbit.com/ups.com",
-    "website": "https://www.ups.com/aircargo/",
-    "hq": "Louisville",
-    "founded": 1988,
-    "size": null,
-    "description": "UPS Airlines is a major American cargo airline based in Louisville, Kentucky. One of the largest cargo airlines worldwide in terms of freight volume flown, UPS Airlines flies to 815 destinations...",
-    "stage": "scaleup",
-    "domains": [
-      "Delivery/Logistics"
-    ],
-    "sector": "Delivery/Logistics",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "flexport",
     "name": "Flexport",
     "logo": "https://logo.clearbit.com/flexport.com",
@@ -1970,42 +987,6 @@
     "founded": 2013,
     "size": "1001-5000",
     "description": "Flexport Inc. is an American multinational corporation that focuses on supply chain management and logistics, including order management, delivery, trade financing, insurance, freight forwarding,...",
-    "stage": "scaleup",
-    "domains": [
-      "Delivery/Logistics"
-    ],
-    "sector": "Delivery/Logistics",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "convoy",
-    "name": "Convoy",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Convoy is a village and civil parish in the east of County Donegal, Ireland. The village is located in the Finn Valley district and is part of the Barony of Raphoe South. It is situated on the Burn...",
-    "stage": "scaleup",
-    "domains": [
-      "Delivery/Logistics"
-    ],
-    "sector": "Delivery/Logistics",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "motive",
-    "name": "Motive",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Causality is an influence by which one event, process, state, or subject contributes to the production of another event, process, state, or object where the cause is at least partly responsible for...",
     "stage": "scaleup",
     "domains": [
       "Delivery/Logistics"
@@ -2054,42 +1035,6 @@
     "atsSlug": null
   },
   {
-    "id": "roblox",
-    "name": "Roblox",
-    "logo": "https://logo.clearbit.com/roblox.com",
-    "website": "https://www.roblox.com/",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Roblox is an online game platform and game creation system developed by Roblox Corporation that allows users to program and play games created by themselves or other users. It was created by David...",
-    "stage": "scaleup",
-    "domains": [
-      "Gaming"
-    ],
-    "sector": "Gaming",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "unity",
-    "name": "Unity",
-    "logo": "https://logo.clearbit.com/unity.com",
-    "website": "https://unity.com",
-    "hq": null,
-    "founded": 2005,
-    "size": null,
-    "description": "Unity is a cross-platform game engine developed by Unity Technologies, first announced and released in June 2005 at the Apple Worldwide Developers Conference as a Mac OS X game engine. The engine...",
-    "stage": "scaleup",
-    "domains": [
-      "Gaming"
-    ],
-    "sector": "Gaming",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "electronic-arts",
     "name": "Electronic Arts",
     "logo": "https://logo.clearbit.com/ea.com",
@@ -2117,24 +1062,6 @@
     "size": "5000+",
     "description": "Activision Blizzard, Inc. is an American video game holding company based in Santa Monica, California. Activision Blizzard currently includes three operating units: Activision, Blizzard...",
     "stage": "public",
-    "domains": [
-      "Gaming"
-    ],
-    "sector": "Gaming",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "niantic",
-    "name": "Niantic",
-    "logo": "https://logo.clearbit.com/nianticlabs.com",
-    "website": "https://www.nianticlabs.com/",
-    "hq": "San Francisco",
-    "founded": 2010,
-    "size": null,
-    "description": "Niantic, Inc. is an American software development company and video game developer based in San Francisco. Niantic is known for developing the augmented reality mobile games Ingress and Pokémon Go....",
-    "stage": "scaleup",
     "domains": [
       "Gaming"
     ],
@@ -2220,24 +1147,6 @@
     "atsSlug": null
   },
   {
-    "id": "l3harris",
-    "name": "L3Harris",
-    "logo": "https://logo.clearbit.com/l3harris.com",
-    "website": "https://www.l3harris.com",
-    "hq": "Melbourne",
-    "founded": 2019,
-    "size": null,
-    "description": "L3Harris Technologies, Inc. is an American technology company, defense contractor, and information technology services provider that produces products for command and control systems, wireless...",
-    "stage": "public",
-    "domains": [
-      "Defense"
-    ],
-    "sector": "Defense",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "mitre",
     "name": "MITRE",
     "logo": "https://logo.clearbit.com/mitre.org",
@@ -2251,295 +1160,6 @@
       "Defense"
     ],
     "sector": "Defense",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "anduril",
-    "name": "Anduril",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "The weapons and armour of Middle-earth are all those mentioned J. R. R. Tolkien's Middle-earth fantasy writings, such as The Hobbit, The Lord of the Rings and The Silmarillion.",
-    "stage": "scaleup",
-    "domains": [
-      "Defense"
-    ],
-    "sector": "Defense",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "tiktok",
-    "name": "TikTok",
-    "logo": "https://logo.clearbit.com/tiktok.com",
-    "website": "https://tiktok.com",
-    "hq": null,
-    "founded": 2016,
-    "size": null,
-    "description": "TikTok is a social media and short-form online video platform. It hosts user-submitted videos, which range in duration from three seconds to 60 minutes. It can be accessed through a mobile app or...",
-    "stage": "scaleup",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "snapchat",
-    "name": "Snapchat",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Snapchat is an American multimedia social media and instant messaging app and service developed by Snap Inc., originally Snapchat Inc. One of the principal features of the app are that pictures and...",
-    "stage": "scaleup",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "pinterest",
-    "name": "Pinterest",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Pinterest is an American social media service for publishing and discovery of information in the form of digital pinboards. This includes recipes, home, style, motivation, and inspiration on the...",
-    "stage": "scaleup",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "reddit",
-    "name": "Reddit",
-    "logo": "https://logo.clearbit.com/redditinc.com",
-    "website": "https://www.redditinc.com/",
-    "hq": "San Francisco",
-    "founded": 2005,
-    "size": null,
-    "description": "Reddit is an American proprietary social news aggregation and forum social media platform. Registered users submit content to the site such as links, text posts, images, and videos, which are then...",
-    "stage": "public",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "duolingo",
-    "name": "Duolingo",
-    "logo": "https://logo.clearbit.com/en.duolingo.com",
-    "website": "https://en.duolingo.com",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Duolingo, Inc. is an American educational technology company that produces learning apps and provides language certification. Duolingo offers courses on 42 languages, ranging from English, French,...",
-    "stage": "scaleup",
-    "domains": [
-      "Edtech"
-    ],
-    "sector": "Edtech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "bumble",
-    "name": "Bumble",
-    "logo": "https://logo.clearbit.com/bumble.com",
-    "website": "http://bumble.com/",
-    "hq": null,
-    "founded": 2014,
-    "size": null,
-    "description": "Bumble is an American mobile app for online dating and social networking. It was founded by Whitney Wolfe Herd and was launched in December 2014. Bumble is operated by Bumble Inc., which also owns...",
-    "stage": "public",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "match-group",
-    "name": "Match Group",
-    "logo": "https://logo.clearbit.com/mtch.com",
-    "website": "http://mtch.com/",
-    "hq": "Kerrville",
-    "founded": 2009,
-    "size": null,
-    "description": "Match Group, Inc. is an American internet and technology company headquartered in Dallas, Texas. It owns and operates the largest global portfolio of popular online dating services including Tinder,...",
-    "stage": "public",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "calm",
-    "name": "Calm",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Calm or CALM may refer to:",
-    "stage": "scaleup",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "headspace",
-    "name": "Headspace",
-    "logo": "https://logo.clearbit.com/headspace.com",
-    "website": "https://www.headspace.com/",
-    "hq": "Los Angeles",
-    "founded": 2010,
-    "size": null,
-    "description": "Headspace is a digital mental health company that provides guided meditation, mindfulness, and online therapy services through its mobile app and website. Founded in May 2010 by Andy Puddicombe and...",
-    "stage": "scaleup",
-    "domains": [
-      "Consumer Apps",
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "strava",
-    "name": "Strava",
-    "logo": "https://logo.clearbit.com/strava.com",
-    "website": "https://www.strava.com/",
-    "hq": null,
-    "founded": 2009,
-    "size": null,
-    "description": "Strava is an American internet service for tracking physical exercise which incorporates social networking features. It started out tracking mostly outdoor cycling and running activities using...",
-    "stage": "scaleup",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "alltrails",
-    "name": "AllTrails",
-    "logo": "https://logo.clearbit.com/alltrails.com",
-    "website": "https://www.alltrails.com",
-    "hq": null,
-    "founded": 2010,
-    "size": null,
-    "description": "AllTrails is a fitness and travel mobile app used in outdoor recreational activities. This app is commonly used for outdoor activities such as hiking, mountain biking, climbing and snow sports. The...",
-    "stage": "scaleup",
-    "domains": [
-      "Consumer Apps"
-    ],
-    "sector": "Consumer Apps",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "soundcloud",
-    "name": "SoundCloud",
-    "logo": "https://logo.clearbit.com/soundcloud.com",
-    "website": "https://soundcloud.com",
-    "hq": null,
-    "founded": 2007,
-    "size": null,
-    "description": "SoundCloud is a German audio streaming service owned and operated by SoundCloud Global Limited & Co. KG. The service allows its users to upload, promote, and share audio. Founded in 2007 by...",
-    "stage": "scaleup",
-    "domains": [
-      "Media/Entertainment"
-    ],
-    "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "whatnot",
-    "name": "Whatnot",
-    "logo": "https://logo.clearbit.com/whatnot.com",
-    "website": "https://www.whatnot.com",
-    "hq": "Los Angeles",
-    "founded": 2019,
-    "size": null,
-    "description": "Whatnot is a digital marketplace and live-stream shopping platform where users can buy and sell items in online video auctions. The company was incorporated in Delaware but is based in Marina Del...",
-    "stage": "scaleup",
-    "domains": [
-      "Retail/E-commerce"
-    ],
-    "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "stockx",
-    "name": "StockX",
-    "logo": null,
-    "website": null,
-    "hq": "Jílové u Prahy",
-    "founded": 2019,
-    "size": null,
-    "description": "ScamStockX is an online marketplace and clothing reseller, primarily of sneakers. Since November 2020, it has also opened up to electronic products such as game consoles, smartphones and computer...",
-    "stage": "scaleup",
-    "domains": [
-      "Retail/E-commerce"
-    ],
-    "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "goat",
-    "name": "GOAT",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "The goat or domestic goat is a species of goat-antelope that is mostly kept as livestock. It was domesticated from the wild goat of Southwest Asia and Eastern Europe. The goat is a member of the...",
-    "stage": "scaleup",
-    "domains": [
-      "Retail/E-commerce"
-    ],
-    "sector": "Retail/E-commerce",
     "careersUrl": null,
     "ats": null,
     "atsSlug": null
@@ -2600,60 +1220,6 @@
     "atsSlug": null
   },
   {
-    "id": "expedia",
-    "name": "Expedia",
-    "logo": "https://logo.clearbit.com/expediagroup.com",
-    "website": "https://www.expediagroup.com/",
-    "hq": "Seattle",
-    "founded": 1996,
-    "size": null,
-    "description": "Expedia Group, Inc. is an American travel technology company that owns and operates travel fare aggregators and travel metasearch engines, including Expedia, Hotels.com, Vrbo, Travelocity,...",
-    "stage": "public",
-    "domains": [
-      "Platforms/Websites"
-    ],
-    "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "zillow",
-    "name": "Zillow",
-    "logo": "https://logo.clearbit.com/zillow.com",
-    "website": "https://www.zillow.com/",
-    "hq": "Seattle",
-    "founded": 2006,
-    "size": null,
-    "description": "Zillow Group, Inc., or simply Zillow, is an American tech real-estate marketplace company that was founded in 2006 by co-executive chairmen Rich Barton and Lloyd Frink, former Microsoft executives...",
-    "stage": "public",
-    "domains": [
-      "Platforms/Websites"
-    ],
-    "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "redfin",
-    "name": "Redfin",
-    "logo": "https://logo.clearbit.com/redfin.com",
-    "website": "https://www.redfin.com",
-    "hq": "Seattle",
-    "founded": 2004,
-    "size": null,
-    "description": "Redfin, a subsidiary of Rocket Companies, provides real estate agent services for buying, selling, and renting homes in the United States and Canada.",
-    "stage": "public",
-    "domains": [
-      "Platforms/Websites"
-    ],
-    "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "yelp",
     "name": "Yelp",
     "logo": "https://logo.clearbit.com/yelp.com",
@@ -2662,24 +1228,6 @@
     "founded": 2004,
     "size": "1001-5000",
     "description": "Yelp Inc. is an American company that develops the Yelp.com website and the Yelp mobile app, which publishes crowd-sourced reviews about businesses. It also operates Yelp Guest Manager, a table...",
-    "stage": "public",
-    "domains": [
-      "Platforms/Websites"
-    ],
-    "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "squarespace",
-    "name": "Squarespace",
-    "logo": "https://logo.clearbit.com/squarespace.com",
-    "website": "https://www.squarespace.com",
-    "hq": "New York City",
-    "founded": 2004,
-    "size": null,
-    "description": "Squarespace, Inc. is an American website building, hosting, and domain registration company based in New York City. It provides software as a service for website building, e-commerce, domain...",
     "stage": "public",
     "domains": [
       "Platforms/Websites"
@@ -2709,24 +1257,6 @@
     "atsSlug": null
   },
   {
-    "id": "webflow",
-    "name": "Webflow",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Webflow, Inc. is an American company, based in San Francisco, that provides software as a service for website building and hosting. Their online visual editor platform allows users to design, build,...",
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "tripadvisor",
     "name": "Tripadvisor",
     "logo": "https://logo.clearbit.com/tripadvisor.com",
@@ -2740,114 +1270,6 @@
       "Platforms/Websites"
     ],
     "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "canva",
-    "name": "Canva",
-    "logo": "https://logo.clearbit.com/canva.com",
-    "website": "https://www.canva.com/",
-    "hq": null,
-    "founded": 2013,
-    "size": null,
-    "description": "Canva Pty Ltd. is an Australian multinational proprietary software company launched in 2013 based in Sydney, Australia. The platform provides a graphic design platform to create visual content for...",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "miro",
-    "name": "Miro",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Miro is a masculine given name.",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "loom",
-    "name": "Loom",
-    "logo": "https://logo.clearbit.com/loom.de",
-    "website": "https://loom.de",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "A loom is a device used to weave cloth.",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "airtable",
-    "name": "Airtable",
-    "logo": "https://logo.clearbit.com/airtable.com",
-    "website": "https://airtable.com",
-    "hq": null,
-    "founded": 2012,
-    "size": null,
-    "description": "Airtable is an American cloud collaboration service company headquartered in San Francisco. It was founded in 2012 by Howie Liu, Andrew Ofstad, and Emmett Nicholas. It provides spreadsheet,...",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "asana",
-    "name": "Asana",
-    "logo": "https://logo.clearbit.com/asana.com",
-    "website": "https://asana.com",
-    "hq": null,
-    "founded": 2011,
-    "size": null,
-    "description": "Asana, Inc. is an American software company based in San Francisco whose flagship Asana service is a web and mobile \"work management\" platform designed to help teams organize, track, and manage...",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "monday-com",
-    "name": "Monday.com",
-    "logo": "https://logo.clearbit.com/monday.com",
-    "website": "https://monday.com/",
-    "hq": "Tel Aviv",
-    "founded": 2012,
-    "size": null,
-    "description": "Monday.com Ltd. is a global software company that develops a browser-based AI platform for managing work processes. The platform was launched in 2014 and in July 2019, the company raised $150...",
-    "stage": "scaleup",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
     "careersUrl": null,
     "ats": null,
     "atsSlug": null
@@ -2890,43 +1312,6 @@
     "atsSlug": null
   },
   {
-    "id": "twilio",
-    "name": "Twilio",
-    "logo": "https://logo.clearbit.com/twilio.com",
-    "website": "http://www.twilio.com/",
-    "hq": "San Francisco",
-    "founded": 2008,
-    "size": null,
-    "description": "Twilio Inc. is an American cloud communications company based in San Francisco, California, which provides programmable communication tools for making and receiving phone calls, sending and...",
-    "stage": "public",
-    "domains": [
-      "Software/SaaS",
-      "Developer Tools"
-    ],
-    "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "okta",
-    "name": "Okta",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Oktay is a Turkish masculine given name. It is also used as a surname. Notable people with the name are as follows:",
-    "stage": "scaleup",
-    "domains": [
-      "Cybersecurity"
-    ],
-    "sector": "Cybersecurity",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "crowdstrike",
     "name": "CrowdStrike",
     "logo": "https://logo.clearbit.com/crowdstrike.com",
@@ -2940,24 +1325,6 @@
       "Cybersecurity"
     ],
     "sector": "Cybersecurity",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "pagerduty",
-    "name": "PagerDuty",
-    "logo": "https://logo.clearbit.com/pagerduty.com",
-    "website": "http://www.pagerduty.com",
-    "hq": "San Francisco",
-    "founded": 2009,
-    "size": null,
-    "description": "PagerDuty, Inc. is an American cloud computing company specializing in a SaaS incident management platform for IT operations departments.",
-    "stage": "public",
-    "domains": [
-      "Software/SaaS"
-    ],
-    "sector": "Software/SaaS",
     "careersUrl": null,
     "ats": null,
     "atsSlug": null
@@ -3000,60 +1367,6 @@
     "atsSlug": null
   },
   {
-    "id": "framer",
-    "name": "Framer",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "A framer is someone who builds or creates frames. In construction work, frames may be built from wood or metal and provide support and shape to a structure. In a related sense, framers may create...",
-    "stage": "scaleup",
-    "domains": [
-      "Developer Tools"
-    ],
-    "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "new-york-times",
-    "name": "New York Times",
-    "logo": "https://logo.clearbit.com/nytco.com",
-    "website": "http://www.nytco.com/",
-    "hq": "New York Times Building",
-    "founded": 1851,
-    "size": null,
-    "description": "The New York Times Company is an American mass media corporation that publishes The New York Times and its associated publications such as The New York Times International Edition and other media...",
-    "stage": "public",
-    "domains": [
-      "Media/Entertainment"
-    ],
-    "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "the-athletic",
-    "name": "The Athletic",
-    "logo": "https://logo.clearbit.com/theathletic.com",
-    "website": "https://theathletic.com",
-    "hq": "San Francisco",
-    "founded": 2016,
-    "size": null,
-    "description": "The Athletic is an American subscription-based sports journalism department of The New York Times. It provides national and local coverage in 47 North American cities as well as the United Kingdom....",
-    "stage": "scaleup",
-    "domains": [
-      "Media/Entertainment"
-    ],
-    "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "vox-media",
     "name": "Vox Media",
     "logo": "https://logo.clearbit.com/voxmedia.com",
@@ -3090,43 +1403,6 @@
     "atsSlug": null
   },
   {
-    "id": "warner-bros",
-    "name": "Warner Bros",
-    "logo": "https://logo.clearbit.com/warnerbros.com",
-    "website": "https://www.warnerbros.com/",
-    "hq": "Burbank",
-    "founded": 1923,
-    "size": null,
-    "description": "Warner Bros. Entertainment Inc. (WBEI), also commonly known as simply Warner Bros., is an American multinational entertainment corporation and the flagship holder of the Warner Bros. brand owned by...",
-    "stage": "scaleup",
-    "domains": [
-      "Media/Entertainment",
-      "Gaming"
-    ],
-    "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "paramount",
-    "name": "Paramount",
-    "logo": "https://logo.clearbit.com/paramount.com",
-    "website": "https://www.paramount.com/",
-    "hq": "Los Angeles",
-    "founded": 1912,
-    "size": null,
-    "description": "Paramount Pictures Corporation, commonly known as Paramount Pictures or simply Paramount, is an American film production and distribution company and the flagship namesake subsidiary of Paramount...",
-    "stage": "scaleup",
-    "domains": [
-      "Media/Entertainment"
-    ],
-    "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "universal",
     "name": "Universal",
     "logo": "https://logo.clearbit.com/universalmusic.com",
@@ -3140,278 +1416,6 @@
       "Media/Entertainment"
     ],
     "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "espn",
-    "name": "ESPN",
-    "logo": "https://logo.clearbit.com/espn.com",
-    "website": "https://www.espn.com/",
-    "hq": "Bristol",
-    "founded": 1979,
-    "size": null,
-    "description": "ESPN, LLC, previously known as ESPN, Inc., is an American multinational sports media conglomerate founded by Bill Rasmussen on September 7, 1979 and currently majority-owned by the Walt Disney...",
-    "stage": "scaleup",
-    "domains": [
-      "Media/Entertainment"
-    ],
-    "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "genius-sports",
-    "name": "Genius Sports",
-    "logo": "https://logo.clearbit.com/geniussports.com",
-    "website": "https://geniussports.com/",
-    "hq": "London",
-    "founded": null,
-    "size": null,
-    "description": "Genius Sports is a sports data and technology company that provides data management, video streaming and integrity services to sports leagues, bookmakers and media companies.",
-    "stage": "scaleup",
-    "domains": [
-      "Sports Tech"
-    ],
-    "sector": "Sports Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "stats-perform",
-    "name": "Stats Perform",
-    "logo": "https://logo.clearbit.com/stats.com",
-    "website": "http://www.stats.com",
-    "hq": "London",
-    "founded": null,
-    "size": null,
-    "description": "Stats Perform is a British sports AI company formed through the merger of Stats and Perform. The company is involved in sports data collection and predictive analysis for use across various sports...",
-    "stage": "scaleup",
-    "domains": [
-      "Sports Tech"
-    ],
-    "sector": "Sports Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "draftkings",
-    "name": "DraftKings",
-    "logo": "https://logo.clearbit.com/draftkings.com",
-    "website": "https://www.draftkings.com",
-    "hq": "Boston",
-    "founded": 2012,
-    "size": null,
-    "description": "DraftKings Inc. is an American gambling company based in Boston, Massachusetts. It offers sportsbook and daily fantasy sports (DFS) services.",
-    "stage": "public",
-    "domains": [
-      "Sports Tech"
-    ],
-    "sector": "Sports Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "fanduel",
-    "name": "FanDuel",
-    "logo": "https://logo.clearbit.com/fanduel.com",
-    "website": "https://www.fanduel.com/tv",
-    "hq": "Los Angeles",
-    "founded": 1999,
-    "size": null,
-    "description": "FanDuel TV is an American sports betting-oriented digital cable and satellite television network owned by FanDuel Group, the American subsidiary of Irish bookmaker Flutter Entertainment. It...",
-    "stage": "scaleup",
-    "domains": [
-      "Sports Tech"
-    ],
-    "sector": "Sports Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "epic-systems",
-    "name": "Epic Systems",
-    "logo": "https://logo.clearbit.com/epic.com",
-    "website": "http://www.epic.com/",
-    "hq": "Verona",
-    "founded": 1979,
-    "size": null,
-    "description": "Epic Systems Corporation is an American privately held healthcare software company based in Verona, Wisconsin. Founded in 1979, it develops large-scale software systems for electronic health...",
-    "stage": "scaleup",
-    "domains": [
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "veeva-systems",
-    "name": "Veeva Systems",
-    "logo": "https://logo.clearbit.com/veeva.com",
-    "website": "https://www.veeva.com/",
-    "hq": "Pleasanton",
-    "founded": 2007,
-    "size": null,
-    "description": "Veeva Systems Inc., headquartered in Pleasanton, California, provides cloud computing software, data, and consulting services for the life sciences industry. Its products are used to track all...",
-    "stage": "public",
-    "domains": [
-      "Healthcare/Health Tech",
-      "Software/SaaS"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "doximity",
-    "name": "Doximity",
-    "logo": "https://logo.clearbit.com/doximity.com",
-    "website": "https://www.doximity.com/",
-    "hq": "San Mateo",
-    "founded": 2011,
-    "size": null,
-    "description": "Doximity is an online networking service for medical professionals. Launched in 2010, the platform offers its members curated medical news, telehealth tools, and case collaboration.",
-    "stage": "public",
-    "domains": [
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "hims-and-hers",
-    "name": "Hims & Hers",
-    "logo": "https://logo.clearbit.com/forhims.com",
-    "website": "https://www.forhims.com/",
-    "hq": null,
-    "founded": 2017,
-    "size": null,
-    "description": "Hims & Hers Health, Inc. is an American telehealth company established in 2017. The company provides prescription medications, over-the-counter medications, and personal care products.",
-    "stage": "public",
-    "domains": [
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "ro",
-    "name": "Ro",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": 1859,
-    "size": null,
-    "description": "Romania is a country in Southeast and Central Europe. It lies on the lower course of the Danube, north of the Balkan Peninsula, and on the northwestern shore of the Black Sea. It borders Ukraine to...",
-    "stage": "scaleup",
-    "domains": [
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "oscar-health",
-    "name": "Oscar Health",
-    "logo": "https://logo.clearbit.com/hioscar.com",
-    "website": "https://www.hioscar.com",
-    "hq": null,
-    "founded": 2012,
-    "size": null,
-    "description": "Oscar Management Corporation, doing business as Oscar Health is an American for-profit health insurance company, founded in 2012 by Joshua Kushner, Kevin Nazemi and Mario Schlosser, and is...",
-    "stage": "public",
-    "domains": [
-      "Healthcare/Health Tech",
-      "Insurance"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "devoted-health",
-    "name": "Devoted Health",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": null,
-    "stage": "scaleup",
-    "domains": [
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "noom",
-    "name": "Noom",
-    "logo": "https://logo.clearbit.com/noom.com",
-    "website": "https://www.noom.com/",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Noom is an American privately held digital health company that provides weight management and behavioral health services through a subscription-based mobile application. Founded in 2008, the company...",
-    "stage": "scaleup",
-    "domains": [
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "whoop",
-    "name": "Whoop",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Caryn Elaine Johnson, known professionally as Whoopi Goldberg, is an American actor, comedian, author, and television personality. She is one of 28 entertainers to receive the EGOT, consisting of an...",
-    "stage": "scaleup",
-    "domains": [
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "oura",
-    "name": "Oura",
-    "logo": "https://logo.clearbit.com/ouraring.com",
-    "website": "https://ouraring.com/",
-    "hq": "Linnanmaa",
-    "founded": 2013,
-    "size": null,
-    "description": "Oura Health Ltd is a Finnish health technology company, known for the Oura Ring, a smart ring used to track sleep and physical activity. The company was founded in 2013 by Petteri Lahtela, Kari...",
-    "stage": "scaleup",
-    "domains": [
-      "Healthcare/Health Tech"
-    ],
-    "sector": "Healthcare/Health Tech",
     "careersUrl": null,
     "ats": null,
     "atsSlug": null
@@ -3579,42 +1583,6 @@
     "atsSlug": null
   },
   {
-    "id": "lemonade",
-    "name": "Lemonade",
-    "logo": null,
-    "website": null,
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Lemonade is the sixth studio album by American singer and songwriter Beyoncé. It was surprise-released on April 23, 2016, by Parkwood Entertainment and Columbia Records, as a visual album together...",
-    "stage": "scaleup",
-    "domains": [
-      "Insurance"
-    ],
-    "sector": "Insurance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "allstate",
-    "name": "Allstate",
-    "logo": "https://logo.clearbit.com/allstate.com",
-    "website": "https://www.allstate.com/",
-    "hq": "Northbrook",
-    "founded": 1931,
-    "size": null,
-    "description": "The Allstate Corporation is an American insurance company, headquartered in Glenview, Illinois since 2022. Founded in 1931 as part of Sears, Roebuck and Co., it was spun off in 1993, but was still...",
-    "stage": "public",
-    "domains": [
-      "Insurance"
-    ],
-    "sector": "Insurance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "state-farm",
     "name": "State Farm",
     "logo": "https://logo.clearbit.com/statefarm.com",
@@ -3651,24 +1619,6 @@
     "atsSlug": null
   },
   {
-    "id": "geico",
-    "name": "Geico",
-    "logo": "https://logo.clearbit.com/geico.com",
-    "website": "https://www.geico.com/",
-    "hq": "Chevy Chase",
-    "founded": 1936,
-    "size": null,
-    "description": "The Government Employees Insurance Company is an American vehicle insurance company headquartered in Bethesda, Maryland. It is the third largest auto insurer in the United States, after State Farm...",
-    "stage": "scaleup",
-    "domains": [
-      "Insurance"
-    ],
-    "sector": "Insurance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "waymo",
     "name": "Waymo",
     "logo": "https://logo.clearbit.com/waymo.com",
@@ -3678,24 +1628,6 @@
     "size": "1001-5000",
     "description": "Waymo LLC is an American autonomous driving technology company headquartered in Mountain View, California. It is a subsidiary of Alphabet Inc., Google's parent company. As of March 2026, Waymo...",
     "stage": "scaleup",
-    "domains": [
-      "Transportation/Automotive"
-    ],
-    "sector": "Transportation/Automotive",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "rivian",
-    "name": "Rivian",
-    "logo": "https://logo.clearbit.com/rivian.com",
-    "website": "https://rivian.com",
-    "hq": "Detroit",
-    "founded": 2009,
-    "size": null,
-    "description": "Rivian Automotive, Inc., is an American electric vehicle manufacturer and automotive technology company founded in 2009. It produces an electric sport utility vehicle (SUV), a pickup truck on a...",
-    "stage": "public",
     "domains": [
       "Transportation/Automotive"
     ],
@@ -3759,42 +1691,6 @@
     "atsSlug": null
   },
   {
-    "id": "toyota-research-institute",
-    "name": "Toyota Research Institute",
-    "logo": "https://logo.clearbit.com/tri.global",
-    "website": "http://www.tri.global/",
-    "hq": null,
-    "founded": 2015,
-    "size": null,
-    "description": "The Toyota Research Institute is a research and scientific development subsidiary of Toyota Motor Corporation. It is focused on developing technologies in artificial intelligence (AI), vehicular...",
-    "stage": "scaleup",
-    "domains": [
-      "Transportation/Automotive"
-    ],
-    "sector": "Transportation/Automotive",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "snowflake",
-    "name": "Snowflake",
-    "logo": "https://logo.clearbit.com/twitter.com",
-    "website": "https://twitter.com/",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Snowflake IDs, or snowflakes, are a form of unique identifier used in distributed computing. The format was created by X and is used for the IDs of tweets. It is popularly believed that every...",
-    "stage": "scaleup",
-    "domains": [
-      "Cloud/Infrastructure"
-    ],
-    "sector": "Cloud/Infrastructure",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "databricks",
     "name": "Databricks",
     "logo": "https://logo.clearbit.com/databricks.com",
@@ -3807,42 +1703,6 @@
     "domains": [
       "Cloud/Infrastructure",
       "Software/SaaS"
-    ],
-    "sector": "Cloud/Infrastructure",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "hashicorp",
-    "name": "HashiCorp",
-    "logo": "https://logo.clearbit.com/hashicorp.com",
-    "website": "https://hashicorp.com/",
-    "hq": "San Francisco",
-    "founded": 2012,
-    "size": null,
-    "description": "HashiCorp, Inc. is an American software company and subsidiary of IBM based in San Francisco, California. HashiCorp provides tools and products that enable developers, operators and security...",
-    "stage": "public",
-    "domains": [
-      "Cloud/Infrastructure"
-    ],
-    "sector": "Cloud/Infrastructure",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "grafana",
-    "name": "Grafana",
-    "logo": "https://logo.clearbit.com/grafana.com",
-    "website": "https://grafana.com",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Grafana is an open-source analytics and visualization web application. It connects to time series databases and other data sources, allowing users to build dashboards that display metrics, logs, and...",
-    "stage": "scaleup",
-    "domains": [
-      "Cloud/Infrastructure"
     ],
     "sector": "Cloud/Infrastructure",
     "careersUrl": null,
@@ -3868,150 +1728,6 @@
     "atsSlug": null
   },
   {
-    "id": "sentinelone",
-    "name": "SentinelOne",
-    "logo": "https://logo.clearbit.com/sentinelone.com",
-    "website": "http://www.sentinelone.com/",
-    "hq": "Mountain View",
-    "founded": 2013,
-    "size": null,
-    "description": "SentinelOne, Inc. is an American cybersecurity company listed on NYSE based in Mountain View, California. The company was founded in 2013 by Tomer Weingarten, Almog Cohen and Ehud (\"Udi\") Shamir....",
-    "stage": "public",
-    "domains": [
-      "Cybersecurity"
-    ],
-    "sector": "Cybersecurity",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "wiz",
-    "name": "Wiz",
-    "logo": "https://logo.clearbit.com/kumpu.org",
-    "website": "http://kumpu.org/",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "description": "Jarkko Oikarinen is a Finnish IT professional and the inventor of the first Internet chat network, called Internet Relay Chat (IRC), where he is known as WiZ.",
-    "stage": "scaleup",
-    "domains": [
-      "Cybersecurity"
-    ],
-    "sector": "Cybersecurity",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "coursera",
-    "name": "Coursera",
-    "logo": "https://logo.clearbit.com/coursera.org",
-    "website": "https://www.coursera.org",
-    "hq": "Mountain View",
-    "founded": 2012,
-    "size": null,
-    "description": "Coursera Inc. is an American for-profit online learning platform, originally known for offering massive open online courses (MOOCs). It was founded in 2012 by Stanford University computer science...",
-    "stage": "public",
-    "domains": [
-      "Edtech"
-    ],
-    "sector": "Edtech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "chegg",
-    "name": "Chegg",
-    "logo": "https://logo.clearbit.com/chegg.com",
-    "website": "http://www.chegg.com/",
-    "hq": "Santa Clara",
-    "founded": 2005,
-    "size": null,
-    "description": "Chegg, Inc., is an American educational technology company based in Santa Clara, California. It provides homework help, digital and physical textbook rentals, textbooks, online tutoring, and other...",
-    "stage": "public",
-    "domains": [
-      "Edtech"
-    ],
-    "sector": "Edtech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "khan-academy",
-    "name": "Khan Academy",
-    "logo": "https://logo.clearbit.com/khanacademy.org",
-    "website": "https://khanacademy.org",
-    "hq": "Mountain View",
-    "founded": 2008,
-    "size": null,
-    "description": "Khan Academy is an American educational nonprofit organization founded in 2008 by Sal Khan. The organization provides free online learning resources for students and teachers worldwide.",
-    "stage": "scaleup",
-    "domains": [
-      "Edtech"
-    ],
-    "sector": "Edtech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "quizlet",
-    "name": "Quizlet",
-    "logo": "https://logo.clearbit.com/quizlet.com",
-    "website": "http://quizlet.com/",
-    "hq": "San Francisco",
-    "founded": 2007,
-    "size": null,
-    "description": "Quizlet is a multi-national American education technology company that provides digital study tools, including flashcards, practice quizzes, and collaborative learning games. The service was founded...",
-    "stage": "scaleup",
-    "domains": [
-      "Edtech"
-    ],
-    "sector": "Edtech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "commonwealth-fusion-systems",
-    "name": "Commonwealth Fusion Systems",
-    "logo": "https://logo.clearbit.com/cfs.energy",
-    "website": "https://cfs.energy/",
-    "hq": "Cambridge",
-    "founded": 2018,
-    "size": null,
-    "description": "Commonwealth Fusion Systems (CFS) is an American fusion power company founded in 2018 in Cambridge, Massachusetts, after a spin-off from the Massachusetts Institute of Technology (MIT). Its stated...",
-    "stage": "scaleup",
-    "domains": [
-      "Climate/Energy"
-    ],
-    "sector": "Climate/Energy",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "arcadia",
-    "name": "Arcadia",
-    "logo": "https://logo.clearbit.com/soredtherose.webs.com",
-    "website": "http://soredtherose.webs.com",
-    "hq": null,
-    "founded": 1985,
-    "size": null,
-    "description": "Arcadia were a British pop group formed in 1985 by Simon Le Bon, Nick Rhodes, and Roger Taylor of Duran Duran as a side project during a break in the band's schedule. The project was active only...",
-    "stage": "scaleup",
-    "domains": [
-      "Climate/Energy"
-    ],
-    "sector": "Climate/Energy",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
     "id": "spacex",
     "name": "SpaceX",
     "logo": "https://logo.clearbit.com/spacex.com",
@@ -4023,25 +1739,6 @@
     "stage": "scaleup",
     "domains": [
       "Space"
-    ],
-    "sector": "Space",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
-  },
-  {
-    "id": "rocket-lab",
-    "name": "Rocket Lab",
-    "logo": "https://logo.clearbit.com/rocketlabusa.com",
-    "website": "https://www.rocketlabusa.com/",
-    "hq": "Huntington Beach",
-    "founded": 2006,
-    "size": null,
-    "description": "Rocket Lab Corporation is a publicly traded aerospace manufacturer and launch service provider. Its Electron orbital rocket launches small satellites and has successfully completed over 75 missions...",
-    "stage": "public",
-    "domains": [
-      "Space",
-      "Defense"
     ],
     "sector": "Space",
     "careersUrl": null,
