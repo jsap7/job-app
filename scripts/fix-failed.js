@@ -10,6 +10,37 @@ const REJECTED_WIKIDATA_IDS = new Set([
   "Q120599684", // SpaceXAI, not standalone xAI.
 ]);
 
+function domainFromWebsite(website) {
+  if (!website) return null;
+
+  let text = String(website).trim();
+  if (!text) return null;
+  if (!/^https?:\/\//i.test(text)) text = `https://${text}`;
+
+  try {
+    return new URL(text).hostname.replace(/^www\./i, "").toLowerCase() || null;
+  } catch {
+    return null;
+  }
+}
+
+function logoForWebsite(website) {
+  const domain = domainFromWebsite(website);
+  return domain ? `/api/logo?domain=${encodeURIComponent(domain)}` : null;
+}
+
+function withLocalProxyLogo(company) {
+  if (!company || typeof company !== "object") return company;
+  const domain = domainFromWebsite(company.website);
+  const logo = logoForWebsite(company.website);
+  return logo ? { ...company, logo, logoDomain: domain } : company;
+}
+
+function withLocalProxyFailedLogo(item) {
+  if (!item?.partial) return item;
+  return { ...item, partial: withLocalProxyLogo(item.partial) };
+}
+
 function byOriginalOrder(a, b) {
   const ai = COMPANY_ORDER.indexOf(a.name);
   const bi = COMPANY_ORDER.indexOf(b.name);
@@ -20,7 +51,7 @@ async function readJson(path) {
   return JSON.parse(await readFile(path, "utf8"));
 }
 
-function emptyPartial(name, sector, reason = "scaleup") {
+function emptyPartial(name, sector, reason = "private") {
   return {
     id: name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""),
     name,
@@ -63,8 +94,13 @@ function sanitizeFailedItem(item) {
 
 async function cleanupOnly(existingCompanies, failedCompanies) {
   const failedNames = new Set(failedCompanies.map((item) => item.name));
-  const retainedCompanies = existingCompanies.filter((company) => !failedNames.has(company.name));
-  const sanitizedFailed = failedCompanies.map(sanitizeFailedItem).sort(byOriginalOrder);
+  const retainedCompanies = existingCompanies
+    .filter((company) => !failedNames.has(company.name))
+    .map(withLocalProxyLogo);
+  const sanitizedFailed = failedCompanies
+    .map(sanitizeFailedItem)
+    .map(withLocalProxyFailedLogo)
+    .sort(byOriginalOrder);
   retainedCompanies.sort(byOriginalOrder);
 
   await writeFile(COMPANIES_PATH, `${JSON.stringify(retainedCompanies, null, 2)}\n`);
@@ -85,7 +121,9 @@ async function main() {
   }
 
   const failedNames = new Set(failedCompanies.map((item) => item.name));
-  const retainedCompanies = existingCompanies.filter((company) => !failedNames.has(company.name));
+  const retainedCompanies = existingCompanies
+    .filter((company) => !failedNames.has(company.name))
+    .map(withLocalProxyLogo);
   const remainingFailed = [];
   const resolved = [];
 
@@ -110,15 +148,17 @@ async function main() {
   }
 
   const mergedById = new Map();
-  for (const company of [...retainedCompanies, ...resolved]) mergedById.set(company.id, company);
+  for (const company of [...retainedCompanies, ...resolved.map(withLocalProxyLogo)]) mergedById.set(company.id, company);
   const mergedCompanies = [...mergedById.values()].sort(byOriginalOrder);
-  remainingFailed.sort(byOriginalOrder);
+  const normalizedFailed = remainingFailed
+    .map(withLocalProxyFailedLogo)
+    .sort(byOriginalOrder);
 
   await writeFile(COMPANIES_PATH, `${JSON.stringify(mergedCompanies, null, 2)}\n`);
-  await writeFile(FAILED_PATH, `${JSON.stringify(remainingFailed, null, 2)}\n`);
+  await writeFile(FAILED_PATH, `${JSON.stringify(normalizedFailed, null, 2)}\n`);
 
   console.log("");
-  console.log(`After: ${mergedCompanies.length} complete in companies.json, ${remainingFailed.length} failed/incomplete.`);
+  console.log(`After: ${mergedCompanies.length} complete in companies.json, ${normalizedFailed.length} failed/incomplete.`);
   console.log(`Resolved this run: ${resolved.length}`);
 }
 

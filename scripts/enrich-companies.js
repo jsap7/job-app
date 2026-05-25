@@ -187,7 +187,7 @@ const FETCH_DELAY_MS = 750;
 const MAX_FETCH_RETRIES = 6;
 const CURRENT_YEAR = new Date().getFullYear();
 const WIKIDATA_ENTITY_URL = "https://www.wikidata.org/w/api.php?action=wbgetentities&props=claims|descriptions|sitelinks|labels&languages=en&sitefilter=enwiki&format=json";
-const USER_AGENT = "ply-company-enricher/1.0 (local seed data script)";
+const USER_AGENT = "meerko-company-enricher/1.0 (local seed data script)";
 
 const labelCache = new Map();
 let lastFetchAt = 0;
@@ -214,10 +214,15 @@ function truncate(value, max) {
 
 function getDomain(url) {
   try {
-    return new URL(url).hostname.replace(/^www\./, "");
+    return new URL(url).hostname.replace(/^www\./, "").toLowerCase();
   } catch {
     return null;
   }
+}
+
+function logoForWebsite(website) {
+  const domain = getDomain(website);
+  return domain ? `/api/logo?domain=${encodeURIComponent(domain)}` : null;
 }
 
 async function throttleFetch() {
@@ -422,7 +427,7 @@ function sectorsForCompany(name, industryLabels) {
 function inferStage({ founded, stockExchange, ticker }) {
   if (stockExchange || ticker) return "public";
   if (Number.isInteger(founded) && founded >= CURRENT_YEAR - 5) return "startup";
-  return "scaleup";
+  return "private";
 }
 
 export function missingFields(company) {
@@ -451,7 +456,7 @@ export function failedRecord(name, result, reason = "incomplete") {
       founded: null,
       size: null,
       description: null,
-      stage: "scaleup",
+      stage: "private",
       domains: [SECTOR_OVERRIDES[name] || "Technology"],
       sector: SECTOR_OVERRIDES[name] || "Technology",
       careersUrl: null,
@@ -467,7 +472,7 @@ export async function enrichCompany(name) {
 
   const website = entity ? stringClaims(entity, "P856")[0] || null : null;
   const domain = website ? getDomain(website) : null;
-  const logo = domain ? `https://logo.clearbit.com/${domain}` : null;
+  const logo = website ? logoForWebsite(website) : null;
   const founded = entity ? firstFoundedYear(entity) : null;
   const count = entity ? employeeCount(entity) : null;
   const size = normalizeSize(count);
@@ -486,6 +491,7 @@ export async function enrichCompany(name) {
     id: slugify(name),
     name,
     logo,
+    logoDomain: domain,
     website,
     hq: hqLabels[0] || null,
     founded,
