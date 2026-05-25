@@ -40,7 +40,6 @@
 .navActions,
 .navActions a,
 .navCta,
-.brandMark,
 .waitlistForm,
 .emailLabel,
 .emailLabel span,
@@ -64,13 +63,8 @@
 .brandMark {
   width: 26px;
   height: 26px;
-  justify-content: center;
-  border-radius: 6px;
-  background: var(--accent);
-  color: var(--bg);
-  font-family: var(--font-geist-mono), ui-monospace, monospace;
-  font-size: 13px;
-  font-weight: 700;
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 .navActions {
@@ -233,6 +227,105 @@
   min-height: 520px;
   display: grid;
   align-items: center;
+  justify-items: end;
+}
+
+.asciiFrame {
+  position: relative;
+  width: min(100%, 430px);
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background:
+    linear-gradient(165deg, color-mix(in srgb, var(--bg-panel) 92%, var(--accent) 8%), var(--bg-panel));
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--accent) 12%, transparent),
+    0 24px 64px color-mix(in srgb, var(--bg) 40%, transparent);
+  overflow: hidden;
+}
+
+.asciiHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding: 0 2px;
+  color: var(--text-dim);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.asciiDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+  animation: asciiPulse 2.4s ease-in-out infinite;
+}
+
+.asciiFrame video {
+  display: none;
+}
+
+.asciiCanvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  image-rendering: pixelated;
+  background: var(--bg);
+}
+
+.asciiPlayBtn {
+  position: absolute;
+  inset: 44px 12px 12px;
+  display: grid;
+  place-items: center;
+  border: 1px dashed color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+  color: var(--accent);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.asciiPlayBtn:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg));
+}
+
+.asciiScanlines {
+  position: absolute;
+  inset: 44px 12px 12px;
+  border-radius: 8px;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent 0 2px,
+    color-mix(in srgb, var(--bg) 18%, transparent) 2px 4px
+  );
+  opacity: 0.35;
+  mix-blend-mode: multiply;
+}
+
+.asciiGlow {
+  position: absolute;
+  inset: auto 12px 12px;
+  height: 42%;
+  border-radius: 0 0 8px 8px;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--accent) 14%, transparent));
+}
+
+@keyframes asciiPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
 }
 
 .gridPlane {
@@ -846,6 +939,11 @@
 
   .heroVisual {
     min-height: 0;
+    justify-items: stretch;
+  }
+
+  .asciiFrame {
+    width: 100%;
   }
 
   .gridPlane,

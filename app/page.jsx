@@ -8,6 +8,7 @@ import { CompaniesPage } from "@/components/Companies";
 import { SavedPage } from "@/components/Saved";
 import { AppliedPage } from "@/components/Applied";
 import { ArchivedPage } from "@/components/Archived";
+import { MatchPage } from "@/components/Match";
 
 const PAGES = {
   jobs: JobsPage,
@@ -17,7 +18,7 @@ const PAGES = {
   archived: ArchivedPage,
 };
 
-const VALID = new Set(["jobs", "profile", "companies", "saved", "applied", "archived"]);
+const VALID = new Set(["jobs", "profile", "companies", "saved", "applied", "archived", "match"]);
 
 export default function App() {
   const [page, setPage] = useState("jobs");
@@ -44,6 +45,8 @@ export default function App() {
   let body;
   if (page === "profile") {
     body = <ProfilePage profile={profile} loading={loadingProfile} onProfileSaved={setProfile} />;
+  } else if (page === "match") {
+    body = <MatchPage profile={profile} loading={loadingProfile} onTabChange={setPage} />;
   } else {
     const Body = PAGES[page] ?? JobsPage;
     body = <Body />;

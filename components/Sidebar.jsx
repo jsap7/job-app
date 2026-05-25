@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { AppLogo } from "@/components/AppLogo";
 import { JOBS, COMPANIES, APPLICATIONS, ARCHIVED } from "@/lib/data";
 import { initials } from "@/lib/profile-shape";
 
@@ -19,10 +20,21 @@ const IconApplied = () => <Icon d="M2.5 8l3 3 8-8" />;
 const IconArchive = () => <Icon d="M2 4h12v3H2V4zM3 7v6h10V7M6.5 9.5h3" />;
 const IconSearch = () => <Icon d="M7 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM10.5 10.5l3 3" />;
 const IconImport = () => <Icon d="M8 2.5v7M5 6.5L8 9.5l3-3M3 11.5v1a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1" />;
+const IconTarget = () => (
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+    stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+    <circle cx="8" cy="8" r="3.5" />
+    <line x1="8" y1="1" x2="8" y2="4.5" />
+    <line x1="8" y1="11.5" x2="8" y2="15" />
+    <line x1="1" y1="8" x2="4.5" y2="8" />
+    <line x1="11.5" y1="8" x2="15" y2="8" />
+  </svg>
+);
 
 export function Sidebar({ page, setPage, profile }) {
   const primary = [
     { id: "jobs", label: "Jobs", Icon: IconJobs, count: JOBS.length, dot: true },
+    { id: "match", label: "Match", Icon: IconTarget },
     { id: "companies", label: "Companies", Icon: IconCo, count: COMPANIES.length },
     { id: "profile", label: "Profile", Icon: IconProfile },
   ];
@@ -35,7 +47,7 @@ export function Sidebar({ page, setPage, profile }) {
   return (
     <aside className="sidebar">
       <div className="sb-brand">
-        <div className="sb-logo">M</div>
+        <AppLogo className="sb-logo" size={22} />
         <div className="sb-brand-name">Meerko</div>
         <div className="sb-brand-tag">v0.4</div>
       </div>

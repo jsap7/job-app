@@ -7,6 +7,10 @@ const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], 
 export const metadata = {
   title: "Meerko — matched jobs",
   description: "AI-powered job matching for engineers and builders.",
+  icons: {
+    icon: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({ children }) {

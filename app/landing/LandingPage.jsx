@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { AppLogo } from "@/components/AppLogo";
+import { AsciiVideo } from "@/components/AsciiVideo";
 import { useMemo, useState } from "react";
 import styles from "./landing.module.css";
 
@@ -57,12 +59,6 @@ const IconPortfolio = () => (
 const IconLinkedIn = () => (
   <Icon>
     <path d="M5 8.2v7M5 5.2v.1M8.8 15.2v-7M8.8 11.3c0-2 1.1-3.3 3-3.3 1.8 0 2.7 1.2 2.7 3.2v4" />
-  </Icon>
-);
-
-const IconFit = () => (
-  <Icon>
-    <path d="M4 10.2 7.3 13.4 16 5.6" />
   </Icon>
 );
 
@@ -145,7 +141,7 @@ export default function LandingPage() {
 
       <nav className={styles.nav} aria-label="Meerko landing navigation">
         <Link className={styles.brand} href="/landing" aria-label="Meerko landing">
-          <span className={styles.brandMark}>M</span>
+          <AppLogo className={styles.brandMark} size={26} />
           <span>Meerko</span>
         </Link>
         <div className={styles.navActions}>
@@ -166,35 +162,15 @@ export default function LandingPage() {
           </div>
         </div>
 
-        <div className={`${styles.heroVisual} ${styles.reveal}`} aria-label="Example Meerko match card">
-          <div className={styles.gridPlane} aria-hidden="true" />
-          <article className={styles.matchCard}>
-            <div className={styles.matchTop}>
-              <div>
-                <span className={styles.cardEyebrow}>Role surfaced</span>
-                <h2>Founding Product Engineer</h2>
-              </div>
-              <div className={styles.matchScore}>
-                <strong>94</strong>
-                <span>fit</span>
-              </div>
+        <div className={`${styles.heroVisual} ${styles.reveal}`} aria-hidden="true">
+          <div className={styles.asciiFrame}>
+            <div className={styles.asciiHeader}>
+              <span className={styles.asciiDot} />
+              <span>meerko://signal</span>
             </div>
-            <div className={styles.companyLine}>
-              <CompanyLogo company={{ name: "Linear", domain: "linear.app" }} />
-              <div>
-                <strong>Linear</strong>
-                <span>Product systems · remote-friendly</span>
-              </div>
-            </div>
-            <div className={styles.signalList}>
-              <span><IconFit />Strong React and API evidence</span>
-              <span><IconFit />Shipped collaborative tools</span>
-              <span><IconFit />Portfolio matches product craft</span>
-            </div>
-          </article>
-          <div className={styles.matchRail}>
-            <span>Profile depth</span>
-            <strong>Resume + GitHub + Portfolio + LinkedIn</strong>
+            <AsciiVideo className={styles.asciiCanvas} tapClassName={styles.asciiPlayBtn} />
+            <div className={styles.asciiScanlines} />
+            <div className={styles.asciiGlow} />
           </div>
         </div>
       </section>
