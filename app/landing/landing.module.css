@@ -1,0 +1,916 @@
+.landing {
+  --landing-max: 1180px;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, var(--bg), var(--bg) 34rem, color-mix(in srgb, var(--bg-panel) 44%, var(--bg)));
+  color: var(--text);
+  font-family: var(--font-geist), 'Inter', system-ui, sans-serif;
+  isolation: isolate;
+}
+
+.texture {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.42;
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--border) 42%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--border) 42%, transparent) 1px, transparent 1px),
+    repeating-linear-gradient(0deg, color-mix(in srgb, var(--text) 4%, transparent) 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--text) 4%, transparent) 0 1px, transparent 1px 5px);
+  background-size: 72px 72px, 72px 72px, 5px 5px, 5px 5px;
+  mask-image: linear-gradient(180deg, var(--bg), transparent 86%);
+}
+
+.nav {
+  width: min(100%, var(--landing-max));
+  margin: 0 auto;
+  min-height: 76px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.brand,
+.navActions,
+.navActions a,
+.navCta,
+.brandMark,
+.waitlistForm,
+.emailLabel,
+.emailLabel span,
+.emailLabel input,
+.waitlistForm button,
+.logoTile,
+.companyLine,
+.signalList span,
+.connectorPill {
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.brandMark {
+  width: 26px;
+  height: 26px;
+  justify-content: center;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--bg);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.navActions {
+  gap: 10px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.navActions a {
+  min-height: 34px;
+  padding: 0 12px;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+}
+
+.navActions a:hover {
+  color: var(--text);
+  background: var(--bg-panel);
+  border-color: var(--border);
+}
+
+.navActions .navCta {
+  color: var(--bg);
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+.navActions .navCta:hover {
+  color: var(--bg);
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+}
+
+.section {
+  width: min(100%, var(--landing-max));
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+.hero {
+  min-height: 704px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 430px;
+  gap: 58px;
+  align-items: center;
+  padding-top: 58px;
+  padding-bottom: 96px;
+}
+
+.heroCopy {
+  max-width: 720px;
+}
+
+.kicker {
+  margin: 0 0 14px;
+  color: var(--accent);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hero h1 {
+  max-width: 760px;
+  margin: 0;
+  color: var(--text);
+  font-size: 84px;
+  line-height: 0.96;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.heroSub {
+  max-width: 640px;
+  margin: 28px 0 0;
+  color: var(--text-muted);
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.waitlistForm {
+  position: relative;
+  width: min(100%, 560px);
+  gap: 8px;
+  margin-top: 34px;
+}
+
+.emailLabel {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 48px;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--bg-panel) 86%, transparent);
+}
+
+.emailLabel:focus-within {
+  border-color: color-mix(in srgb, var(--accent) 58%, var(--border));
+  background: var(--bg-panel);
+}
+
+.emailLabel span {
+  color: var(--text-dim);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.emailLabel input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.emailLabel input::placeholder {
+  color: var(--text-dim);
+}
+
+.waitlistForm button {
+  flex: 0 0 auto;
+  height: 48px;
+  justify-content: center;
+  padding: 0 18px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.waitlistForm button:hover {
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+}
+
+.formSuccess {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 9px);
+  margin: 0;
+  color: var(--good);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 12px;
+}
+
+.heroVisual {
+  position: relative;
+  min-height: 520px;
+  display: grid;
+  align-items: center;
+}
+
+.gridPlane {
+  position: absolute;
+  inset: 28px -70px 42px 18px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background:
+    linear-gradient(color-mix(in srgb, var(--border) 50%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--border) 50%, transparent) 1px, transparent 1px),
+    color-mix(in srgb, var(--bg-panel) 38%, transparent);
+  background-size: 34px 34px;
+  transform: skewY(-5deg);
+  opacity: 0.7;
+}
+
+.matchCard {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 410px);
+  margin-left: auto;
+  padding: 18px;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--bg-panel) 92%, transparent);
+  box-shadow: 0 28px 90px color-mix(in srgb, var(--bg) 78%, transparent);
+}
+
+.matchTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.cardEyebrow {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--text-dim);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.matchCard h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 25px;
+  line-height: 1.12;
+  letter-spacing: 0;
+}
+
+.matchScore {
+  width: 74px;
+  height: 74px;
+  flex: 0 0 74px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--bg-panel) 0 56%, transparent 57%),
+    conic-gradient(var(--accent) 0 94%, var(--bg-elevated) 94% 100%);
+}
+
+.matchScore strong,
+.matchScore span {
+  grid-area: 1 / 1;
+}
+
+.matchScore strong {
+  margin-top: -8px;
+  color: var(--text);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 19px;
+  line-height: 1;
+}
+
+.matchScore span {
+  margin-top: 25px;
+  color: var(--text-dim);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 10px;
+}
+
+.companyLine {
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg);
+}
+
+.companyLine .logoTile {
+  width: 46px;
+  height: 46px;
+  padding: 0;
+}
+
+.companyLine .logoTile small {
+  display: none;
+}
+
+.companyLine strong {
+  display: block;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.companyLine span {
+  display: block;
+  color: var(--text-muted);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px;
+}
+
+.signalList {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.signalList span {
+  gap: 9px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.icon {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+}
+
+.icon path {
+  stroke: currentColor;
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.signalList .icon {
+  color: var(--good);
+}
+
+.matchRail {
+  position: absolute;
+  z-index: 2;
+  left: 2px;
+  bottom: 6px;
+  width: 238px;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.matchRail span,
+.matchRail strong {
+  display: block;
+}
+
+.matchRail span {
+  color: var(--text-dim);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.matchRail strong {
+  margin-top: 5px;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.problem {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(360px, 1fr);
+  gap: 64px;
+  align-items: center;
+  padding-top: 80px;
+  padding-bottom: 96px;
+  border-top: 1px solid var(--border);
+}
+
+.problemCopy {
+  max-width: 430px;
+}
+
+.problemCopy h2,
+.sectionIntro h2,
+.logoHead h2,
+.finalCopy h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.problemCopy p,
+.finalCopy p {
+  margin: 18px 0 0;
+  color: var(--text-muted);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.feedMock {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-panel);
+  overflow: hidden;
+}
+
+.feedHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.feedHeader span {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.feedHeader small {
+  color: var(--text-dim);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px;
+}
+
+.badJob {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 18px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.badLogo {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--bg-elevated);
+  color: var(--text);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-weight: 700;
+}
+
+.badJob h3 {
+  margin: 0 0 4px;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.badJob p {
+  margin: 0;
+  color: var(--text-muted);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.badJob strong {
+  color: var(--bad);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 18px;
+}
+
+.feedNoise {
+  display: grid;
+  gap: 0;
+}
+
+.feedNoise span {
+  height: 54px;
+  border-bottom: 1px solid var(--border);
+  background:
+    linear-gradient(90deg, var(--bg-elevated), transparent 62%),
+    var(--bg-panel);
+}
+
+.feedNoise span:nth-child(2) {
+  opacity: 0.66;
+}
+
+.feedNoise span:nth-child(3) {
+  border-bottom: none;
+  opacity: 0.42;
+}
+
+.stepsSection {
+  padding-top: 48px;
+  padding-bottom: 108px;
+}
+
+.sectionIntro {
+  max-width: 680px;
+  margin-bottom: 38px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.step {
+  min-height: 236px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--bg-panel) 78%, transparent);
+}
+
+.step:nth-child(2) {
+  margin-top: 34px;
+}
+
+.step:nth-child(3) {
+  margin-top: 68px;
+}
+
+.step:nth-child(4) {
+  margin-top: 102px;
+}
+
+.stepNum {
+  color: var(--accent);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px;
+}
+
+.step h3 {
+  margin: 30px 0 10px;
+  color: var(--text);
+  font-size: 23px;
+  line-height: 1.15;
+}
+
+.step p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.connectorGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.connectorPill {
+  min-height: 34px;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-muted);
+  background: var(--bg);
+  font-size: 12.5px;
+}
+
+.connectorPill .icon {
+  color: var(--accent-strong);
+}
+
+.logoSection {
+  padding: 70px 0 82px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.logoHead {
+  width: min(100%, var(--landing-max));
+  margin: 0 auto 28px;
+  padding-inline: 24px;
+}
+
+.logoMarquee {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, var(--bg) 9%, var(--bg) 91%, transparent);
+}
+
+.logoTrack {
+  width: max-content;
+  display: flex;
+  gap: 10px;
+  animation: logoMarquee 36s linear infinite;
+}
+
+.logoTile {
+  width: 142px;
+  height: 82px;
+  flex: 0 0 auto;
+  flex-direction: column;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-panel);
+}
+
+.logoTile img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.logoTile small,
+.logoFallback span {
+  color: var(--text-muted);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px;
+}
+
+.logoFallback span {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.finalCta {
+  width: min(100%, var(--landing-max));
+  margin: 0 auto;
+  padding: 98px 24px 118px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(360px, 0.72fr);
+  gap: 56px;
+  align-items: end;
+}
+
+.finalCopy {
+  max-width: 640px;
+}
+
+.finalFormWrap {
+  padding-bottom: 8px;
+}
+
+.waitlistForm.final {
+  width: 100%;
+  margin-top: 0;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: reveal both;
+  animation-timeline: view();
+  animation-range: entry 8% cover 34%;
+}
+
+.hero .reveal {
+  animation-name: revealLoad;
+  animation-duration: 760ms;
+  animation-timing-function: cubic-bezier(.2, .8, .2, 1);
+  animation-fill-mode: both;
+  animation-timeline: auto;
+}
+
+.hero .reveal:nth-child(2) {
+  animation-delay: 80ms;
+}
+
+.hero .reveal:nth-child(3) {
+  animation-delay: 160ms;
+}
+
+.hero .reveal:nth-child(4) {
+  animation-delay: 240ms;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes revealLoad {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes logoMarquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 1060px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-top: 46px;
+  }
+
+  .hero h1 {
+    font-size: 68px;
+  }
+
+  .heroVisual {
+    min-height: 430px;
+  }
+
+  .matchCard {
+    margin-left: 0;
+  }
+
+  .problem,
+  .finalCta {
+    grid-template-columns: 1fr;
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .step:nth-child(n) {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .nav {
+    min-height: 68px;
+    padding-inline: 18px;
+  }
+
+  .brand {
+    font-size: 14px;
+  }
+
+  .navActions {
+    gap: 6px;
+  }
+
+  .navActions a {
+    min-height: 32px;
+    padding-inline: 9px;
+    font-size: 12px;
+  }
+
+  .section {
+    padding-inline: 18px;
+  }
+
+  .hero {
+    gap: 38px;
+    padding-top: 34px;
+    padding-bottom: 72px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+    line-height: 1;
+  }
+
+  .heroSub {
+    font-size: 16px;
+  }
+
+  .waitlistForm {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .emailLabel,
+  .waitlistForm button {
+    width: 100%;
+  }
+
+  .formSuccess {
+    position: static;
+    margin-top: 2px;
+  }
+
+  .heroVisual {
+    min-height: 0;
+  }
+
+  .gridPlane,
+  .matchRail {
+    display: none;
+  }
+
+  .matchCard {
+    width: 100%;
+  }
+
+  .matchTop {
+    align-items: flex-start;
+  }
+
+  .problem {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-top: 62px;
+    padding-bottom: 72px;
+  }
+
+  .problemCopy h2,
+  .sectionIntro h2,
+  .logoHead h2,
+  .finalCopy h2 {
+    font-size: 36px;
+  }
+
+  .badJob {
+    grid-template-columns: 38px minmax(0, 1fr);
+  }
+
+  .badJob strong {
+    grid-column: 2;
+  }
+
+  .stepsSection {
+    padding-top: 42px;
+    padding-bottom: 72px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .step {
+    min-height: 0;
+  }
+
+  .logoTile {
+    width: 124px;
+  }
+
+  .finalCta {
+    padding: 74px 18px 92px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .hero .reveal,
+  .logoTrack {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
