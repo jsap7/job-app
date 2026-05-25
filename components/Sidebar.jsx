@@ -35,8 +35,8 @@ export function Sidebar({ page, setPage, profile }) {
   return (
     <aside className="sidebar">
       <div className="sb-brand">
-        <div className="sb-logo">p</div>
-        <div className="sb-brand-name">ply</div>
+        <div className="sb-logo">M</div>
+        <div className="sb-brand-name">Meerko</div>
         <div className="sb-brand-tag">v0.4</div>
       </div>
 

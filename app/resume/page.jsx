@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ResumeUploader } from "@/components/ResumeUploader";
 
 export const metadata = {
-  title: "ply — import résumé",
+  title: "Meerko — import résumé",
 };
 
 export default function ResumePage() {

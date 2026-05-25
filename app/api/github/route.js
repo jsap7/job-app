@@ -18,7 +18,7 @@ function ghHeaders(extra = {}) {
   const headers = {
     Accept: "application/vnd.github+json",
     "X-GitHub-Api-Version": "2022-11-28",
-    "User-Agent": "ply-app",
+    "User-Agent": "meerko-app",
     ...extra,
   };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
@@ -55,7 +55,7 @@ async function fetchContributions(login) {
   try {
     const res = await fetch(GH_GRAPHQL, {
       method: "POST",
-      headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, "User-Agent": "ply-app", "Content-Type": "application/json" },
+      headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, "User-Agent": "meerko-app", "Content-Type": "application/json" },
       body: JSON.stringify({ query, variables: { login } }),
     });
     if (!res.ok) return null;

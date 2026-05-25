@@ -5,8 +5,8 @@ const sans = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-geist" })
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-geist-mono" });
 
 export const metadata = {
-  title: "ply — matched jobs",
-  description: "A clean, dark job matching feed.",
+  title: "Meerko — matched jobs",
+  description: "AI-powered job matching for engineers and builders.",
 };
 
 export default function RootLayout({ children }) {

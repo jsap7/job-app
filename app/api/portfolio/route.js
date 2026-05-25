@@ -49,7 +49,7 @@ async function fetchHtml(url) {
       redirect: "follow",
       signal: controller.signal,
       headers: {
-        "User-Agent": "ply-app portfolio fetcher",
+        "User-Agent": "meerko-app portfolio fetcher",
         Accept: "text/html,application/xhtml+xml",
       },
     });
