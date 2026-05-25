@@ -2,9 +2,9 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "ply",
+      "name": "Meerko",
       "runtimeExecutable": "bun",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": ["--bun", "run", "dev"],
       "port": 3000,
       "autoPort": true
     }
