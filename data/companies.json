@@ -2,9 +2,9 @@
   {
     "id": "anthropic",
     "name": "Anthropic",
-    "logo": "https://logo.clearbit.com/anthropic.com",
+    "logo": "/api/logo?domain=anthropic.com",
     "website": "https://www.anthropic.com/",
-    "hq": "San Francisco",
+    "hq": "San Francisco, California",
     "founded": 2021,
     "size": "201-500",
     "description": "Anthropic is an American artificial intelligence (AI) company headquartered in San Francisco. It has developed a series of large language models (LLMs) named Claude and has a focus on AI safety....",
@@ -13,16 +13,55 @@
       "AI/ML"
     ],
     "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://job-boards.greenhouse.io/anthropic",
+    "ats": "greenhouse",
+    "atsSlug": "anthropic",
+    "logoDomain": "anthropic.com"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "logo": "/api/logo?domain=openai.com",
+    "website": "https://openai.com/",
+    "hq": "San Francisco, California",
+    "founded": 2015,
+    "size": "1001-5000",
+    "description": "OpenAI is an AI research and deployment company that develops foundation models and AI products including ChatGPT.",
+    "stage": "private",
+    "domains": [
+      "AI/ML"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://openai.com/careers/search/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "openai.com"
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "logo": "/api/logo?domain=x.ai",
+    "website": "https://x.ai/",
+    "hq": "Burlingame, California",
+    "founded": 2023,
+    "size": "1001-5000",
+    "description": "xAI is an artificial intelligence company developing large language models, consumer AI products, and AI infrastructure.",
+    "stage": "startup",
+    "domains": [
+      "AI/ML"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://x.ai/careers",
+    "ats": "greenhouse",
+    "atsSlug": "xai",
+    "logoDomain": "x.ai"
   },
   {
     "id": "mistral",
     "name": "Mistral",
-    "logo": "https://logo.clearbit.com/mistral.ai",
+    "logo": "/api/logo?domain=mistral.ai",
     "website": "https://mistral.ai/",
-    "hq": "Paris",
+    "hq": "Paris, France",
     "founded": 2023,
     "size": "201-500",
     "description": "Mistral AI SAS is a French artificial intelligence (AI) company, headquartered in Paris. Founded in 2023, it has open-weight large language models (LLMs), with both open-source and proprietary AI...",
@@ -32,16 +71,36 @@
       "Software/SaaS"
     ],
     "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://mistral.ai/careers",
+    "ats": "lever",
+    "atsSlug": "mistral",
+    "logoDomain": "mistral.ai"
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "logo": "/api/logo?domain=cohere.com",
+    "website": "https://cohere.com/",
+    "hq": "Toronto, Ontario",
+    "founded": 2019,
+    "size": "501-1000",
+    "description": "Cohere Inc. is a Canada-based international technology company focused on artificial intelligence. Cohere specializes in large language models and AI products for regulated industries, particularly...",
+    "stage": "private",
+    "domains": [
+      "AI/ML"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://cohere.com/careers",
+    "ats": "ashby",
+    "atsSlug": "cohere",
+    "logoDomain": "cohere.com"
   },
   {
     "id": "perplexity",
     "name": "Perplexity",
-    "logo": "https://logo.clearbit.com/perplexity.ai",
+    "logo": "/api/logo?domain=perplexity.ai",
     "website": "https://www.perplexity.ai/hub/",
-    "hq": "San Francisco",
+    "hq": "San Francisco, California",
     "founded": 2022,
     "size": "51-200",
     "description": "Perplexity AI, Inc., or simply Perplexity, is an American privately held software company offering a web search engine that processes user queries and synthesizes responses. Perplexity products use...",
@@ -50,34 +109,309 @@
       "AI/ML"
     ],
     "sector": "AI/ML",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://jobs.ashbyhq.com/perplexity/4c0ac8bb-55bf-4fb0-b7d7-36d69f55e6c8",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "perplexity.ai"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "logo": "/api/logo?domain=elevenlabs.io",
+    "website": "https://elevenlabs.io/",
+    "hq": "New York, New York",
+    "founded": 2022,
+    "size": "201-500",
+    "description": "ElevenLabs Inc. is a software company that specializes in developing natural-sounding speech synthesis software using deep learning.",
+    "stage": "startup",
+    "domains": [
+      "AI/ML"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://elevenlabs.io/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "elevenlabs.io"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "logo": "/api/logo?domain=runwayml.com",
+    "website": "https://runwayml.com/",
+    "hq": "New York, New York",
+    "founded": 2018,
+    "size": "201-500",
+    "description": "Runway AI, Inc. is an American company headquartered in New York City that specializes in generative artificial intelligence research and technologies. The company is primarily focused on creating...",
+    "stage": "private",
+    "domains": [
+      "AI/ML",
+      "Software/SaaS",
+      "Developer Tools"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://jobs.ashbyhq.com/runway-ml",
+    "ats": "ashby",
+    "atsSlug": "runway-ml",
+    "logoDomain": "runwayml.com"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "logo": "/api/logo?domain=cursor.com",
+    "website": "https://cursor.com/",
+    "hq": "San Francisco, California",
+    "founded": 2022,
+    "size": "201-500",
+    "description": "Cursor is an AI-powered code editor from Anysphere that helps developers write, understand, and modify software.",
+    "stage": "startup",
+    "domains": [
+      "AI/ML",
+      "Developer Tools"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://cursor.com/careers",
+    "ats": "ashby",
+    "atsSlug": "cursor",
+    "logoDomain": "cursor.com"
+  },
+  {
+    "id": "cognition",
+    "name": "Cognition",
+    "logo": "/api/logo?domain=cognition.ai",
+    "website": "https://www.cognition.ai/",
+    "hq": "San Francisco, California",
+    "founded": 2023,
+    "size": "51-200",
+    "description": "Cognition AI, Inc., doing business as Cognition, is an American artificial intelligence (AI) company headquartered in San Francisco, California. The company developed Devin AI, an AI software...",
+    "stage": "startup",
+    "domains": [
+      "AI/ML"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://cognition.ai/careers",
+    "ats": "ashby",
+    "atsSlug": "cognition",
+    "logoDomain": "cognition.ai"
+  },
+  {
+    "id": "harvey",
+    "name": "Harvey",
+    "logo": "/api/logo?domain=harvey.ai",
+    "website": "https://www.harvey.ai/",
+    "hq": "San Francisco, California",
+    "founded": 2022,
+    "size": "201-500",
+    "description": "Harvey is a generative artificial intelligence (AI) product developed by the Counsel AI Corporation for the legal industry. The product has been described as a provider of customised large language...",
+    "stage": "startup",
+    "domains": [
+      "AI/ML"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://www.harvey.ai/company#company-careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "harvey.ai"
+  },
+  {
+    "id": "glean",
+    "name": "Glean",
+    "logo": "/api/logo?domain=glean.com",
+    "website": "https://www.glean.com/",
+    "hq": "Palo Alto, California",
+    "founded": 2019,
+    "size": "501-1000",
+    "description": "Glean builds enterprise AI search and assistant tools that help employees find and use workplace knowledge.",
+    "stage": "private",
+    "domains": [
+      "AI/ML",
+      "Software/SaaS"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://www.glean.com/careers",
+    "ats": "greenhouse",
+    "atsSlug": "gleanwork",
+    "logoDomain": "glean.com"
+  },
+  {
+    "id": "hebbia",
+    "name": "Hebbia",
+    "logo": "/api/logo?domain=hebbia.ai",
+    "website": "https://www.hebbia.ai/",
+    "hq": "New York, New York",
+    "founded": 2020,
+    "size": "51-200",
+    "description": "Hebbia is an American technology company that develops artificial intelligence and automation tools for financial and legal research. The company was founded in 2020 by George Sivulka, a former...",
+    "stage": "startup",
+    "domains": [
+      "AI/ML"
+    ],
+    "sector": "AI/ML",
+    "careersUrl": "https://www.hebbia.com/careers",
+    "ats": "ashby",
+    "atsSlug": "hebbia-ai",
+    "logoDomain": "hebbia.ai"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "logo": "/api/logo?domain=vercel.com",
+    "website": "https://vercel.com/",
+    "hq": "San Francisco, California",
+    "founded": 2015,
+    "size": "501-1000",
+    "description": "Vercel Inc. is an American cloud application company. The company created and maintains the Next.js web development framework.",
+    "stage": "private",
+    "domains": [
+      "Developer Tools"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://job-boards.greenhouse.io/vercel",
+    "ats": "greenhouse",
+    "atsSlug": "vercel",
+    "logoDomain": "vercel.com"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "logo": "/api/logo?domain=supabase.com",
+    "website": "https://supabase.com/",
+    "hq": "Singapore, Singapore",
+    "founded": 2020,
+    "size": "201-500",
+    "description": "Supabase is an open-source backend platform that provides hosted Postgres, authentication, storage, edge functions, and developer tooling.",
+    "stage": "startup",
+    "domains": [
+      "Developer Tools",
+      "Cloud/Infrastructure"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://supabase.com/careers",
+    "ats": "ashby",
+    "atsSlug": "supabase",
+    "logoDomain": "supabase.com"
   },
   {
     "id": "linear",
     "name": "Linear",
-    "logo": "https://logo.clearbit.com/linear.com",
+    "logo": "/api/logo?domain=linear.com",
     "website": "http://www.linear.com/",
-    "hq": "Milpitas",
+    "hq": "San Francisco, California",
     "founded": 1981,
     "size": "1001-5000",
     "description": "Linear Technology Corporation was an American semiconductor company that designed, manufactured and marketed high performance analog integrated circuits. Applications for the company's products...",
+    "stage": "private",
+    "domains": [
+      "Developer Tools"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://linear.app/careers",
+    "ats": "ashby",
+    "atsSlug": "linear",
+    "logoDomain": "linear.com"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "logo": "/api/logo?domain=figma.com",
+    "website": "https://figma.com/",
+    "hq": "San Francisco, California",
+    "founded": 2012,
+    "size": "1001-5000",
+    "description": "Figma is a collaborative web application for interface design, with additional offline features enabled by desktop applications for macOS and Windows. The feature set of Figma focuses on user...",
+    "stage": "private",
+    "domains": [
+      "Developer Tools",
+      "Software/SaaS"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://www.figma.com/careers/",
+    "ats": "greenhouse",
+    "atsSlug": "figma",
+    "logoDomain": "figma.com"
+  },
+  {
+    "id": "retool",
+    "name": "Retool",
+    "logo": "/api/logo?domain=retool.com",
+    "website": "https://retool.com/",
+    "hq": "San Francisco, California",
+    "founded": 2017,
+    "size": "201-500",
+    "description": "Retool is a developer platform for building internal tools, admin panels, workflows, and business applications.",
+    "stage": "private",
+    "domains": [
+      "Developer Tools",
+      "Software/SaaS"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://retool.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "retool.com"
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "logo": "/api/logo?domain=postman.com",
+    "website": "https://www.postman.com/",
+    "hq": "San Francisco, California",
+    "founded": 2013,
+    "size": "1001-5000",
+    "description": "Postman is an American global software company that offers an API platform for developers to design, build, test, and collaborate on APIs. Over 30 million registered users and 500,000 organizations...",
+    "stage": "private",
+    "domains": [
+      "Developer Tools"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://www.postman.com/company/careers/open-positions/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "postman.com"
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "logo": "/api/logo?domain=datadoghq.com",
+    "website": "https://www.datadoghq.com/",
+    "hq": "New York, New York",
+    "founded": 2010,
+    "size": "5000+",
+    "description": "Datadog, Inc. is an American company that provides an observability service for cloud-scale applications, providing monitoring of servers, databases, tools, and services, through a SaaS-based data...",
     "stage": "public",
     "domains": [
       "Developer Tools"
     ],
     "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.datadoghq.com/all-jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "datadoghq.com"
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "logo": "/api/logo?domain=mongodb.com",
+    "website": "https://www.mongodb.com/products/platform",
+    "hq": "New York, New York",
+    "founded": 2009,
+    "size": "5000+",
+    "description": "MongoDB is a source-available, cross-platform, document-oriented database program. Classified as a NoSQL database product, MongoDB uses JSON-like documents with optional schemas. Released in...",
+    "stage": "public",
+    "domains": [
+      "Developer Tools"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://job-boards.greenhouse.io/mongodb",
+    "ats": "greenhouse",
+    "atsSlug": "mongodb",
+    "logoDomain": "mongodb.com"
   },
   {
     "id": "cloudflare",
     "name": "Cloudflare",
-    "logo": "https://logo.clearbit.com/cloudflare.com",
+    "logo": "/api/logo?domain=cloudflare.com",
     "website": "https://www.cloudflare.com/",
-    "hq": "San Francisco",
+    "hq": "San Francisco, California",
     "founded": 2009,
     "size": "1001-5000",
     "description": "Cloudflare, Inc., is an American technology company headquartered in San Francisco, California, that provides a range of internet services, including content delivery network (CDN) services, cloud...",
@@ -87,35 +421,253 @@
       "Software/SaaS"
     ],
     "sector": "Developer Tools",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.cloudflare.com/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "cloudflare.com"
   },
   {
     "id": "stripe",
     "name": "Stripe",
-    "logo": "https://logo.clearbit.com/stripe.com",
-    "website": "https://stripe.com",
-    "hq": "San Francisco",
+    "logo": "/api/logo?domain=stripe.com",
+    "website": "https://stripe.com/",
+    "hq": "San Francisco, California",
     "founded": 2010,
     "size": "5000+",
     "description": "Stripe, Inc. is an Irish and American multinational financial services and software as a service (SaaS) company dual-headquartered in South San Francisco, California, United States, and Dublin,...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Fintech",
       "Traditional Finance"
     ],
     "sector": "Fintech",
+    "careersUrl": "https://stripe.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "stripe.com",
+    "jobCount": 0
+  },
+  {
+    "id": "temporal",
+    "name": "Temporal",
+    "logo": "/api/logo?domain=temporal.io",
+    "website": "https://temporal.io/",
+    "hq": "Bellevue, Washington",
+    "founded": 2019,
+    "size": "201-500",
+    "description": "Temporal builds an open-source durable execution platform for reliable cloud applications and distributed systems.",
+    "stage": "private",
+    "domains": [
+      "Developer Tools",
+      "Cloud/Infrastructure"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://temporal.io/careers",
+    "ats": "greenhouse",
+    "atsSlug": "temporaltechnologies",
+    "logoDomain": "temporal.io"
+  },
+  {
+    "id": "planetscale",
+    "name": "PlanetScale",
+    "logo": "/api/logo?domain=planetscale.com",
+    "website": "https://planetscale.com/",
+    "hq": "San Francisco, California",
+    "founded": 2018,
+    "size": "51-200",
+    "description": "PlanetScale provides a serverless MySQL-compatible database platform built around Vitess and developer-friendly workflows.",
+    "stage": "private",
+    "domains": [
+      "Developer Tools",
+      "Cloud/Infrastructure"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://planetscale.com/careers",
+    "ats": "greenhouse",
+    "atsSlug": "planetscale",
+    "logoDomain": "planetscale.com"
+  },
+  {
+    "id": "ramp",
+    "name": "Ramp",
+    "logo": "/api/logo?domain=ramp.com",
+    "website": "https://ramp.com/",
+    "hq": "New York, New York",
+    "founded": 2019,
+    "size": "1001-5000",
+    "description": "Ramp is a financial operations platform offering corporate cards, expense management, bill pay, procurement, and accounting automation.",
+    "stage": "private",
+    "domains": [
+      "Fintech"
+    ],
+    "sector": "Fintech",
+    "careersUrl": "https://ramp.com/careers",
+    "ats": "ashby",
+    "atsSlug": "ramp",
+    "logoDomain": "ramp.com"
+  },
+  {
+    "id": "brex",
+    "name": "Brex",
+    "logo": "/api/logo?domain=brex.com",
+    "website": "http://brex.com/",
+    "hq": "San Francisco, California",
+    "founded": 2017,
+    "size": "1001-5000",
+    "description": "Brex, a subsidiary of Capital One, is an American fintech company that offers credit cards and cash management accounts as well as a spend management software platform to startup technology companies.",
+    "stage": "private",
+    "domains": [
+      "Fintech"
+    ],
+    "sector": "Fintech",
+    "careersUrl": "https://www.brex.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "brex.com",
+    "jobCount": 0
+  },
+  {
+    "id": "plaid",
+    "name": "Plaid",
+    "logo": "/api/logo?domain=plaid.com",
+    "website": "https://plaid.com/",
+    "hq": "San Francisco, California",
+    "founded": 2013,
+    "size": "1001-5000",
+    "description": "Plaid Inc. is an American financial services company based in San Francisco, California. The company builds a data transfer network that powers fintech and digital finance products.",
+    "stage": "private",
+    "domains": [
+      "Fintech"
+    ],
+    "sector": "Fintech",
+    "careersUrl": "https://plaid.com/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "plaid.com"
+  },
+  {
+    "id": "robinhood",
+    "name": "Robinhood",
+    "logo": "/api/logo?domain=robinhood.com",
+    "website": "https://www.robinhood.com/",
+    "hq": "Palo Alto, California",
+    "founded": 2013,
+    "size": "1001-5000",
+    "description": "Robinhood Markets, Inc. is an American financial services company based in Menlo Park, California. It provides an electronic trading platform that facilitates trades of stocks, exchange-traded...",
+    "stage": "public",
+    "domains": [
+      "Fintech",
+      "Traditional Finance"
+    ],
+    "sector": "Fintech",
+    "careersUrl": "https://careers.robinhood.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "robinhood.com"
+  },
+  {
+    "id": "chime",
+    "name": "Chime",
+    "logo": "/api/logo?domain=chime.com",
+    "website": "http://chime.com/",
+    "hq": "San Francisco, California",
+    "founded": 2013,
+    "size": "1001-5000",
+    "description": "Chime Financial, Inc. is an American financial technology company based in San Francisco, California. It provides fee-free mobile banking services through partnerships with two national banks,...",
+    "stage": "private",
+    "domains": [
+      "Fintech",
+      "Traditional Finance"
+    ],
+    "sector": "Fintech",
+    "careersUrl": "https://careers.chime.com/",
+    "ats": "greenhouse",
+    "atsSlug": "chime",
+    "logoDomain": "chime.com"
+  },
+  {
+    "id": "carta",
+    "name": "Carta",
+    "logo": "/api/logo?domain=carta.com",
+    "website": "https://carta.com/",
+    "hq": "San Francisco, California",
+    "founded": 2012,
+    "size": "1001-5000",
+    "description": "Carta provides equity management, cap table, valuation, and fund administration software for companies and investors.",
+    "stage": "private",
+    "domains": [
+      "Fintech",
+      "Software/SaaS"
+    ],
+    "sector": "Fintech",
+    "careersUrl": "https://carta.com/careers/",
+    "ats": "greenhouse",
+    "atsSlug": "carta",
+    "logoDomain": "carta.com"
+  },
+  {
+    "id": "rippling",
+    "name": "Rippling",
+    "logo": "/api/logo?domain=rippling.com",
+    "website": "https://www.rippling.com/",
+    "hq": "San Francisco, California",
+    "founded": 2016,
+    "size": "5000+",
+    "description": "Rippling is a privately owned international software company. Launched in 2017 in San Francisco, California, it operates a cloud-based software platform that allows businesses to manage their HR,...",
+    "stage": "private",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://www.rippling.com/careers/open-roles",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "rippling.com"
+  },
+  {
+    "id": "deel",
+    "name": "Deel",
+    "logo": "/api/logo?domain=deel.com",
+    "website": "https://www.deel.com/",
+    "hq": "San Francisco, California",
+    "founded": 2019,
+    "size": "5000+",
+    "description": "Deel provides global payroll, HR, compliance, and contractor management software for distributed teams.",
+    "stage": "private",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "deel.com"
+  },
+  {
+    "id": "mercury",
+    "name": "Mercury",
+    "logo": "/api/logo?domain=mercury.com",
+    "website": "https://mercury.com/",
+    "hq": "San Francisco, California",
+    "founded": 2017,
+    "size": "501-1000",
+    "description": "Mercury is a financial technology company offering banking, treasury, and finance workflows for startups and growing businesses.",
+    "stage": "private",
+    "domains": [
+      "Fintech"
+    ],
+    "sector": "Fintech",
+    "careersUrl": "https://mercury.com/jobs",
+    "ats": "greenhouse",
+    "atsSlug": "mercury",
+    "logoDomain": "mercury.com"
   },
   {
     "id": "goldman-sachs",
     "name": "Goldman Sachs",
-    "logo": "https://logo.clearbit.com/goldmansachs.com",
+    "logo": "/api/logo?domain=goldmansachs.com",
     "website": "https://www.goldmansachs.com/",
-    "hq": "200 West Street",
+    "hq": "New York, New York",
     "founded": 1869,
     "size": "5000+",
     "description": "The Goldman Sachs Group, Inc. is an American multinational investment bank and financial services company. Founded in 1869, Goldman Sachs is headquartered in the Battery Park City neighborhood of...",
@@ -127,14 +679,15 @@
     "sector": "Traditional Finance",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "goldmansachs.com"
   },
   {
     "id": "jpmorgan",
     "name": "JPMorgan",
-    "logo": "https://logo.clearbit.com/jpmorganchase.com",
+    "logo": "/api/logo?domain=jpmorganchase.com",
     "website": "http://www.jpmorganchase.com/",
-    "hq": "New York City",
+    "hq": "New York, New York",
     "founded": 1968,
     "size": "5000+",
     "description": "JPMorgan Chase & Co. is an American multinational banking institution headquartered in New York City and incorporated in Delaware. It is the largest bank in the United States, and the world's...",
@@ -143,16 +696,17 @@
       "Traditional Finance"
     ],
     "sector": "Traditional Finance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "jpmorganchase.com"
   },
   {
     "id": "morgan-stanley",
     "name": "Morgan Stanley",
-    "logo": "https://logo.clearbit.com/morganstanley.com",
-    "website": "https://morganstanley.com",
-    "hq": "New York City",
+    "logo": "/api/logo?domain=morganstanley.com",
+    "website": "https://morganstanley.com/",
+    "hq": "New York, New York",
     "founded": 2008,
     "size": "5000+",
     "description": "Morgan Stanley is an American multinational investment bank and financial services company headquartered at 1585 Broadway in Midtown Manhattan, New York City. With offices in 42 countries and more...",
@@ -161,16 +715,17 @@
       "Traditional Finance"
     ],
     "sector": "Traditional Finance",
-    "careersUrl": null,
+    "careersUrl": "https://www.morganstanley.com/people-opportunities",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "morganstanley.com"
   },
   {
     "id": "wells-fargo",
     "name": "Wells Fargo",
-    "logo": "https://logo.clearbit.com/wellsfargo.com",
-    "website": "http://www.wellsfargo.com",
-    "hq": "San Francisco",
+    "logo": "/api/logo?domain=wellsfargo.com",
+    "website": "http://www.wellsfargo.com/",
+    "hq": "San Francisco, California",
     "founded": 1852,
     "size": "5000+",
     "description": "Wells Fargo & Company is an American multinational financial services company. The company operates in 35 countries and serves more than 70 million customers worldwide. It is a systemically...",
@@ -181,14 +736,15 @@
     "sector": "Traditional Finance",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "wellsfargo.com"
   },
   {
     "id": "bank-of-america",
     "name": "Bank of America",
-    "logo": "https://logo.clearbit.com/bankofamerica.com",
+    "logo": "/api/logo?domain=bankofamerica.com",
     "website": "https://www.bankofamerica.com/",
-    "hq": "Charlotte",
+    "hq": "Charlotte, North Carolina",
     "founded": 1998,
     "size": "5000+",
     "description": "The Bank of America Corporation is an American multinational investment bank and financial services holding company headquartered at the Bank of America Corporate Center in Charlotte, North...",
@@ -199,14 +755,54 @@
     "sector": "Traditional Finance",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "bankofamerica.com"
+  },
+  {
+    "id": "citi",
+    "name": "Citi",
+    "logo": "/api/logo?domain=citi.com",
+    "website": "https://www.citi.com/",
+    "hq": "New York, New York",
+    "founded": 1812,
+    "size": "5000+",
+    "description": "Citibank, N.A. is the primary U.S. banking subsidiary of Citigroup, a financial services multinational corporation. Citibank was founded in 1812 as City Bank of New York, and later became First...",
+    "stage": "public",
+    "domains": [
+      "Traditional Finance"
+    ],
+    "sector": "Traditional Finance",
+    "careersUrl": "https://jobs.citi.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "citi.com",
+    "jobCount": 0
+  },
+  {
+    "id": "capital-one",
+    "name": "Capital One",
+    "logo": "/api/logo?domain=capitalone.com",
+    "website": "https://www.capitalone.com/",
+    "hq": "McLean, Virginia",
+    "founded": 1994,
+    "size": "5000+",
+    "description": "Capital One Financial Corporation is an American bank holding company headquartered in Tysons, Virginia, with operations in the United States, Canada, and the United Kingdom. It is one of the...",
+    "stage": "public",
+    "domains": [
+      "Traditional Finance"
+    ],
+    "sector": "Traditional Finance",
+    "careersUrl": "https://www.capitalonecareers.com/",
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "capitalone.com"
   },
   {
     "id": "american-express",
     "name": "American Express",
-    "logo": "https://logo.clearbit.com/americanexpress.com.tr",
+    "logo": "/api/logo?domain=americanexpress.com.tr",
     "website": "https://www.americanexpress.com.tr/",
-    "hq": "Brookfield Place",
+    "hq": "New York, New York",
     "founded": 1850,
     "size": "5000+",
     "description": "American Express Company (Amex) is an American bank holding company and multinational financial services corporation that specializes in payment cards. It is headquartered at 200 Vesey Street, also...",
@@ -216,16 +812,17 @@
       "Insurance"
     ],
     "sector": "Traditional Finance",
-    "careersUrl": null,
+    "careersUrl": "https://www.americanexpress.com/en-us/careers/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "americanexpress.com.tr"
   },
   {
     "id": "visa",
     "name": "Visa",
-    "logo": "https://logo.clearbit.com/corporate.visa.com",
+    "logo": "/api/logo?domain=corporate.visa.com",
     "website": "https://corporate.visa.com/",
-    "hq": "San Francisco",
+    "hq": "San Francisco, California",
     "founded": 1958,
     "size": "5000+",
     "description": "Visa Inc. is an American multinational payment card services corporation headquartered in San Francisco, California. It facilitates electronic funds transfers worldwide, most commonly through...",
@@ -235,16 +832,17 @@
       "Traditional Finance"
     ],
     "sector": "Fintech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.smartrecruiters.com/Visa",
+    "ats": "smartrecruiters",
+    "atsSlug": "Visa",
+    "logoDomain": "corporate.visa.com"
   },
   {
     "id": "mastercard",
     "name": "Mastercard",
-    "logo": "https://logo.clearbit.com/mastercard.com",
+    "logo": "/api/logo?domain=mastercard.com",
     "website": "https://www.mastercard.com/",
-    "hq": "Purchase",
+    "hq": "Purchase, New York",
     "founded": 1966,
     "size": "5000+",
     "description": "Mastercard Inc. is an American multinational payment card services corporation headquartered in Purchase, New York. It offers a range of payment transaction processing and other related-payment...",
@@ -257,51 +855,133 @@
     "sector": "Fintech",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "mastercard.com"
+  },
+  {
+    "id": "paypal",
+    "name": "PayPal",
+    "logo": "/api/logo?domain=paypal.com",
+    "website": "https://www.paypal.com/",
+    "hq": "San Jose, California",
+    "founded": 1998,
+    "size": "5000+",
+    "description": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries that support online money transfers; it serves as an...",
+    "stage": "public",
+    "domains": [
+      "Fintech",
+      "Traditional Finance"
+    ],
+    "sector": "Fintech",
+    "careersUrl": "https://careers.pypl.com/Categories/default.aspx",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "paypal.com",
+    "jobCount": 0
+  },
+  {
+    "id": "citadel",
+    "name": "Citadel",
+    "logo": "/api/logo?domain=citadel.com",
+    "website": "http://www.citadel.com/",
+    "hq": "Miami, Florida",
+    "founded": 1990,
+    "size": "5000+",
+    "description": "Citadel LLC is an American multinational hedge fund and financial services company. Founded in 1990 by Kenneth Griffin, it has more than $67 billion in assets under management as of January 2026....",
+    "stage": "private",
+    "domains": [
+      "Traditional Finance"
+    ],
+    "sector": "Traditional Finance",
+    "careersUrl": "https://www.citadel.com/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "citadel.com"
+  },
+  {
+    "id": "jane-street",
+    "name": "Jane Street",
+    "logo": "/api/logo?domain=janestreet.com",
+    "website": "https://www.janestreet.com/",
+    "hq": "New York, New York",
+    "founded": 2000,
+    "size": "1001-5000",
+    "description": "Jane Street Capital is an American multinational quantitative trading firm headquartered in New York City. It employs approximately 3,000 people across its global offices, located in New York,...",
+    "stage": "private",
+    "domains": [
+      "Traditional Finance"
+    ],
+    "sector": "Traditional Finance",
+    "careersUrl": "https://job-boards.greenhouse.io/janestreet",
+    "ats": "greenhouse",
+    "atsSlug": "janestreet",
+    "logoDomain": "janestreet.com"
+  },
+  {
+    "id": "two-sigma",
+    "name": "Two Sigma",
+    "logo": "/api/logo?domain=twosigma.com",
+    "website": "https://www.twosigma.com/",
+    "hq": "New York, New York",
+    "founded": 2001,
+    "size": "1001-5000",
+    "description": "Two Sigma Investments, LP is an American hedge fund headquartered in New York City. It uses a variety of technological methods, including artificial intelligence, machine learning, and distributed...",
+    "stage": "private",
+    "domains": [
+      "Traditional Finance"
+    ],
+    "sector": "Traditional Finance",
+    "careersUrl": "https://www.twosigma.com/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "twosigma.com",
+    "jobCount": 0
   },
   {
     "id": "d-e-shaw",
     "name": "D.E. Shaw",
-    "logo": "https://logo.clearbit.com/deshaw.com",
-    "website": "https://www.deshaw.com",
-    "hq": "New York City",
+    "logo": "/api/logo?domain=deshaw.com",
+    "website": "https://www.deshaw.com/",
+    "hq": "New York, New York",
     "founded": 1988,
     "size": "1001-5000",
     "description": "D. E. Shaw & Co., L.P. is a multinational investment management firm founded in 1988 by David E. Shaw and based in New York City. The company is known for developing complicated mathematical models...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Traditional Finance"
     ],
     "sector": "Traditional Finance",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "deshaw.com"
   },
   {
     "id": "bloomberg",
     "name": "Bloomberg",
-    "logo": "https://logo.clearbit.com/bloomberg.com",
+    "logo": "/api/logo?domain=bloomberg.com",
     "website": "https://www.bloomberg.com/",
-    "hq": "731 Lexington Avenue",
+    "hq": "New York, New York",
     "founded": 1981,
     "size": "5000+",
     "description": "Bloomberg L.P. is an American privately held financial, software, data, and media company headquartered in Midtown Manhattan, New York City. It was co-founded by Michael Bloomberg in 1981, with...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Traditional Finance",
       "Media/Entertainment"
     ],
     "sector": "Traditional Finance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://bloomberg.avature.net/careers/SearchJobs/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "bloomberg.com"
   },
   {
     "id": "google",
     "name": "Google",
-    "logo": "https://logo.clearbit.com/about.google",
+    "logo": "/api/logo?domain=about.google",
     "website": "https://about.google/",
-    "hq": "Mountain View",
+    "hq": "Mountain View, California",
     "founded": 1998,
     "size": "5000+",
     "description": "Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing,...",
@@ -311,16 +991,17 @@
       "Software/SaaS"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.google.com/about/careers/applications/jobs/results/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "about.google"
   },
   {
     "id": "meta",
     "name": "Meta",
-    "logo": "https://logo.clearbit.com/meta.com",
+    "logo": "/api/logo?domain=meta.com",
     "website": "https://www.meta.com/",
-    "hq": "Menlo Park",
+    "hq": "Menlo Park, California",
     "founded": 2004,
     "size": "5000+",
     "description": "Meta Platforms, Inc. is an American multinational technology company headquartered in Menlo Park, California. Meta owns and operates several prominent social media platforms and communication...",
@@ -329,16 +1010,17 @@
       "Big Tech"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.metacareers.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "meta.com"
   },
   {
     "id": "apple",
     "name": "Apple",
-    "logo": "https://logo.clearbit.com/apple.com",
+    "logo": "/api/logo?domain=apple.com",
     "website": "https://apple.com/at/",
-    "hq": "Cupertino",
+    "hq": "Cupertino, California",
     "founded": 1976,
     "size": "5000+",
     "description": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley, and known for consumer electronics, software and online services. Founded in...",
@@ -349,16 +1031,17 @@
       "Developer Tools"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://jobs.apple.com/en-us/search?page=1",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "apple.com"
   },
   {
     "id": "microsoft",
     "name": "Microsoft",
-    "logo": "https://logo.clearbit.com/microsoft.com",
+    "logo": "/api/logo?domain=microsoft.com",
     "website": "https://www.microsoft.com/",
-    "hq": "Redmond",
+    "hq": "Redmond, Washington",
     "founded": 1975,
     "size": "5000+",
     "description": "Microsoft Corporation is an American multinational technology company headquartered in Redmond, Washington. The company became influential in the rise of personal computers through software like...",
@@ -369,16 +1052,17 @@
       "Developer Tools"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://apply.careers.microsoft.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "microsoft.com"
   },
   {
     "id": "amazon",
     "name": "Amazon",
-    "logo": "https://logo.clearbit.com/amazon.it",
+    "logo": "/api/logo?domain=amazon.it",
     "website": "https://www.amazon.it/",
-    "hq": "Seattle",
+    "hq": "Seattle, Washington",
     "founded": 1994,
     "size": "5000+",
     "description": "Amazon.com, Inc. is an American multinational technology company engaged in e-commerce, cloud computing, online advertising, digital streaming, entertainment and artificial intelligence. Founded in...",
@@ -388,16 +1072,17 @@
       "Retail/E-commerce"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.onemedical.com/?utm_source=amazon_jobs&utm_medium=homepage_campaign_banner&utm_campaign=one_medical_pri",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "amazon.it"
   },
   {
     "id": "netflix",
     "name": "Netflix",
-    "logo": "https://logo.clearbit.com/ir.netflix.net",
+    "logo": "/api/logo?domain=ir.netflix.net",
     "website": "https://ir.netflix.net/",
-    "hq": "Los Gatos",
+    "hq": "Los Gatos, California",
     "founded": 1997,
     "size": "5000+",
     "description": "Netflix, Inc. is an American media company founded on August 29, 1997, by Reed Hastings and Marc Randolph in Scotts Valley, California, and currently based in Los Gatos, California, with production...",
@@ -406,16 +1091,38 @@
       "Media/Entertainment"
     ],
     "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://explore.jobs.netflix.net/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "ir.netflix.net"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "logo": "/api/logo?domain=spotify.com",
+    "website": "https://www.spotify.com/",
+    "hq": "Stockholm, Sweden",
+    "founded": 2006,
+    "size": "5000+",
+    "description": "Spotify is a Swedish music streaming service service provider founded in April 2006 by the businessmen Daniel Ek and Martin Lorentzon. As of March 2026, it was one of the largest providers of music...",
+    "stage": "public",
+    "domains": [
+      "Media/Entertainment",
+      "Software/SaaS",
+      "Developer Tools"
+    ],
+    "sector": "Media/Entertainment",
+    "careersUrl": "https://www.lifeatspotify.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "spotify.com"
   },
   {
     "id": "nvidia",
     "name": "Nvidia",
-    "logo": "https://logo.clearbit.com/nvidia.com",
+    "logo": "/api/logo?domain=nvidia.com",
     "website": "https://www.nvidia.com/",
-    "hq": "Santa Clara",
+    "hq": "Santa Clara, California",
     "founded": 1993,
     "size": "5000+",
     "description": "Nvidia Corporation is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and...",
@@ -424,16 +1131,17 @@
       "Big Tech"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://jobs.nvidia.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "nvidia.com"
   },
   {
     "id": "salesforce",
     "name": "Salesforce",
-    "logo": "https://logo.clearbit.com/salesforce.com",
-    "website": "https://www.salesforce.com",
-    "hq": "Salesforce Tower",
+    "logo": "/api/logo?domain=salesforce.com",
+    "website": "https://www.salesforce.com/",
+    "hq": "San Francisco, California",
     "founded": 1999,
     "size": "5000+",
     "description": "Salesforce, Inc., is an American cloud-based software company headquartered in San Francisco, California. It is primarily known for its customer relationship management software and related...",
@@ -443,16 +1151,17 @@
       "Cloud/Infrastructure"
     ],
     "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.salesforce.com/company/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "salesforce.com"
   },
   {
     "id": "palantir",
     "name": "Palantir",
-    "logo": "https://logo.clearbit.com/palantir.com",
+    "logo": "/api/logo?domain=palantir.com",
     "website": "https://www.palantir.com/",
-    "hq": "Palo Alto",
+    "hq": "Denver, Colorado",
     "founded": 2003,
     "size": "1001-5000",
     "description": "Palantir Technologies Inc. is an American publicly traded company that develops data integration and analytics platforms. Headquartered in Miami, Florida, it was founded in 2003 by Peter Thiel,...",
@@ -461,16 +1170,17 @@
       "Software/SaaS"
     ],
     "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.palantir.com/careers/open-positions/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "palantir.com"
   },
   {
     "id": "ibm",
     "name": "IBM",
-    "logo": "https://logo.clearbit.com/ibm.com",
+    "logo": "/api/logo?domain=ibm.com",
     "website": "https://www.ibm.com/",
-    "hq": "Armonk",
+    "hq": "Armonk, New York",
     "founded": 1911,
     "size": "5000+",
     "description": "International Business Machines Corporation, doing business as IBM, is an American multinational technology company headquartered in Armonk, New York, and present in over 175 countries. It is a...",
@@ -481,16 +1191,17 @@
       "Consulting"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.ibm.com/careers/search",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "ibm.com"
   },
   {
     "id": "oracle",
     "name": "Oracle",
-    "logo": "https://logo.clearbit.com/oracle.com",
+    "logo": "/api/logo?domain=oracle.com",
     "website": "https://www.oracle.com/",
-    "hq": "Redwood Shores",
+    "hq": "Redwood City, California",
     "founded": 1977,
     "size": "5000+",
     "description": "Oracle Corporation is an American multinational technology company headquartered in Austin, Texas. Co-founded in Santa Clara, California, in 1977 by Bob Miner, Ed Oates, and current chairman of the...",
@@ -502,16 +1213,18 @@
       "Developer Tools"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs",
+    "ats": "oracle",
+    "atsSlug": null,
+    "logoDomain": "oracle.com",
+    "jobCount": 0
   },
   {
     "id": "intel",
     "name": "Intel",
-    "logo": "https://logo.clearbit.com/intel.com",
-    "website": "https://www.intel.com",
-    "hq": "Santa Clara",
+    "logo": "/api/logo?domain=intel.com",
+    "website": "https://www.intel.com/",
+    "hq": "Santa Clara, California",
     "founded": 1968,
     "size": "5000+",
     "description": "Intel Corporation is an American multinational technology company headquartered in Santa Clara, California. It designs, manufactures, and sells computer components such as central processing units...",
@@ -520,16 +1233,18 @@
       "Big Tech"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.intel.com/content/www/us/en/jobs/life-at-intel.html",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "intel.com",
+    "jobCount": 0
   },
   {
     "id": "qualcomm",
     "name": "Qualcomm",
-    "logo": "https://logo.clearbit.com/qualcomm.com",
+    "logo": "/api/logo?domain=qualcomm.com",
     "website": "https://www.qualcomm.com/",
-    "hq": "San Diego",
+    "hq": "San Diego, California",
     "founded": 1985,
     "size": "5000+",
     "description": "Qualcomm Incorporated is an American multinational technology corporation headquartered in San Diego, California. The company develops and designs technologies for global communications and...",
@@ -539,19 +1254,20 @@
       "Telecom"
     ],
     "sector": "Big Tech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.qualcomm.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "qualcomm.com"
   },
   {
     "id": "adobe",
     "name": "Adobe",
-    "logo": "https://logo.clearbit.com/adobe.com",
+    "logo": "/api/logo?domain=adobe.com",
     "website": "https://www.adobe.com/",
-    "hq": "San Jose",
+    "hq": "San Jose, California",
     "founded": 1982,
     "size": "5000+",
-    "description": "Adobe Inc., formerly Adobe Systems Incorporated, is an American multinational computer software company based in San Jose, California. It offers a wide range of programs from web design tools, photo...",
+    "description": "Adobe Inc., formerly Adobe Systems Incorporated, is an American multinational computer software company based in San Jose, California. It offers a wide range of programs from web design tools,...",
     "stage": "public",
     "domains": [
       "Software/SaaS",
@@ -559,70 +1275,95 @@
       "AI/ML"
     ],
     "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.adobe.com/us/en/search-results?from=0&s=1",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "adobe.com"
   },
   {
     "id": "mckinsey",
     "name": "McKinsey",
-    "logo": "https://logo.clearbit.com/mckinsey.com",
+    "logo": "/api/logo?domain=mckinsey.com",
     "website": "https://www.mckinsey.com/",
-    "hq": "New York City",
+    "hq": "New York, New York",
     "founded": 1926,
     "size": "5000+",
     "description": "McKinsey & Company is an American multinational strategy and management consulting firm that offers professional services to corporations, governments, and other organizations. Founded in 1926 by...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Consulting"
     ],
     "sector": "Consulting",
-    "careersUrl": null,
+    "careersUrl": "https://jobs.mckinsey.com/careers",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "mckinsey.com"
   },
   {
     "id": "bcg",
     "name": "BCG",
-    "logo": "https://logo.clearbit.com/bcg.com",
+    "logo": "/api/logo?domain=bcg.com",
     "website": "https://www.bcg.com/",
-    "hq": "Boston",
+    "hq": "Boston, Massachusetts",
     "founded": 1963,
     "size": "5000+",
     "description": "Boston Consulting Group, Inc. (BCG) is an American global management consulting firm founded in 1963 and headquartered in Boston, Massachusetts. It is one of the \"Big Three\" along with McKinsey &...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Consulting"
     ],
     "sector": "Consulting",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.bcg.com/global/en",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "bcg.com",
+    "jobCount": 0
   },
   {
     "id": "bain",
     "name": "Bain",
-    "logo": "https://logo.clearbit.com/bain.com",
+    "logo": "/api/logo?domain=bain.com",
     "website": "https://www.bain.com/",
-    "hq": "Boston",
+    "hq": "Boston, Massachusetts",
     "founded": 1973,
     "size": "5000+",
     "description": "Bain & Company is an American management consulting company headquartered in Boston, Massachusetts. The firm is one of the largest management consultancy firms in the world and provides advice to...",
-    "stage": "scaleup",
+    "stage": "private",
+    "domains": [
+      "Consulting"
+    ],
+    "sector": "Consulting",
+    "careersUrl": "https://www.bain.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "bain.com",
+    "jobCount": 0
+  },
+  {
+    "id": "deloitte",
+    "name": "Deloitte",
+    "logo": "/api/logo?domain=www2.deloitte.com",
+    "website": "http://www2.deloitte.com/nl/nl.html",
+    "hq": "London, England",
+    "founded": 1845,
+    "size": "5000+",
+    "description": "Deloitte is a British multinational professional services network based in London, England. It is the largest professional services network in the world by revenue and number of employees, and is...",
+    "stage": "private",
     "domains": [
       "Consulting"
     ],
     "sector": "Consulting",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "www2.deloitte.com"
   },
   {
     "id": "accenture",
     "name": "Accenture",
-    "logo": "https://logo.clearbit.com/accenture.com",
+    "logo": "/api/logo?domain=accenture.com",
     "website": "https://www.accenture.com/",
-    "hq": "Dublin",
+    "hq": "Dublin, Ireland",
     "founded": 2001,
     "size": "5000+",
     "description": "Accenture plc is an Irish technology consulting company headquartered in Dublin, Ireland. Founded in 1989, Accenture provides information technology and management consulting services across 120...",
@@ -631,16 +1372,74 @@
       "Consulting"
     ],
     "sector": "Consulting",
-    "careersUrl": null,
+    "careersUrl": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers",
+    "ats": "workday",
+    "atsSlug": "accenture/AccentureCareers",
+    "logoDomain": "accenture.com"
+  },
+  {
+    "id": "booz-allen-hamilton",
+    "name": "Booz Allen Hamilton",
+    "logo": "/api/logo?domain=boozallen.com",
+    "website": "https://www.boozallen.com/",
+    "hq": "McLean, Virginia",
+    "founded": 1914,
+    "size": "5000+",
+    "description": "Booz Allen Hamilton is a management and technology consulting firm serving government, defense, intelligence, and commercial clients.",
+    "stage": "public",
+    "domains": [
+      "Consulting"
+    ],
+    "sector": "Consulting",
+    "careersUrl": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+    "ats": "workday",
+    "atsSlug": "bah/BAH_Jobs",
+    "logoDomain": "boozallen.com"
+  },
+  {
+    "id": "delta-air-lines",
+    "name": "Delta Air Lines",
+    "logo": "/api/logo?domain=ir.delta.com",
+    "website": "https://ir.delta.com/",
+    "hq": "Atlanta, Georgia",
+    "founded": 1945,
+    "size": "5000+",
+    "description": "Delta Air Lines, Inc. is a major airline in the United States headquartered in Atlanta, Georgia, operating nine hubs, with Hartsfield–Jackson Atlanta International Airport being its largest in...",
+    "stage": "public",
+    "domains": [
+      "Airlines"
+    ],
+    "sector": "Airlines",
+    "careersUrl": "https://delta.avature.net/en_US/careers",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "ir.delta.com"
+  },
+  {
+    "id": "united-airlines",
+    "name": "United Airlines",
+    "logo": "/api/logo?domain=united.com",
+    "website": "https://www.united.com/",
+    "hq": "Chicago, Illinois",
+    "founded": 1926,
+    "size": "5000+",
+    "description": "United Airlines, Inc. is a major airline in the United States headquartered in Chicago, Illinois. It operates an extensive domestic and international route network across the United States and to...",
+    "stage": "public",
+    "domains": [
+      "Airlines"
+    ],
+    "sector": "Airlines",
+    "careersUrl": "https://careers.united.com/us/en",
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "united.com"
   },
   {
     "id": "american-airlines",
     "name": "American Airlines",
-    "logo": "https://logo.clearbit.com/aa.com",
+    "logo": "/api/logo?domain=aa.com",
     "website": "https://www.aa.com/",
-    "hq": "Fort Worth",
+    "hq": "Fort Worth, Texas",
     "founded": 2013,
     "size": "5000+",
     "description": "American Airlines Group Inc. is an American publicly traded airline holding company headquartered in Fort Worth, Texas. It was formed on December 9, 2013, by the merger of AMR Corporation, the...",
@@ -649,16 +1448,17 @@
       "Airlines"
     ],
     "sector": "Airlines",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://jobs.aa.com/search/?q=&locationsearch=",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "aa.com"
   },
   {
     "id": "southwest-airlines",
     "name": "Southwest Airlines",
-    "logo": "https://logo.clearbit.com/southwest.com",
+    "logo": "/api/logo?domain=southwest.com",
     "website": "https://www.southwest.com/",
-    "hq": "Dallas",
+    "hq": "Dallas, Texas",
     "founded": 1967,
     "size": "5000+",
     "description": "Southwest Airlines is a major airline in the United States. It is headquartered in the Love Field neighborhood of Dallas, Texas. It is the fourth-largest airline in North America when measured by...",
@@ -667,16 +1467,17 @@
       "Airlines"
     ],
     "sector": "Airlines",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.southwestair.com/us/en/search-results/?utm_medium=MenuBar&utm_source=CareerSite&utm_campaign=BrowseJobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "southwest.com"
   },
   {
     "id": "jetblue",
     "name": "JetBlue",
-    "logo": "https://logo.clearbit.com/jetblue.com",
+    "logo": "/api/logo?domain=jetblue.com",
     "website": "https://www.jetblue.com/",
-    "hq": "Long Island City",
+    "hq": "Queens, New York",
     "founded": 1999,
     "size": "5000+",
     "description": "JetBlue Airways Corporation, stylized as jetBlue, is an American low-cost airline headquartered in Long Island City, in Queens, New York City. Primarily a point-to-point carrier, JetBlue's network...",
@@ -685,19 +1486,39 @@
       "Airlines"
     ],
     "sector": "Airlines",
-    "careersUrl": null,
+    "careersUrl": "https://careers.jetblue.com/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "jetblue.com"
   },
   {
     "id": "verizon",
     "name": "Verizon",
-    "logo": "https://logo.clearbit.com/verizon.com",
+    "logo": "/api/logo?domain=verizon.com",
     "website": "http://www.verizon.com/",
-    "hq": "New York City",
+    "hq": "New York, New York",
     "founded": 1983,
     "size": "5000+",
-    "description": "Verizon Communications Inc. is an American telecommunications company headquartered in New York City. It is the world's second-largest telecommunications company by revenue and its mobile network is...",
+    "description": "Verizon Communications Inc. is an American telecommunications company headquartered in New York City. It is the world's second-largest telecommunications company by revenue and its mobile network...",
+    "stage": "public",
+    "domains": [
+      "Telecom"
+    ],
+    "sector": "Telecom",
+    "careersUrl": "https://mycareer.verizon.com/?CMP=DMC-CSVCS_ZZ_ZZ_Z_ZZ_N_Z00001",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "verizon.com"
+  },
+  {
+    "id": "at-and-t",
+    "name": "AT&T",
+    "logo": "/api/logo?domain=att.com",
+    "website": "http://www.att.com/",
+    "hq": "Dallas, Texas",
+    "founded": 1983,
+    "size": "5000+",
+    "description": "AT&T Corporation, an abbreviation of its former name, the American Telephone and Telegraph Company, was an American telecommunications company that provided voice, video, data, and Internet...",
     "stage": "public",
     "domains": [
       "Telecom"
@@ -705,14 +1526,15 @@
     "sector": "Telecom",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "att.com"
   },
   {
     "id": "t-mobile",
     "name": "T-Mobile",
-    "logo": "https://logo.clearbit.com/t-mobile.com",
+    "logo": "/api/logo?domain=t-mobile.com",
     "website": "https://www.t-mobile.com/",
-    "hq": "Bellevue",
+    "hq": "Bellevue, Washington",
     "founded": 2001,
     "size": "5000+",
     "description": "T-Mobile US, Inc. is an American wireless network operator headquartered in Bellevue, Washington. Its majority shareholder and namesake is the German telecommunications company Deutsche Telekom....",
@@ -721,16 +1543,36 @@
       "Telecom"
     ],
     "sector": "Telecom",
-    "careersUrl": null,
+    "careersUrl": "https://careers.t-mobile.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "t-mobile.com"
+  },
+  {
+    "id": "comcast",
+    "name": "Comcast",
+    "logo": "/api/logo?domain=corporate.comcast.com",
+    "website": "http://corporate.comcast.com/",
+    "hq": "Philadelphia, Pennsylvania",
+    "founded": 1963,
+    "size": "5000+",
+    "description": "Comcast Corporation, formerly known as Comcast Holdings, is an American multinational mass media, telecommunications, and entertainment conglomerate. Comcast's corporate headquarters is at the...",
+    "stage": "public",
+    "domains": [
+      "Telecom"
+    ],
+    "sector": "Telecom",
+    "careersUrl": "https://jobs.comcast.com/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "corporate.comcast.com"
   },
   {
     "id": "walmart",
     "name": "Walmart",
-    "logo": "https://logo.clearbit.com/walmart.com",
+    "logo": "/api/logo?domain=walmart.com",
     "website": "https://www.walmart.com/",
-    "hq": "Bentonville",
+    "hq": "Bentonville, Arkansas",
     "founded": 1962,
     "size": "5000+",
     "description": "Walmart Inc. is an American multinational retail corporation that operates a chain of hypermarkets, discount department stores, grocery stores, pharmacies, and gas stations in the United States and...",
@@ -741,17 +1583,18 @@
     "sector": "Retail/E-commerce",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "walmart.com"
   },
   {
     "id": "target",
     "name": "Target",
-    "logo": "https://logo.clearbit.com/target.com",
-    "website": "https://www.target.com",
-    "hq": "Minneapolis",
+    "logo": "/api/logo?domain=target.com",
+    "website": "https://www.target.com/",
+    "hq": "Minneapolis, Minnesota",
     "founded": 1902,
     "size": "5000+",
-    "description": "Target Corporation is an American retail corporation headquartered in Minneapolis, Minnesota, United States. Target operates retail stores. It is the eighth-largest retailer in the United States and...",
+    "description": "Target Corporation is an American retail corporation headquartered in Minneapolis, Minnesota, United States. Target operates retail stores. It is the eighth-largest retailer in the United States...",
     "stage": "public",
     "domains": [
       "Retail/E-commerce"
@@ -759,14 +1602,35 @@
     "sector": "Retail/E-commerce",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "target.com"
+  },
+  {
+    "id": "best-buy",
+    "name": "Best Buy",
+    "logo": "/api/logo?domain=bestbuy.com",
+    "website": "https://www.bestbuy.com/",
+    "hq": "Richfield, Minnesota",
+    "founded": 1966,
+    "size": "5000+",
+    "description": "Best Buy Co., Inc. is an American multinational consumer electronics retailer headquartered in Richfield, Minnesota. Originally founded by Richard M. Schulze and James Wheeler in 1966 as an audio...",
+    "stage": "public",
+    "domains": [
+      "Retail/E-commerce"
+    ],
+    "sector": "Retail/E-commerce",
+    "careersUrl": "https://careers.smartrecruiters.com/BestBuy2",
+    "ats": "smartrecruiters",
+    "atsSlug": "BestBuy2",
+    "logoDomain": "bestbuy.com",
+    "jobCount": 0
   },
   {
     "id": "home-depot",
     "name": "Home Depot",
-    "logo": "https://logo.clearbit.com/homedepot.com",
+    "logo": "/api/logo?domain=homedepot.com",
     "website": "https://www.homedepot.com/",
-    "hq": "Atlanta",
+    "hq": "Atlanta, Georgia",
     "founded": 1978,
     "size": "5000+",
     "description": "The Home Depot, Inc. is an American multinational home improvement retail corporation which sells tools, construction products, appliances, and services including fuel and transportation rentals....",
@@ -777,14 +1641,34 @@
     "sector": "Retail/E-commerce",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "homedepot.com"
+  },
+  {
+    "id": "lowes",
+    "name": "Lowes",
+    "logo": "/api/logo?domain=lowes.com",
+    "website": "https://www.lowes.com/",
+    "hq": "Mooresville, North Carolina",
+    "founded": 1921,
+    "size": "5000+",
+    "description": "Lowe's is a home improvement retailer selling building supplies, tools, appliances, hardware, and home services.",
+    "stage": "public",
+    "domains": [
+      "Retail/E-commerce"
+    ],
+    "sector": "Retail/E-commerce",
+    "careersUrl": null,
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "lowes.com"
   },
   {
     "id": "costco",
     "name": "Costco",
-    "logo": "https://logo.clearbit.com/costco.com",
+    "logo": "/api/logo?domain=costco.com",
     "website": "https://www.costco.com/",
-    "hq": "Issaquah",
+    "hq": "Issaquah, Washington",
     "founded": 1983,
     "size": "5000+",
     "description": "Costco Wholesale Corporation is an American multinational corporation that operates a chain of membership-only big-box warehouse club retail stores. As of 2021, Costco is the third-largest retailer...",
@@ -793,34 +1677,36 @@
       "Retail/E-commerce"
     ],
     "sector": "Retail/E-commerce",
-    "careersUrl": null,
+    "careersUrl": "https://careers.costco.com/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "costco.com"
   },
   {
     "id": "nike",
     "name": "Nike",
-    "logo": "https://logo.clearbit.com/nike.com",
+    "logo": "/api/logo?domain=nike.com",
     "website": "https://www.nike.com/",
-    "hq": "Beaverton",
+    "hq": "Beaverton, Oregon",
     "founded": 1964,
     "size": "5000+",
-    "description": "Nike, Inc. is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon. It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of...",
+    "description": "Nike, Inc. is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon. It is the world's largest supplier of athletic shoes and apparel and a major manufacturer...",
     "stage": "public",
     "domains": [
       "Retail/E-commerce"
     ],
     "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.nike.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "nike.com"
   },
   {
     "id": "gap",
     "name": "Gap",
-    "logo": "https://logo.clearbit.com/gapinc.com",
-    "website": "https://www.gapinc.com",
-    "hq": "San Francisco",
+    "logo": "/api/logo?domain=gapinc.com",
+    "website": "https://www.gapinc.com/",
+    "hq": "San Francisco, California",
     "founded": 1969,
     "size": "5000+",
     "description": "The Gap, Inc., commonly known as Gap Inc., headquartered in San Francisco, California, is an American multinational clothing and accessories retailer. The company operates four primary divisions:...",
@@ -829,16 +1715,57 @@
       "Retail/E-commerce"
     ],
     "sector": "Retail/E-commerce",
+    "careersUrl": "https://www.gapinc.com/en-us/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "gapinc.com",
+    "jobCount": 0
+  },
+  {
+    "id": "wayfair",
+    "name": "Wayfair",
+    "logo": "/api/logo?domain=wayfair.com",
+    "website": "https://www.wayfair.com/",
+    "hq": "Boston, Massachusetts",
+    "founded": 2002,
+    "size": "5000+",
+    "description": "Wayfair Inc. is an American multinational e-commerce company based in Boston, Massachusetts that sells furniture and home goods online. Formerly known as CSN Stores, it was founded in 2002, and...",
+    "stage": "public",
+    "domains": [
+      "Retail/E-commerce"
+    ],
+    "sector": "Retail/E-commerce",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "wayfair.com"
+  },
+  {
+    "id": "etsy",
+    "name": "Etsy",
+    "logo": "/api/logo?domain=etsy.com",
+    "website": "https://www.etsy.com/",
+    "hq": "Brooklyn, New York",
+    "founded": 2005,
+    "size": "1001-5000",
+    "description": "Etsy is an online marketplace for handmade, vintage, custom, and creative goods sold by independent sellers.",
+    "stage": "public",
+    "domains": [
+      "Retail/E-commerce"
+    ],
+    "sector": "Retail/E-commerce",
+    "careersUrl": "https://careers.etsy.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "etsy.com",
+    "jobCount": 0
   },
   {
     "id": "ebay",
     "name": "eBay",
-    "logo": "https://logo.clearbit.com/ebay.com",
-    "website": "https://www.ebay.com",
-    "hq": "San Jose",
+    "logo": "/api/logo?domain=ebay.com",
+    "website": "https://www.ebay.com/",
+    "hq": "San Jose, California",
     "founded": 1995,
     "size": "5000+",
     "description": "eBay Inc. is an American multinational e-commerce company based in San Jose, California, that allows users to buy or view items via retail sales through online marketplaces and websites in 190...",
@@ -847,16 +1774,17 @@
       "Retail/E-commerce"
     ],
     "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://jobs.ebayinc.com/us/en/search-results?from=0&s=1",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "ebay.com"
   },
   {
     "id": "shopify",
     "name": "Shopify",
-    "logo": "https://logo.clearbit.com/shopify.com",
-    "website": "https://www.shopify.com",
-    "hq": "Ottawa",
+    "logo": "/api/logo?domain=shopify.com",
+    "website": "https://www.shopify.com/",
+    "hq": "Ottawa, Ontario",
     "founded": 2006,
     "size": "5000+",
     "description": "Shopify Inc., stylized as shopify, is a Canadian multinational e-commerce company headquartered in Ottawa, Ontario that operates a platform for retail point-of-sale systems. The company has over 5...",
@@ -865,16 +1793,17 @@
       "Retail/E-commerce"
     ],
     "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.shopify.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "shopify.com"
   },
   {
     "id": "chipotle",
     "name": "Chipotle",
-    "logo": "https://logo.clearbit.com/chipotle.com",
+    "logo": "/api/logo?domain=chipotle.com",
     "website": "https://chipotle.com/",
-    "hq": "Denver",
+    "hq": "Newport Beach, California",
     "founded": 1993,
     "size": "5000+",
     "description": "Chipotle Mexican Grill, Inc., often known simply as Chipotle, is an American multinational chain of fast casual restaurants specializing in bowls, tacos, and Mission burritos made to order in front...",
@@ -883,16 +1812,36 @@
       "Food/Restaurant"
     ],
     "sector": "Food/Restaurant",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://jobs.chipotle.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "chipotle.com"
+  },
+  {
+    "id": "chick-fil-a",
+    "name": "Chick-fil-A",
+    "logo": "/api/logo?domain=chick-fil-a.com",
+    "website": "https://www.chick-fil-a.com/",
+    "hq": "College Park, Georgia",
+    "founded": 1946,
+    "size": "5000+",
+    "description": "Chick-fil-A, Inc. is an American fast food restaurant chain and the largest chain specializing in chicken sandwiches. Headquartered in College Park, Georgia, Chick-fil-A operates restaurants across...",
+    "stage": "private",
+    "domains": [
+      "Food/Restaurant"
+    ],
+    "sector": "Food/Restaurant",
+    "careersUrl": "https://www.chick-fil-a.com/careers",
+    "ats": "icims",
+    "atsSlug": "3112",
+    "logoDomain": "chick-fil-a.com"
   },
   {
     "id": "mcdonald-s",
     "name": "McDonald's",
-    "logo": "https://logo.clearbit.com/mcdonalds.com",
-    "website": "https://www.mcdonalds.com",
-    "hq": "Chicago",
+    "logo": "/api/logo?domain=mcdonalds.com",
+    "website": "https://www.mcdonalds.com/",
+    "hq": "Chicago, Illinois",
     "founded": 1940,
     "size": "5000+",
     "description": "McDonald's Corporation, doing business as McDonald's, is an American multinational fast food restaurant chain. As of 2024, it is the second-largest by number of locations in the world, behind the...",
@@ -901,16 +1850,17 @@
       "Food/Restaurant"
     ],
     "sector": "Food/Restaurant",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.mcdonalds.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "mcdonalds.com"
   },
   {
     "id": "starbucks",
     "name": "Starbucks",
-    "logo": "https://logo.clearbit.com/starbucks.com",
+    "logo": "/api/logo?domain=starbucks.com",
     "website": "https://www.starbucks.com/",
-    "hq": "Seattle",
+    "hq": "Seattle, Washington",
     "founded": 1971,
     "size": "5000+",
     "description": "Starbucks Corporation is an American multinational chain of coffeehouses and roastery reserves headquartered in Seattle, Washington. It was founded in 1971 by Jerry Baldwin, Zev Siegl, and Gordon...",
@@ -919,16 +1869,57 @@
       "Food/Restaurant"
     ],
     "sector": "Food/Restaurant",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "http://apply.starbucks.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "starbucks.com"
+  },
+  {
+    "id": "sweetgreen",
+    "name": "Sweetgreen",
+    "logo": "/api/logo?domain=sweetgreen.com",
+    "website": "https://www.sweetgreen.com/",
+    "hq": "Los Angeles, California",
+    "founded": 2007,
+    "size": "5000+",
+    "description": "Sweetgreen is a fast-casual restaurant company focused on salads, bowls, seasonal ingredients, and digital ordering.",
+    "stage": "public",
+    "domains": [
+      "Food/Restaurant"
+    ],
+    "sector": "Food/Restaurant",
+    "careersUrl": "https://careers.sweetgreen.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "sweetgreen.com"
+  },
+  {
+    "id": "toast",
+    "name": "Toast",
+    "logo": "/api/logo?domain=pos.toasttab.com",
+    "website": "https://pos.toasttab.com/",
+    "hq": "Boston, Massachusetts",
+    "founded": 2011,
+    "size": "5000+",
+    "description": "Toast provides restaurant point-of-sale, payments, ordering, payroll, and operations software.",
+    "stage": "public",
+    "domains": [
+      "Software/SaaS",
+      "Food/Restaurant"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://careers.toasttab.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "pos.toasttab.com",
+    "jobCount": 0
   },
   {
     "id": "cvs-health",
     "name": "CVS Health",
-    "logo": "https://logo.clearbit.com/cvshealth.com",
+    "logo": "/api/logo?domain=cvshealth.com",
     "website": "http://cvshealth.com/",
-    "hq": "Woonsocket",
+    "hq": "Woonsocket, Rhode Island",
     "founded": 1963,
     "size": "5000+",
     "description": "CVS Health Corporation is an American multinational healthcare company that owns CVS Pharmacy, a retail pharmacy chain; CVS Caremark, a pharmacy benefits manager; and Aetna, a health insurance...",
@@ -938,16 +1929,96 @@
       "Retail/E-commerce"
     ],
     "sector": "Healthcare/Health Tech",
-    "careersUrl": null,
+    "careersUrl": "https://jobs.cvshealth.com/us/en/search-results",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "cvshealth.com"
+  },
+  {
+    "id": "walgreens",
+    "name": "Walgreens",
+    "logo": "/api/logo?domain=walgreensbootsalliance.com",
+    "website": "https://www.walgreensbootsalliance.com/",
+    "hq": "Deerfield, Illinois",
+    "founded": 2015,
+    "size": "5000+",
+    "description": "Walgreens Boots Alliance, Inc. (WBA) was an American multinational holding company headquartered in Deerfield, Illinois. The company was formed on December 31, 2014, after Walgreens bought the 55%...",
+    "stage": "private",
+    "domains": [
+      "Pharmacy",
+      "Retail/E-commerce"
+    ],
+    "sector": "Pharmacy",
+    "careersUrl": "https://jobs.walgreens.com/en",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "walgreensbootsalliance.com"
+  },
+  {
+    "id": "rite-aid",
+    "name": "Rite Aid",
+    "logo": "/api/logo?domain=riteaid.com",
+    "website": "https://www.riteaid.com/",
+    "hq": "Philadelphia, Pennsylvania",
+    "founded": 1962,
+    "size": "5000+",
+    "description": "Rite Aid is a pharmacy retailer offering prescription services, health products, wellness services, and retail goods.",
+    "stage": "private",
+    "domains": [
+      "Pharmacy",
+      "Retail/E-commerce"
+    ],
+    "sector": "Pharmacy",
+    "careersUrl": "https://riteaid.jobsoid.com/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "riteaid.com"
+  },
+  {
+    "id": "doordash",
+    "name": "DoorDash",
+    "logo": "/api/logo?domain=doordash.com",
+    "website": "https://www.doordash.com/",
+    "hq": "San Francisco, California",
+    "founded": 2012,
+    "size": "5000+",
+    "description": "DoorDash, Inc. is an American company operating online food ordering and food delivery. It trades under the symbol DASH. With a 56% market share, DoorDash is the largest food delivery platform in...",
+    "stage": "public",
+    "domains": [
+      "Delivery/Logistics"
+    ],
+    "sector": "Delivery/Logistics",
+    "careersUrl": "https://careersatdoordash.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "doordash.com"
+  },
+  {
+    "id": "instacart",
+    "name": "Instacart",
+    "logo": "/api/logo?domain=instacart.com",
+    "website": "https://www.instacart.com/",
+    "hq": "San Francisco, California",
+    "founded": 2012,
+    "size": "1001-5000",
+    "description": "Instacart is a grocery technology company that powers online grocery ordering, delivery, pickup, and retail media services.",
+    "stage": "public",
+    "domains": [
+      "Delivery/Logistics",
+      "Retail/E-commerce"
+    ],
+    "sector": "Delivery/Logistics",
+    "careersUrl": "https://instacart.careers/current-openings",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "instacart.com"
   },
   {
     "id": "uber",
     "name": "Uber",
-    "logo": "https://logo.clearbit.com/uber.com",
+    "logo": "/api/logo?domain=uber.com",
     "website": "https://www.uber.com/",
-    "hq": "San Francisco",
+    "hq": "San Francisco, California",
     "founded": 2009,
     "size": "5000+",
     "description": "Uber Technologies, Inc. is an American multinational transportation company that provides ride-hailing services, courier services, food delivery, and freight transport. It is headquartered in San...",
@@ -956,16 +2027,36 @@
       "Delivery/Logistics"
     ],
     "sector": "Delivery/Logistics",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.uber.com/us/en/careers/list/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "uber.com"
+  },
+  {
+    "id": "lyft",
+    "name": "Lyft",
+    "logo": "/api/logo?domain=lyft.com",
+    "website": "https://www.lyft.com/",
+    "hq": "San Francisco, California",
+    "founded": 2013,
+    "size": "1001-5000",
+    "description": "Lyft, Inc. is an American company offering ride-hailing services, motorized scooters, and bicycle-sharing systems in the United States and Canada, and, via its Free Now mobile app, Europe. Lyft is...",
+    "stage": "public",
+    "domains": [
+      "Delivery/Logistics"
+    ],
+    "sector": "Delivery/Logistics",
+    "careersUrl": "https://job-boards.greenhouse.io/lyft",
+    "ats": "greenhouse",
+    "atsSlug": "lyft",
+    "logoDomain": "lyft.com"
   },
   {
     "id": "fedex",
     "name": "FedEx",
-    "logo": "https://logo.clearbit.com/fedex.com",
+    "logo": "/api/logo?domain=fedex.com",
     "website": "https://www.fedex.com/",
-    "hq": "Memphis",
+    "hq": "Memphis, Tennessee",
     "founded": 1971,
     "size": "5000+",
     "description": "FedEx Corporation, originally known as Federal Express Corporation, is an American multinational conglomerate holding company specializing in transportation, e-commerce, and business services. The...",
@@ -974,72 +2065,173 @@
       "Delivery/Logistics"
     ],
     "sector": "Delivery/Logistics",
-    "careersUrl": null,
+    "careersUrl": "https://careers.fedex.com/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "fedex.com"
+  },
+  {
+    "id": "ups",
+    "name": "UPS",
+    "logo": "/api/logo?domain=ups.com",
+    "website": "https://www.ups.com/",
+    "hq": "Atlanta, Georgia",
+    "founded": 1907,
+    "size": "5000+",
+    "description": "UPS is a global package delivery and logistics company providing shipping, freight, supply chain, and delivery services.",
+    "stage": "public",
+    "domains": [
+      "Delivery/Logistics"
+    ],
+    "sector": "Delivery/Logistics",
+    "careersUrl": "https://www.jobs-ups.com/us/en",
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "ups.com"
   },
   {
     "id": "flexport",
     "name": "Flexport",
-    "logo": "https://logo.clearbit.com/flexport.com",
-    "website": "https://www.flexport.com",
-    "hq": "San Francisco",
+    "logo": "/api/logo?domain=flexport.com",
+    "website": "https://www.flexport.com/",
+    "hq": "San Francisco, California",
     "founded": 2013,
     "size": "1001-5000",
     "description": "Flexport Inc. is an American multinational corporation that focuses on supply chain management and logistics, including order management, delivery, trade financing, insurance, freight forwarding,...",
-    "stage": "scaleup",
+    "stage": "private",
+    "domains": [
+      "Delivery/Logistics"
+    ],
+    "sector": "Delivery/Logistics",
+    "careersUrl": "https://job-boards.greenhouse.io/flexport",
+    "ats": "greenhouse",
+    "atsSlug": "flexport",
+    "logoDomain": "flexport.com"
+  },
+  {
+    "id": "convoy",
+    "name": "Convoy",
+    "logo": "/api/logo?domain=convoy.com",
+    "website": "https://convoy.com/",
+    "hq": "Seattle, Washington",
+    "founded": 2015,
+    "size": "1-50",
+    "description": "Convoy built a digital freight network for truckload shipping and logistics before its assets were acquired by Flexport.",
+    "stage": "private",
     "domains": [
       "Delivery/Logistics"
     ],
     "sector": "Delivery/Logistics",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "convoy.com"
+  },
+  {
+    "id": "motive",
+    "name": "Motive",
+    "logo": "/api/logo?domain=gomotive.com",
+    "website": "https://gomotive.com/",
+    "hq": "San Francisco, California",
+    "founded": 2013,
+    "size": "1001-5000",
+    "description": "Motive provides fleet management, driver safety, compliance, equipment monitoring, and operations software for physical economy businesses.",
+    "stage": "private",
+    "domains": [
+      "Delivery/Logistics",
+      "Software/SaaS"
+    ],
+    "sector": "Delivery/Logistics",
+    "careersUrl": "https://gomotive.com/company/careers/",
+    "ats": "greenhouse",
+    "atsSlug": "gomotive",
+    "logoDomain": "gomotive.com"
   },
   {
     "id": "riot-games",
     "name": "Riot Games",
-    "logo": "https://logo.clearbit.com/riotgames.com",
-    "website": "https://www.riotgames.com",
-    "hq": "West Los Angeles",
+    "logo": "/api/logo?domain=riotgames.com",
+    "website": "https://www.riotgames.com/",
+    "hq": "Los Angeles, California",
     "founded": 2006,
     "size": "1001-5000",
     "description": "Riot Games, Inc. is an American video game developer, publisher, and esports tournament organizer based in Los Angeles. It was founded in September 2006 by Brandon Beck and Marc Merrill to develop...",
-    "stage": "scaleup",
+    "stage": "public",
     "domains": [
       "Gaming",
       "Software/SaaS",
       "Developer Tools"
     ],
     "sector": "Gaming",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "riotgames.com"
   },
   {
     "id": "epic-games",
     "name": "Epic Games",
-    "logo": "https://logo.clearbit.com/epicgames.com",
+    "logo": "/api/logo?domain=epicgames.com",
     "website": "https://www.epicgames.com/",
-    "hq": "North Carolina",
+    "hq": "Cary, North Carolina",
     "founded": 1991,
     "size": "1001-5000",
     "description": "Epic Games, Inc. is an American video game and software developer and publisher based in Cary, North Carolina. The company was founded by Tim Sweeney as Potomac Computer Systems in 1991, originally...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Gaming"
     ],
     "sector": "Gaming",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.epicgames.com/site/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "epicgames.com",
+    "jobCount": 0
+  },
+  {
+    "id": "roblox",
+    "name": "Roblox",
+    "logo": "/api/logo?domain=roblox.com",
+    "website": "https://www.roblox.com/",
+    "hq": "San Mateo, California",
+    "founded": 2004,
+    "size": "1001-5000",
+    "description": "Roblox is an online game platform and game creation system developed by Roblox Corporation that allows users to program and play games created by themselves or other users. It was created by David...",
+    "stage": "public",
+    "domains": [
+      "Gaming"
+    ],
+    "sector": "Gaming",
+    "careersUrl": "https://job-boards.greenhouse.io/roblox",
+    "ats": "greenhouse",
+    "atsSlug": "roblox",
+    "logoDomain": "roblox.com"
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "logo": "/api/logo?domain=unity.com",
+    "website": "https://unity.com/",
+    "hq": "San Francisco, California",
+    "founded": 2005,
+    "size": "5000+",
+    "description": "Unity is a cross-platform game engine developed by Unity Technologies, first announced and released in June 2005 at the Apple Worldwide Developers Conference as a Mac OS X game engine. The engine...",
+    "stage": "public",
+    "domains": [
+      "Gaming"
+    ],
+    "sector": "Gaming",
+    "careersUrl": "https://unity.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "unity.com"
   },
   {
     "id": "electronic-arts",
     "name": "Electronic Arts",
-    "logo": "https://logo.clearbit.com/ea.com",
-    "website": "https://www.ea.com",
-    "hq": "Redwood Shores",
+    "logo": "/api/logo?domain=ea.com",
+    "website": "https://www.ea.com/",
+    "hq": "Redwood City, California",
     "founded": 1982,
     "size": "5000+",
     "description": "Electronic Arts Inc. (EA) is an American video game company headquartered in Redwood City, California. Founded in May 1982 by former Apple employee Trip Hawkins, the company was a pioneer of the...",
@@ -1048,16 +2240,17 @@
       "Gaming"
     ],
     "sector": "Gaming",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://ea.gr8people.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "ea.com"
   },
   {
     "id": "activision-blizzard",
     "name": "Activision Blizzard",
-    "logo": "https://logo.clearbit.com/activisionblizzard.com",
+    "logo": "/api/logo?domain=activisionblizzard.com",
     "website": "https://www.activisionblizzard.com/",
-    "hq": "Santa Monica",
+    "hq": "Santa Monica, California",
     "founded": 2008,
     "size": "5000+",
     "description": "Activision Blizzard, Inc. is an American video game holding company based in Santa Monica, California. Activision Blizzard currently includes three operating units: Activision, Blizzard...",
@@ -1066,35 +2259,57 @@
       "Gaming"
     ],
     "sector": "Gaming",
-    "careersUrl": null,
+    "careersUrl": "https://careers.activisionblizzard.com/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "activisionblizzard.com"
+  },
+  {
+    "id": "niantic",
+    "name": "Niantic",
+    "logo": "/api/logo?domain=nianticlabs.com",
+    "website": "https://www.nianticlabs.com/",
+    "hq": "San Francisco, California",
+    "founded": 2010,
+    "size": "501-1000",
+    "description": "Niantic, Inc. is an American software development company and video game developer based in San Francisco. Niantic is known for developing the augmented reality mobile games Ingress and Pokémon Go....",
+    "stage": "private",
+    "domains": [
+      "Gaming"
+    ],
+    "sector": "Gaming",
+    "careersUrl": "https://www.scopely.com/en/join-us",
+    "ats": "greenhouse",
+    "atsSlug": "scopely",
+    "logoDomain": "nianticlabs.com"
   },
   {
     "id": "northrop-grumman",
     "name": "Northrop Grumman",
-    "logo": "https://logo.clearbit.com/northropgrumman.com",
+    "logo": "/api/logo?domain=northropgrumman.com",
     "website": "https://www.northropgrumman.com/",
-    "hq": "Los Angeles",
+    "hq": "Falls Church, Virginia",
     "founded": 1994,
     "size": "5000+",
-    "description": "Northrop Grumman Corporation, headquartered in West Falls Church, Virginia, is an American aerospace and defense company that designs and manufactures systems for aeronautics, defense, missions, and...",
+    "description": "Northrop Grumman Corporation, headquartered in West Falls Church, Virginia, is an American aerospace and defense company that designs and manufactures systems for aeronautics, defense, missions,...",
     "stage": "public",
     "domains": [
       "Defense",
       "Space"
     ],
     "sector": "Defense",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.northropgrumman.com/northrop-grumman-careers-locations",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "northropgrumman.com",
+    "jobCount": 0
   },
   {
     "id": "lockheed-martin",
     "name": "Lockheed Martin",
-    "logo": "https://logo.clearbit.com/lockheedmartin.com",
-    "website": "https://lockheedmartin.com",
-    "hq": "Bethesda",
+    "logo": "/api/logo?domain=lockheedmartin.com",
+    "website": "https://lockheedmartin.com/",
+    "hq": "Bethesda, Maryland",
     "founded": 1995,
     "size": "5000+",
     "description": "The Lockheed Martin Corporation is an American defense and aerospace manufacturer. It is headquartered in North Bethesda, Maryland, United States. The company was formed by the merger of Lockheed...",
@@ -1104,19 +2319,20 @@
       "Space"
     ],
     "sector": "Defense",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.lockheedmartinjobs.com/search-jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "lockheedmartin.com"
   },
   {
     "id": "raytheon",
     "name": "Raytheon",
-    "logo": "https://logo.clearbit.com/raytheon.com",
-    "website": "https://www.raytheon.com",
-    "hq": "Waltham",
+    "logo": "/api/logo?domain=raytheon.com",
+    "website": "https://www.raytheon.com/",
+    "hq": "Arlington, Virginia",
     "founded": 1922,
     "size": "5000+",
-    "description": "Raytheon is a business unit of RTX Corporation and is a major U.S. defense contractor and industrial corporation with manufacturing concentrations in weapons and military and commercial electronics....",
+    "description": "Raytheon is a business unit of RTX Corporation and is a major U.S. defense contractor and industrial corporation with manufacturing concentrations in weapons and military and commercial...",
     "stage": "public",
     "domains": [
       "Defense",
@@ -1125,14 +2341,15 @@
     "sector": "Defense",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "raytheon.com"
   },
   {
     "id": "boeing",
     "name": "Boeing",
-    "logo": "https://logo.clearbit.com/boeing.com",
+    "logo": "/api/logo?domain=boeing.com",
     "website": "https://boeing.com/",
-    "hq": "Seattle",
+    "hq": "Arlington, Virginia",
     "founded": 1916,
     "size": "5000+",
     "description": "The Boeing Company is an American multinational corporation that designs and manufactures airplanes, rotorcraft, rockets, satellites, and missiles worldwide. The company also provides leasing and...",
@@ -1142,53 +2359,384 @@
       "Space"
     ],
     "sector": "Defense",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS",
+    "ats": "workday",
+    "atsSlug": "boeing/EXTERNAL_CAREERS",
+    "logoDomain": "boeing.com"
+  },
+  {
+    "id": "l3harris",
+    "name": "L3Harris",
+    "logo": "/api/logo?domain=l3harris.com",
+    "website": "https://www.l3harris.com/",
+    "hq": "Melbourne, Florida",
+    "founded": 2019,
+    "size": "5000+",
+    "description": "L3Harris Technologies is an aerospace and defense company supplying communications, sensors, space, avionics, and mission systems.",
+    "stage": "public",
+    "domains": [
+      "Defense"
+    ],
+    "sector": "Defense",
+    "careersUrl": "https://careers.l3harris.com/en?rid=5411",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "l3harris.com",
+    "jobCount": 0
   },
   {
     "id": "mitre",
     "name": "MITRE",
-    "logo": "https://logo.clearbit.com/mitre.org",
+    "logo": "/api/logo?domain=mitre.org",
     "website": "https://www.mitre.org/",
-    "hq": "Bedford",
+    "hq": "Bedford, Massachusetts",
     "founded": 1958,
     "size": "1-50",
     "description": "The Mitre Corporation is an American not-for-profit organization with dual headquarters in Bedford, Massachusetts, and McLean, Virginia. It manages federally funded research and development centers...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Defense"
     ],
     "sector": "Defense",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "mitre.org"
+  },
+  {
+    "id": "anduril",
+    "name": "Anduril",
+    "logo": "/api/logo?domain=anduril.com",
+    "website": "https://www.anduril.com/",
+    "hq": "Costa Mesa, California",
+    "founded": 2017,
+    "size": "1001-5000",
+    "description": "Anduril builds autonomous systems, defense hardware, software, and AI-enabled command-and-control products for military and security missions.",
+    "stage": "private",
+    "domains": [
+      "Defense",
+      "AI/ML"
+    ],
+    "sector": "Defense",
+    "careersUrl": "https://www.anduril.com/careers",
+    "ats": "greenhouse",
+    "atsSlug": "andurilindustries",
+    "logoDomain": "anduril.com"
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "logo": "/api/logo?domain=tiktok.com",
+    "website": "https://tiktok.com/",
+    "hq": "Los Angeles, California",
+    "founded": 2016,
+    "size": "5000+",
+    "description": "TikTok is a social media and short-form online video platform. It hosts user-submitted videos, which range in duration from three seconds to 60 minutes. It can be accessed through a mobile app or...",
+    "stage": "private",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": null,
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "tiktok.com"
+  },
+  {
+    "id": "snapchat",
+    "name": "Snapchat",
+    "logo": "/api/logo?domain=snapchat.com",
+    "website": "https://www.snapchat.com/",
+    "hq": "Santa Monica, California",
+    "founded": 2011,
+    "size": "5000+",
+    "description": "Snapchat is a multimedia messaging and social networking app from Snap Inc. focused on camera-first communication and short-form content.",
+    "stage": "public",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap",
+    "ats": "workday",
+    "atsSlug": "snapchat/snap",
+    "logoDomain": "snapchat.com"
+  },
+  {
+    "id": "pinterest",
+    "name": "Pinterest",
+    "logo": "/api/logo?domain=pinterest.com",
+    "website": "https://www.pinterest.com/",
+    "hq": "San Francisco, California",
+    "founded": 2010,
+    "size": "1001-5000",
+    "description": "Pinterest is an American social media service for publishing and discovery of information in the form of digital pinboards. This includes recipes, home, style, motivation, and inspiration on the...",
+    "stage": "public",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": "https://www.pinterestcareers.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "pinterest.com"
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "logo": "/api/logo?domain=redditinc.com",
+    "website": "https://www.redditinc.com/",
+    "hq": "San Francisco, California",
+    "founded": 2005,
+    "size": "1001-5000",
+    "description": "Reddit is an American proprietary social news aggregation and forum social media platform. Registered users submit content to the site such as links, text posts, images, and videos, which are then...",
+    "stage": "public",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": "https://redditinc.com/careers",
+    "ats": "greenhouse",
+    "atsSlug": "reddit",
+    "logoDomain": "redditinc.com"
+  },
+  {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "logo": "/api/logo?domain=duolingo.com",
+    "website": "https://www.duolingo.com/",
+    "hq": "Pittsburgh, Pennsylvania",
+    "founded": 2011,
+    "size": "1001-5000",
+    "description": "Duolingo is an education technology company best known for its language learning app and other digital learning products.",
+    "stage": "public",
+    "domains": [
+      "Edtech",
+      "Consumer Apps"
+    ],
+    "sector": "Edtech",
+    "careersUrl": "https://careers.duolingo.com/",
+    "ats": "greenhouse",
+    "atsSlug": "duolingo",
+    "logoDomain": "duolingo.com"
+  },
+  {
+    "id": "bumble",
+    "name": "Bumble",
+    "logo": "/api/logo?domain=bumble.com",
+    "website": "http://bumble.com/",
+    "hq": "Austin, Texas",
+    "founded": 2014,
+    "size": "501-1000",
+    "description": "Bumble is an American mobile app for online dating and social networking. It was founded by Whitney Wolfe Herd and was launched in December 2014. Bumble is operated by Bumble Inc., which also owns...",
+    "stage": "public",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": null,
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "bumble.com"
+  },
+  {
+    "id": "match-group",
+    "name": "Match Group",
+    "logo": "/api/logo?domain=mtch.com",
+    "website": "http://mtch.com/",
+    "hq": "Dallas, Texas",
+    "founded": 2009,
+    "size": "1001-5000",
+    "description": "Match Group, Inc. is an American internet and technology company headquartered in Dallas, Texas. It owns and operates the largest global portfolio of popular online dating services including...",
+    "stage": "public",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": "http://mtch.com/careers/",
+    "ats": "lever",
+    "atsSlug": "matchgroup",
+    "logoDomain": "mtch.com"
+  },
+  {
+    "id": "calm",
+    "name": "Calm",
+    "logo": "/api/logo?domain=calm.com",
+    "website": "https://www.calm.com/",
+    "hq": "San Francisco, California",
+    "founded": 2012,
+    "size": "201-500",
+    "description": "Calm is a digital wellness company offering meditation, sleep, relaxation, and mental health content through its app.",
+    "stage": "private",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": "https://job-boards.greenhouse.io/calm",
+    "ats": "greenhouse",
+    "atsSlug": "calm",
+    "logoDomain": "calm.com"
+  },
+  {
+    "id": "headspace",
+    "name": "Headspace",
+    "logo": "/api/logo?domain=headspace.com",
+    "website": "https://www.headspace.com/",
+    "hq": "Los Angeles, California",
+    "founded": 2010,
+    "size": "501-1000",
+    "description": "Headspace is a digital mental health company that provides guided meditation, mindfulness, and online therapy services through its mobile app and website. Founded in May 2010 by Andy Puddicombe and...",
+    "stage": "private",
+    "domains": [
+      "Consumer Apps",
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": "https://www.headspace.com/join-us",
+    "ats": "greenhouse",
+    "atsSlug": "hs",
+    "logoDomain": "headspace.com"
+  },
+  {
+    "id": "strava",
+    "name": "Strava",
+    "logo": "/api/logo?domain=strava.com",
+    "website": "https://www.strava.com/",
+    "hq": "San Francisco, California",
+    "founded": 2009,
+    "size": "201-500",
+    "description": "Strava is a social fitness platform for tracking, sharing, and analyzing activities such as running, cycling, hiking, and workouts.",
+    "stage": "private",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": "https://www.strava.com/careers",
+    "ats": "ashby",
+    "atsSlug": "Strava",
+    "logoDomain": "strava.com"
+  },
+  {
+    "id": "alltrails",
+    "name": "AllTrails",
+    "logo": "/api/logo?domain=alltrails.com",
+    "website": "https://www.alltrails.com/",
+    "hq": "San Francisco, California",
+    "founded": 2010,
+    "size": "201-500",
+    "description": "AllTrails is an outdoor recreation platform for discovering, reviewing, navigating, and sharing hiking, biking, and trail routes.",
+    "stage": "private",
+    "domains": [
+      "Consumer Apps"
+    ],
+    "sector": "Consumer Apps",
+    "careersUrl": null,
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "alltrails.com"
+  },
+  {
+    "id": "soundcloud",
+    "name": "SoundCloud",
+    "logo": "/api/logo?domain=soundcloud.com",
+    "website": "https://soundcloud.com/",
+    "hq": "Berlin, Germany",
+    "founded": 2007,
+    "size": "501-1000",
+    "description": "SoundCloud is a German audio streaming service owned and operated by SoundCloud Global Limited & Co. KG. The service allows its users to upload, promote, and share audio. Founded in 2007 by...",
+    "stage": "private",
+    "domains": [
+      "Media/Entertainment"
+    ],
+    "sector": "Media/Entertainment",
+    "careersUrl": "https://soundcloud.com/company/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "soundcloud.com"
+  },
+  {
+    "id": "whatnot",
+    "name": "Whatnot",
+    "logo": "/api/logo?domain=whatnot.com",
+    "website": "https://www.whatnot.com/",
+    "hq": "Los Angeles, California",
+    "founded": 2019,
+    "size": "501-1000",
+    "description": "Whatnot is a digital marketplace and live-stream shopping platform where users can buy and sell items in online video auctions. The company was incorporated in Delaware but is based in Marina Del...",
+    "stage": "private",
+    "domains": [
+      "Retail/E-commerce"
+    ],
+    "sector": "Retail/E-commerce",
+    "careersUrl": "https://careers.whatnot.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "whatnot.com"
+  },
+  {
+    "id": "stockx",
+    "name": "StockX",
+    "logo": "/api/logo?domain=stockx.com",
+    "website": "https://stockx.com/",
+    "hq": "Detroit, Michigan",
+    "founded": 2015,
+    "size": "1001-5000",
+    "description": "StockX is an online marketplace for sneakers, apparel, electronics, collectibles, and other high-demand consumer products.",
+    "stage": "private",
+    "domains": [
+      "Retail/E-commerce"
+    ],
+    "sector": "Retail/E-commerce",
+    "careersUrl": "https://job-boards.greenhouse.io/stockx",
+    "ats": "greenhouse",
+    "atsSlug": "stockx",
+    "logoDomain": "stockx.com"
+  },
+  {
+    "id": "goat",
+    "name": "GOAT",
+    "logo": "/api/logo?domain=goat.com",
+    "website": "https://www.goat.com/",
+    "hq": "Los Angeles, California",
+    "founded": 2015,
+    "size": "501-1000",
+    "description": "GOAT is an online marketplace for sneakers, apparel, and accessories operated by GOAT Group.",
+    "stage": "private",
+    "domains": [
+      "Retail/E-commerce"
+    ],
+    "sector": "Retail/E-commerce",
+    "careersUrl": "https://job-boards.greenhouse.io/goatgroup",
+    "ats": "greenhouse",
+    "atsSlug": "goatgroup",
+    "logoDomain": "goat.com"
   },
   {
     "id": "fanatics",
     "name": "Fanatics",
-    "logo": "https://logo.clearbit.com/fanaticsinc.com",
+    "logo": "/api/logo?domain=fanaticsinc.com",
     "website": "https://www.fanaticsinc.com/",
-    "hq": "New York City",
+    "hq": "New York, New York",
     "founded": 2011,
     "size": "5000+",
     "description": "Fanatics, Inc. is a global sports platform that consists of several businesses, including licensed sports merchandise, trading cards and collectibles, sports betting, special events, and live...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Retail/E-commerce",
       "Media/Entertainment"
     ],
     "sector": "Retail/E-commerce",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://fa-exki-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "fanaticsinc.com",
+    "jobCount": 0
   },
   {
     "id": "airbnb",
     "name": "Airbnb",
-    "logo": "https://logo.clearbit.com/airbnb.com",
+    "logo": "/api/logo?domain=airbnb.com",
     "website": "https://www.airbnb.com/",
-    "hq": "New York City",
+    "hq": "San Francisco, California",
     "founded": 2008,
     "size": "5000+",
     "description": "Airbnb, Inc. is an American company operating an online marketplace for short-and-long-term homestays, experiences and services in various countries and regions. It acts as a broker and charges a...",
@@ -1197,34 +2745,93 @@
       "Platforms/Websites"
     ],
     "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.airbnb.com/positions",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "airbnb.com"
   },
   {
     "id": "booking-com",
     "name": "Booking.com",
-    "logo": "https://logo.clearbit.com/booking.com",
-    "website": "https://www.booking.com",
-    "hq": "Amsterdam",
+    "logo": "/api/logo?domain=booking.com",
+    "website": "https://www.booking.com/",
+    "hq": "Amsterdam, Netherlands",
     "founded": 1996,
     "size": "5000+",
-    "description": "Booking.com is one of the largest online travel agencies. It is headquartered in Amsterdam, Netherlands and is a subsidiary of Booking Holdings. Booking.com provides lodging reservation services for...",
-    "stage": "scaleup",
+    "description": "Booking.com is one of the largest online travel agencies. It is headquartered in Amsterdam, Netherlands and is a subsidiary of Booking Holdings. Booking.com provides lodging reservation services...",
+    "stage": "public",
+    "domains": [
+      "Platforms/Websites"
+    ],
+    "sector": "Platforms/Websites",
+    "careersUrl": "https://careers.booking.com/",
+    "ats": "icims",
+    "atsSlug": "14233",
+    "logoDomain": "booking.com"
+  },
+  {
+    "id": "expedia",
+    "name": "Expedia",
+    "logo": "/api/logo?domain=expediagroup.com",
+    "website": "https://www.expediagroup.com/",
+    "hq": "Seattle, Washington",
+    "founded": 1996,
+    "size": "5000+",
+    "description": "Expedia Group, Inc. is an American travel technology company that owns and operates travel fare aggregators and travel metasearch engines, including Expedia, Hotels.com, Vrbo, Travelocity,...",
+    "stage": "public",
+    "domains": [
+      "Platforms/Websites"
+    ],
+    "sector": "Platforms/Websites",
+    "careersUrl": "https://expedia.wd108.myworkdayjobs.com/en-US/search",
+    "ats": "workday",
+    "atsSlug": "expedia/search",
+    "logoDomain": "expediagroup.com"
+  },
+  {
+    "id": "zillow",
+    "name": "Zillow",
+    "logo": "/api/logo?domain=zillow.com",
+    "website": "https://www.zillow.com/",
+    "hq": "Seattle, Washington",
+    "founded": 2006,
+    "size": "5000+",
+    "description": "Zillow is a real estate marketplace and technology company for home search, listings, rentals, mortgages, and housing data.",
+    "stage": "public",
     "domains": [
       "Platforms/Websites"
     ],
     "sector": "Platforms/Websites",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "zillow.com"
+  },
+  {
+    "id": "redfin",
+    "name": "Redfin",
+    "logo": "/api/logo?domain=redfin.com",
+    "website": "https://www.redfin.com/",
+    "hq": "Seattle, Washington",
+    "founded": 2004,
+    "size": "5000+",
+    "description": "Redfin is a real estate brokerage and technology company offering online home search, agent services, listings, and mortgage products.",
+    "stage": "public",
+    "domains": [
+      "Platforms/Websites"
+    ],
+    "sector": "Platforms/Websites",
+    "careersUrl": "https://careers.rocket.com/us/en/search-results?from=0&s=1&keywords=redfin",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "redfin.com"
   },
   {
     "id": "yelp",
     "name": "Yelp",
-    "logo": "https://logo.clearbit.com/yelp.com",
+    "logo": "/api/logo?domain=yelp.com",
     "website": "https://www.yelp.com/",
-    "hq": "140 New Montgomery",
+    "hq": "San Francisco, California",
     "founded": 2004,
     "size": "1001-5000",
     "description": "Yelp Inc. is an American company that develops the Yelp.com website and the Yelp mobile app, which publishes crowd-sourced reviews about businesses. It also operates Yelp Guest Manager, a table...",
@@ -1233,16 +2840,36 @@
       "Platforms/Websites"
     ],
     "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.yelp.careers/us/en/search-results",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "yelp.com"
+  },
+  {
+    "id": "squarespace",
+    "name": "Squarespace",
+    "logo": "/api/logo?domain=squarespace.com",
+    "website": "https://www.squarespace.com/",
+    "hq": "New York, New York",
+    "founded": 2004,
+    "size": "1001-5000",
+    "description": "Squarespace, Inc. is an American website building, hosting, and domain registration company based in New York City. It provides software as a service for website building, e-commerce, domain...",
+    "stage": "private",
+    "domains": [
+      "Platforms/Websites"
+    ],
+    "sector": "Platforms/Websites",
+    "careersUrl": "https://www.squarespace.com/about/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "squarespace.com"
   },
   {
     "id": "wix",
     "name": "Wix",
-    "logo": "https://logo.clearbit.com/wix.com",
+    "logo": "/api/logo?domain=wix.com",
     "website": "https://wix.com/",
-    "hq": "Tel Aviv",
+    "hq": "Tel Aviv, Israel",
     "founded": 2006,
     "size": "5000+",
     "description": "Wix.com Ltd. or simply Wix is an Israeli software company, publicly listed in the US, that provides cloud-based web development services. It offers tools for creating HTML5 websites for desktop and...",
@@ -1252,16 +2879,36 @@
       "Retail/E-commerce"
     ],
     "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.wix.com/positions",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "wix.com"
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "logo": "/api/logo?domain=webflow.com",
+    "website": "https://webflow.com/",
+    "hq": "San Francisco, California",
+    "founded": 2013,
+    "size": "501-1000",
+    "description": "Webflow, Inc. is an American company, based in San Francisco, that provides software as a service for website building and hosting. Their online visual editor platform allows users to design,...",
+    "stage": "private",
+    "domains": [
+      "Developer Tools"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://webflow.com/company/careers",
+    "ats": "greenhouse",
+    "atsSlug": "webflow",
+    "logoDomain": "webflow.com"
   },
   {
     "id": "tripadvisor",
     "name": "Tripadvisor",
-    "logo": "https://logo.clearbit.com/tripadvisor.com",
+    "logo": "/api/logo?domain=tripadvisor.com",
     "website": "https://www.tripadvisor.com/",
-    "hq": "Needham",
+    "hq": "Needham, Massachusetts",
     "founded": 2000,
     "size": "1001-5000",
     "description": "Tripadvisor is an American company that operates online travel agencies, comparison shopping websites, and mobile apps with user-generated content.",
@@ -1270,16 +2917,134 @@
       "Platforms/Websites"
     ],
     "sector": "Platforms/Websites",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.tripadvisor.com/",
+    "ats": "greenhouse",
+    "atsSlug": "tripadvisor",
+    "logoDomain": "tripadvisor.com"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "logo": "/api/logo?domain=canva.com",
+    "website": "https://www.canva.com/",
+    "hq": "Sydney, New South Wales",
+    "founded": 2013,
+    "size": "5000+",
+    "description": "Canva Pty Ltd. is an Australian multinational proprietary software company launched in 2013 based in Sydney, Australia. The platform provides a graphic design platform to create visual content for...",
+    "stage": "private",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://www.lifeatcanva.com/en/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "canva.com",
+    "jobCount": 0
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "logo": "/api/logo?domain=miro.com",
+    "website": "https://miro.com/",
+    "hq": "San Francisco, California",
+    "founded": 2011,
+    "size": "1001-5000",
+    "description": "Miro is a visual collaboration platform for whiteboarding, diagramming, product planning, workshops, and distributed teamwork.",
+    "stage": "private",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://miro.com/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "miro.com",
+    "jobCount": 0
+  },
+  {
+    "id": "loom",
+    "name": "Loom",
+    "logo": "/api/logo?domain=loom.com",
+    "website": "https://www.loom.com/",
+    "hq": "San Francisco, California",
+    "founded": 2015,
+    "size": "201-500",
+    "description": "Loom is a video messaging platform for recording, sharing, and managing asynchronous workplace videos.",
+    "stage": "public",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://www.atlassian.com/company/careers/all-jobs?team=&location=&search=Loom",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "loom.com"
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "logo": "/api/logo?domain=airtable.com",
+    "website": "https://www.airtable.com/",
+    "hq": "San Francisco, California",
+    "founded": 2012,
+    "size": "501-1000",
+    "description": "Airtable provides a low-code platform that combines databases, spreadsheets, workflows, and collaborative app building.",
+    "stage": "private",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://airtable.com/careers/roles",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "airtable.com"
+  },
+  {
+    "id": "asana",
+    "name": "Asana",
+    "logo": "/api/logo?domain=asana.com",
+    "website": "https://asana.com/",
+    "hq": "San Francisco, California",
+    "founded": 2011,
+    "size": "1001-5000",
+    "description": "Asana, Inc. is an American software company based in San Francisco whose flagship Asana service is a web and mobile \"work management\" platform designed to help teams organize, track, and manage...",
+    "stage": "public",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://asana.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "asana.com",
+    "jobCount": 0
+  },
+  {
+    "id": "monday-com",
+    "name": "Monday.com",
+    "logo": "/api/logo?domain=monday.com",
+    "website": "https://monday.com/",
+    "hq": "Tel Aviv, Israel",
+    "founded": 2012,
+    "size": "1001-5000",
+    "description": "Monday.com Ltd. is a global software company that develops a browser-based AI platform for managing work processes. The platform was launched in 2014 and in July 2019, the company raised $150...",
+    "stage": "public",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://monday.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "monday.com"
   },
   {
     "id": "hubspot",
     "name": "HubSpot",
-    "logo": "https://logo.clearbit.com/hubspot.com",
-    "website": "http://www.hubspot.com",
-    "hq": "Cambridge",
+    "logo": "/api/logo?domain=hubspot.com",
+    "website": "http://www.hubspot.com/",
+    "hq": "Cambridge, Massachusetts",
     "founded": 2006,
     "size": "5000+",
     "description": "HubSpot, Inc. is a US-based developer and marketer of software products for marketing, sales, and customer service. HubSpot was founded by Brian Halligan and Dharmesh Shah in 2006. The global...",
@@ -1289,34 +3054,76 @@
       "Cloud/Infrastructure"
     ],
     "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.hubspot.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "hubspot.com"
   },
   {
     "id": "zendesk",
     "name": "Zendesk",
-    "logo": "https://logo.clearbit.com/zendesk.com",
+    "logo": "/api/logo?domain=zendesk.com",
     "website": "https://www.zendesk.com/",
-    "hq": "San Francisco",
+    "hq": "San Francisco, California",
     "founded": 2007,
     "size": "1001-5000",
-    "description": "Zendesk, Inc. is an American company that provides software-as-a-service (SaaS) products related to customer support, sales, and other customer communications. The company was founded in Copenhagen,...",
-    "stage": "public",
+    "description": "Zendesk, Inc. is an American company that provides software-as-a-service (SaaS) products related to customer support, sales, and other customer communications. The company was founded in...",
+    "stage": "private",
     "domains": [
       "Software/SaaS"
     ],
     "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk",
+    "ats": "workday",
+    "atsSlug": "zendesk/zendesk",
+    "logoDomain": "zendesk.com"
+  },
+  {
+    "id": "twilio",
+    "name": "Twilio",
+    "logo": "/api/logo?domain=twilio.com",
+    "website": "http://www.twilio.com/",
+    "hq": "San Francisco, California",
+    "founded": 2008,
+    "size": "5000+",
+    "description": "Twilio Inc. is an American cloud communications company based in San Francisco, California, which provides programmable communication tools for making and receiving phone calls, sending and...",
+    "stage": "public",
+    "domains": [
+      "Software/SaaS",
+      "Developer Tools"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://job-boards.greenhouse.io/twilio",
+    "ats": "greenhouse",
+    "atsSlug": "twilio",
+    "logoDomain": "twilio.com"
+  },
+  {
+    "id": "okta",
+    "name": "Okta",
+    "logo": "/api/logo?domain=okta.com",
+    "website": "https://www.okta.com/",
+    "hq": "San Francisco, California",
+    "founded": 2009,
+    "size": "5000+",
+    "description": "Okta provides identity and access management software for workforce identity, customer identity, authentication, and security.",
+    "stage": "public",
+    "domains": [
+      "Cybersecurity",
+      "Software/SaaS"
+    ],
+    "sector": "Cybersecurity",
+    "careersUrl": "https://www.okta.com/company/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "okta.com"
   },
   {
     "id": "crowdstrike",
     "name": "CrowdStrike",
-    "logo": "https://logo.clearbit.com/crowdstrike.com",
+    "logo": "/api/logo?domain=crowdstrike.com",
     "website": "https://www.crowdstrike.com/",
-    "hq": "Austin",
+    "hq": "Austin, Texas",
     "founded": 2011,
     "size": "5000+",
     "description": "CrowdStrike Holdings, Inc. is an American cybersecurity technology company based in Austin, Texas. It provides endpoint security, threat intelligence, and cyberattack response services. The company...",
@@ -1325,16 +3132,37 @@
       "Cybersecurity"
     ],
     "sector": "Cybersecurity",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers",
+    "ats": "workday",
+    "atsSlug": "crowdstrike/crowdstrikecareers",
+    "logoDomain": "crowdstrike.com"
+  },
+  {
+    "id": "pagerduty",
+    "name": "PagerDuty",
+    "logo": "/api/logo?domain=pagerduty.com",
+    "website": "http://www.pagerduty.com/",
+    "hq": "San Francisco, California",
+    "founded": 2009,
+    "size": "1001-5000",
+    "description": "PagerDuty, Inc. is an American cloud computing company specializing in a SaaS incident management platform for IT operations departments.",
+    "stage": "public",
+    "domains": [
+      "Software/SaaS"
+    ],
+    "sector": "Software/SaaS",
+    "careersUrl": "https://careers.pagerduty.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "pagerduty.com",
+    "jobCount": 0
   },
   {
     "id": "atlassian",
     "name": "Atlassian",
-    "logo": "https://logo.clearbit.com/atlassian.com",
+    "logo": "/api/logo?domain=atlassian.com",
     "website": "https://www.atlassian.com/",
-    "hq": "341 George Street, Sydney",
+    "hq": "Sydney, New South Wales",
     "founded": 2002,
     "size": "5000+",
     "description": "Atlassian Corporation is an international proprietary software company that specialises in collaboration tools designed primarily for software development and project management. Founded in Sydney...",
@@ -1343,20 +3171,42 @@
       "Software/SaaS"
     ],
     "sector": "Software/SaaS",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.atlassian.com/company/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "atlassian.com",
+    "jobCount": 0
   },
   {
     "id": "jetbrains",
     "name": "JetBrains",
-    "logo": "https://logo.clearbit.com/jetbrains.com",
+    "logo": "/api/logo?domain=jetbrains.com",
     "website": "https://www.jetbrains.com/",
-    "hq": "Prague",
+    "hq": "Prague, Czech Republic",
     "founded": 2002,
     "size": "51-200",
     "description": "JetBrains s.r.o. is a global software development private limited company which makes tools for software developers and project managers. The company has its headquarters in Amsterdam, and has...",
-    "stage": "scaleup",
+    "stage": "private",
+    "domains": [
+      "Developer Tools",
+      "Software/SaaS"
+    ],
+    "sector": "Developer Tools",
+    "careersUrl": "https://job-boards.eu.greenhouse.io/jetbrains",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "jetbrains.com"
+  },
+  {
+    "id": "framer",
+    "name": "Framer",
+    "logo": "/api/logo?domain=framer.com",
+    "website": "https://www.framer.com/",
+    "hq": "Amsterdam, Netherlands",
+    "founded": 2014,
+    "size": "201-500",
+    "description": "Framer is a web design and publishing platform for building responsive websites, prototypes, and interactive product pages.",
+    "stage": "private",
     "domains": [
       "Developer Tools",
       "Software/SaaS"
@@ -1364,32 +3214,73 @@
     "sector": "Developer Tools",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "framer.com"
+  },
+  {
+    "id": "new-york-times",
+    "name": "New York Times",
+    "logo": "/api/logo?domain=nytco.com",
+    "website": "http://www.nytco.com/",
+    "hq": "New York, New York",
+    "founded": 1851,
+    "size": "5000+",
+    "description": "The New York Times Company is an American mass media corporation that publishes The New York Times and its associated publications such as The New York Times International Edition and other media...",
+    "stage": "public",
+    "domains": [
+      "Media/Entertainment"
+    ],
+    "sector": "Media/Entertainment",
+    "careersUrl": "https://www.nytco.com/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "nytco.com",
+    "jobCount": 0
+  },
+  {
+    "id": "the-athletic",
+    "name": "The Athletic",
+    "logo": "/api/logo?domain=nytimes.com",
+    "website": "https://www.nytimes.com/athletic/",
+    "hq": "San Francisco, California",
+    "founded": 2016,
+    "size": "501-1000",
+    "description": "The Athletic is a subscription sports journalism publication owned by The New York Times Company.",
+    "stage": "public",
+    "domains": [
+      "Media/Entertainment"
+    ],
+    "sector": "Media/Entertainment",
+    "careersUrl": "https://www.nytimes.com/athletic/careers/",
+    "ats": "lever",
+    "atsSlug": "theathletic",
+    "logoDomain": "nytimes.com"
   },
   {
     "id": "vox-media",
     "name": "Vox Media",
-    "logo": "https://logo.clearbit.com/voxmedia.com",
+    "logo": "/api/logo?domain=voxmedia.com",
     "website": "https://www.voxmedia.com/",
     "hq": "Washington, D.C.",
     "founded": 2011,
     "size": "501-1000",
     "description": "Vox Media, Inc. is an American mass media company founded in Washington, D.C. with operational headquarters in Lower Manhattan, New York City. The company was established in November, 2011 by CEO...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Media/Entertainment"
     ],
     "sector": "Media/Entertainment",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.voxmedia.com/jobs/",
+    "ats": "greenhouse",
+    "atsSlug": "voxmedia",
+    "logoDomain": "voxmedia.com"
   },
   {
     "id": "disney",
     "name": "Disney",
-    "logo": "https://logo.clearbit.com/thewaltdisneycompany.com",
+    "logo": "/api/logo?domain=thewaltdisneycompany.com",
     "website": "https://thewaltdisneycompany.com/",
-    "hq": "Burbank",
+    "hq": "Burbank, California",
     "founded": 1923,
     "size": "5000+",
     "description": "The Walt Disney Company, commonly and globally known as simply Disney, is an American multinational mass media and entertainment conglomerate headquartered at the Walt Disney Studios complex in...",
@@ -1398,16 +3289,56 @@
       "Media/Entertainment"
     ],
     "sector": "Media/Entertainment",
-    "careersUrl": null,
+    "careersUrl": "https://jobs.disneycareers.com/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "thewaltdisneycompany.com"
+  },
+  {
+    "id": "warner-bros",
+    "name": "Warner Bros",
+    "logo": "/api/logo?domain=warnerbros.com",
+    "website": "https://www.warnerbros.com/",
+    "hq": "Burbank, California",
+    "founded": 1923,
+    "size": "5000+",
+    "description": "Warner Bros. Entertainment Inc. (WBEI), also commonly known as simply Warner Bros., is an American multinational entertainment corporation and the flagship holder of the Warner Bros. brand owned by...",
+    "stage": "public",
+    "domains": [
+      "Media/Entertainment",
+      "Gaming"
+    ],
+    "sector": "Media/Entertainment",
+    "careersUrl": "https://careers.wbd.com/global/en",
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "warnerbros.com"
+  },
+  {
+    "id": "paramount",
+    "name": "Paramount",
+    "logo": "/api/logo?domain=paramount.com",
+    "website": "https://www.paramount.com/",
+    "hq": "New York, New York",
+    "founded": 1912,
+    "size": "5000+",
+    "description": "Paramount Pictures Corporation, commonly known as Paramount Pictures or simply Paramount, is an American film production and distribution company and the flagship namesake subsidiary of Paramount...",
+    "stage": "public",
+    "domains": [
+      "Media/Entertainment"
+    ],
+    "sector": "Media/Entertainment",
+    "careersUrl": "https://www.paramount.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "paramount.com"
   },
   {
     "id": "universal",
     "name": "Universal",
-    "logo": "https://logo.clearbit.com/universalmusic.com",
+    "logo": "/api/logo?domain=universalmusic.com",
     "website": "https://www.universalmusic.com/",
-    "hq": "Santa Monica",
+    "hq": "Universal City, California",
     "founded": 1934,
     "size": "5000+",
     "description": "Universal Music Group N.V. is a Dutch-American music corporation under Dutch law. UMG's corporate headquarters are located in Hilversum, Netherlands, and its operational headquarters are located in...",
@@ -1418,14 +3349,304 @@
     "sector": "Media/Entertainment",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "universalmusic.com"
+  },
+  {
+    "id": "espn",
+    "name": "ESPN",
+    "logo": "/api/logo?domain=espn.com",
+    "website": "https://www.espn.com/",
+    "hq": "Bristol, Connecticut",
+    "founded": 1979,
+    "size": "5000+",
+    "description": "ESPN, LLC, previously known as ESPN, Inc., is an American multinational sports media conglomerate founded by Bill Rasmussen on September 7, 1979 and currently majority-owned by the Walt Disney...",
+    "stage": "public",
+    "domains": [
+      "Media/Entertainment"
+    ],
+    "sector": "Media/Entertainment",
+    "careersUrl": "https://jobs.disneycareers.com/espn",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "espn.com"
+  },
+  {
+    "id": "genius-sports",
+    "name": "Genius Sports",
+    "logo": "/api/logo?domain=geniussports.com",
+    "website": "https://geniussports.com/",
+    "hq": "London, England",
+    "founded": 2001,
+    "size": "1001-5000",
+    "description": "Genius Sports is a sports data and technology company that provides data management, video streaming and integrity services to sports leagues, bookmakers and media companies.",
+    "stage": "public",
+    "domains": [
+      "Sports Tech"
+    ],
+    "sector": "Sports Tech",
+    "careersUrl": "https://www.geniussports.com/careers/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "geniussports.com",
+    "jobCount": 0
+  },
+  {
+    "id": "stats-perform",
+    "name": "Stats Perform",
+    "logo": "/api/logo?domain=stats.com",
+    "website": "http://www.stats.com/",
+    "hq": "London, England",
+    "founded": 2019,
+    "size": "1001-5000",
+    "description": "Stats Perform is a British sports AI company formed through the merger of Stats and Perform. The company is involved in sports data collection and predictive analysis for use across various sports...",
+    "stage": "private",
+    "domains": [
+      "Sports Tech"
+    ],
+    "sector": "Sports Tech",
+    "careersUrl": "https://statsperform.teamtailor.com/jobs",
+    "ats": "teamtailor",
+    "atsSlug": "statsperform",
+    "logoDomain": "stats.com"
+  },
+  {
+    "id": "draftkings",
+    "name": "DraftKings",
+    "logo": "/api/logo?domain=draftkings.com",
+    "website": "https://www.draftkings.com/",
+    "hq": "Boston, Massachusetts",
+    "founded": 2012,
+    "size": "5000+",
+    "description": "DraftKings is a digital sports entertainment and gaming company offering sports betting, fantasy sports, casino, and media products.",
+    "stage": "public",
+    "domains": [
+      "Sports Tech"
+    ],
+    "sector": "Sports Tech",
+    "careersUrl": "https://draftkings.wd1.myworkdayjobs.com/DraftKings",
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "draftkings.com"
+  },
+  {
+    "id": "fanduel",
+    "name": "FanDuel",
+    "logo": "/api/logo?domain=fanduel.com",
+    "website": "https://www.fanduel.com/",
+    "hq": "New York, New York",
+    "founded": 2009,
+    "size": "1001-5000",
+    "description": "FanDuel is a sports betting, fantasy sports, and online gaming company within Flutter Entertainment.",
+    "stage": "public",
+    "domains": [
+      "Sports Tech"
+    ],
+    "sector": "Sports Tech",
+    "careersUrl": "https://job-boards.greenhouse.io/fanduel",
+    "ats": "greenhouse",
+    "atsSlug": "fanduel",
+    "logoDomain": "fanduel.com"
+  },
+  {
+    "id": "epic-systems",
+    "name": "Epic Systems",
+    "logo": "/api/logo?domain=epic.com",
+    "website": "http://www.epic.com/",
+    "hq": "Verona, Wisconsin",
+    "founded": 1979,
+    "size": "5000+",
+    "description": "Epic Systems Corporation is an American privately held healthcare software company based in Verona, Wisconsin. Founded in 1979, it develops large-scale software systems for electronic health...",
+    "stage": "private",
+    "domains": [
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://careers.epic.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "epic.com",
+    "jobCount": 0
+  },
+  {
+    "id": "veeva-systems",
+    "name": "Veeva Systems",
+    "logo": "/api/logo?domain=veeva.com",
+    "website": "https://www.veeva.com/",
+    "hq": "Pleasanton, California",
+    "founded": 2007,
+    "size": "5000+",
+    "description": "Veeva Systems Inc., headquartered in Pleasanton, California, provides cloud computing software, data, and consulting services for the life sciences industry. Its products are used to track all...",
+    "stage": "public",
+    "domains": [
+      "Healthcare/Health Tech",
+      "Software/SaaS"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://careers.veeva.com/job-search-results",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "veeva.com"
+  },
+  {
+    "id": "doximity",
+    "name": "Doximity",
+    "logo": "/api/logo?domain=doximity.com",
+    "website": "https://www.doximity.com/",
+    "hq": "San Francisco, California",
+    "founded": 2010,
+    "size": "501-1000",
+    "description": "Doximity is a professional network and digital platform for clinicians, offering workflow, telehealth, hiring, and news tools.",
+    "stage": "public",
+    "domains": [
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://workat.doximity.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "doximity.com"
+  },
+  {
+    "id": "hims-and-hers",
+    "name": "Hims & Hers",
+    "logo": "/api/logo?domain=forhims.com",
+    "website": "https://www.forhims.com/",
+    "hq": "San Francisco, California",
+    "founded": 2017,
+    "size": "1001-5000",
+    "description": "Hims & Hers Health, Inc. is an American telehealth company established in 2017. The company provides prescription medications, over-the-counter medications, and personal care products.",
+    "stage": "public",
+    "domains": [
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://jobs.ashbyhq.com/hims-and-hers",
+    "ats": "ashby",
+    "atsSlug": "hims-and-hers",
+    "logoDomain": "forhims.com"
+  },
+  {
+    "id": "ro",
+    "name": "Ro",
+    "logo": "/api/logo?domain=ro.co",
+    "website": "https://ro.co/",
+    "hq": "New York, New York",
+    "founded": 2017,
+    "size": "501-1000",
+    "description": "Ro is a direct-to-patient healthcare company offering telehealth, pharmacy, diagnostics, and treatment programs.",
+    "stage": "private",
+    "domains": [
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://ro.co/careers/",
+    "ats": "lever",
+    "atsSlug": "ro",
+    "logoDomain": "ro.co"
+  },
+  {
+    "id": "oscar-health",
+    "name": "Oscar Health",
+    "logo": "/api/logo?domain=hioscar.com",
+    "website": "https://www.hioscar.com/",
+    "hq": "New York, New York",
+    "founded": 2012,
+    "size": "1001-5000",
+    "description": "Oscar Management Corporation, doing business as Oscar Health is an American for-profit health insurance company, founded in 2012 by Joshua Kushner, Kevin Nazemi and Mario Schlosser, and is...",
+    "stage": "public",
+    "domains": [
+      "Healthcare/Health Tech",
+      "Insurance"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://www.hioscar.com/careers/search",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "hioscar.com"
+  },
+  {
+    "id": "devoted-health",
+    "name": "Devoted Health",
+    "logo": "/api/logo?domain=devoted.com",
+    "website": "https://www.devoted.com/",
+    "hq": "Waltham, Massachusetts",
+    "founded": 2017,
+    "size": "1001-5000",
+    "description": "Devoted Health is a Medicare Advantage company that combines health plans, clinical care, and member support for older adults.",
+    "stage": "private",
+    "domains": [
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": null,
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "devoted.com"
+  },
+  {
+    "id": "noom",
+    "name": "Noom",
+    "logo": "/api/logo?domain=noom.com",
+    "website": "https://www.noom.com/",
+    "hq": "New York, New York",
+    "founded": 2008,
+    "size": "1001-5000",
+    "description": "Noom is an American privately held digital health company that provides weight management and behavioral health services through a subscription-based mobile application. Founded in 2008, the...",
+    "stage": "private",
+    "domains": [
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://www.noom.com/careers/job-listings/",
+    "ats": "greenhouse",
+    "atsSlug": "noomgrowth",
+    "logoDomain": "noom.com"
+  },
+  {
+    "id": "whoop",
+    "name": "Whoop",
+    "logo": "/api/logo?domain=whoop.com",
+    "website": "https://whoop.com/",
+    "hq": "Boston, Massachusetts",
+    "founded": 2012,
+    "size": "501-1000",
+    "description": "Whoop, Inc. is an American wearable technology company headquartered in Boston, Massachusetts. Its principal product is a health tracker that measures strain, recovery, and sleep. The device is...",
+    "stage": "private",
+    "domains": [
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://jobs.lever.co/whoop",
+    "ats": "lever",
+    "atsSlug": "whoop",
+    "logoDomain": "whoop.com"
+  },
+  {
+    "id": "oura",
+    "name": "Oura",
+    "logo": "/api/logo?domain=ouraring.com",
+    "website": "https://ouraring.com/",
+    "hq": "Oulu, Finland",
+    "founded": 2013,
+    "size": "501-1000",
+    "description": "Oura Health Ltd is a Finnish health technology company, known for the Oura Ring, a smart ring used to track sleep and physical activity. The company was founded in 2013 by Petteri Lahtela, Kari...",
+    "stage": "private",
+    "domains": [
+      "Healthcare/Health Tech"
+    ],
+    "sector": "Healthcare/Health Tech",
+    "careersUrl": "https://ouraring.com/careers",
+    "ats": "greenhouse",
+    "atsSlug": "oura",
+    "logoDomain": "ouraring.com"
   },
   {
     "id": "pfizer",
     "name": "Pfizer",
-    "logo": "https://logo.clearbit.com/pfizer.com",
+    "logo": "/api/logo?domain=pfizer.com",
     "website": "https://www.pfizer.com/",
-    "hq": "New York City",
+    "hq": "New York, New York",
     "founded": 1849,
     "size": "5000+",
     "description": "Pfizer Inc. is an American multinational pharmaceutical and biotechnology corporation headquartered at The Spiral in Manhattan, New York City. Founded in 1849 in New York by German entrepreneurs...",
@@ -1436,14 +3657,15 @@
     "sector": "Pharma/Biotech",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "pfizer.com"
   },
   {
     "id": "johnson-and-johnson",
     "name": "Johnson & Johnson",
-    "logo": "https://logo.clearbit.com/jnj.com",
-    "website": "https://www.jnj.com",
-    "hq": "New Brunswick",
+    "logo": "/api/logo?domain=jnj.com",
+    "website": "https://www.jnj.com/",
+    "hq": "New Brunswick, New Jersey",
     "founded": 1886,
     "size": "5000+",
     "description": "Johnson & Johnson (J&J) is an American multinational pharmaceutical, biotechnology, and medical technologies corporation headquartered in New Brunswick, New Jersey.",
@@ -1452,16 +3674,17 @@
       "Pharma/Biotech"
     ],
     "sector": "Pharma/Biotech",
-    "careersUrl": null,
+    "careersUrl": "https://www.careers.jnj.com/jobs",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "jnj.com"
   },
   {
     "id": "moderna",
     "name": "Moderna",
-    "logo": "https://logo.clearbit.com/modernatx.com",
+    "logo": "/api/logo?domain=modernatx.com",
     "website": "https://www.modernatx.com/",
-    "hq": "Cambridge",
+    "hq": "Cambridge, Massachusetts",
     "founded": 2010,
     "size": "5000+",
     "description": "Moderna, Inc. is an American pharmaceutical and biotechnology company based in Cambridge, Massachusetts, that focuses on RNA therapeutics, primarily mRNA vaccines. These vaccines use a copy of a...",
@@ -1472,14 +3695,15 @@
     "sector": "Pharma/Biotech",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "modernatx.com"
   },
   {
     "id": "astrazeneca",
     "name": "AstraZeneca",
-    "logo": "https://logo.clearbit.com/astrazeneca.com",
+    "logo": "/api/logo?domain=astrazeneca.com",
     "website": "http://www.astrazeneca.com/",
-    "hq": "Cambridge",
+    "hq": "Cambridge, England",
     "founded": 1913,
     "size": "5000+",
     "description": "AstraZeneca plc (AZ) is a Swedish–British multinational pharmaceutical and biotechnology company with its headquarters at the Cambridge Biomedical Campus in Cambridge, UK. It has a portfolio of...",
@@ -1488,34 +3712,36 @@
       "Pharma/Biotech"
     ],
     "sector": "Pharma/Biotech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.astrazeneca.com/search-jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "astrazeneca.com"
   },
   {
     "id": "merck",
     "name": "Merck",
-    "logo": "https://logo.clearbit.com/merckgroup.com",
-    "website": "http://www.merckgroup.com",
-    "hq": "Darmstadt",
+    "logo": "/api/logo?domain=merckgroup.com",
+    "website": "http://www.merckgroup.com/",
+    "hq": "Rahway, New Jersey",
     "founded": 1668,
     "size": "5000+",
-    "description": "The Merck Group, branded and commonly known as Merck, is a German multinational science and technology company headquartered in Darmstadt, with about 60,000 employees and a presence in 66 countries....",
+    "description": "The Merck Group, branded and commonly known as Merck, is a German multinational science and technology company headquartered in Darmstadt, with about 60,000 employees and a presence in 66...",
     "stage": "public",
     "domains": [
       "Pharma/Biotech"
     ],
     "sector": "Pharma/Biotech",
-    "careersUrl": null,
+    "careersUrl": "https://careers.emdgroup.com/us/en",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "merckgroup.com"
   },
   {
     "id": "abbott",
     "name": "Abbott",
-    "logo": "https://logo.clearbit.com/abbott.com",
-    "website": "https://abbott.com",
-    "hq": "North Chicago",
+    "logo": "/api/logo?domain=abbott.com",
+    "website": "https://abbott.com/",
+    "hq": "North Chicago, Illinois",
     "founded": 1888,
     "size": "5000+",
     "description": "Abbott Laboratories, commonly known as Abbott, is an American multinational medical devices and health care company with headquarters in Abbott Park, Illinois. The company produces pharmaceuticals...",
@@ -1526,14 +3752,15 @@
     "sector": "Healthcare/Health Tech",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "abbott.com"
   },
   {
     "id": "medtronic",
     "name": "Medtronic",
-    "logo": "https://logo.clearbit.com/medtronic.com",
+    "logo": "/api/logo?domain=medtronic.com",
     "website": "https://www.medtronic.com/",
-    "hq": "Ireland",
+    "hq": "Dublin, Ireland",
     "founded": 1949,
     "size": "5000+",
     "description": "Medtronic plc is an American-Irish medical device company. The company's legal and executive headquarters are in Ireland, while its operational headquarters are in Minneapolis, Minnesota. Medtronic...",
@@ -1544,14 +3771,15 @@
     "sector": "Healthcare/Health Tech",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "medtronic.com"
   },
   {
     "id": "illumina",
     "name": "Illumina",
-    "logo": "https://logo.clearbit.com/illumina.com",
+    "logo": "/api/logo?domain=illumina.com",
     "website": "https://www.illumina.com/",
-    "hq": "San Diego",
+    "hq": "San Diego, California",
     "founded": 1998,
     "size": "5000+",
     "description": "Illumina, Inc. is an American biotechnology company, headquartered in San Diego, California. Incorporated on April 1, 1998, Illumina develops, manufactures, and markets integrated systems for the...",
@@ -1562,50 +3790,91 @@
     "sector": "Pharma/Biotech",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "illumina.com"
   },
   {
     "id": "genentech",
     "name": "Genentech",
-    "logo": "https://logo.clearbit.com/gene.com",
+    "logo": "/api/logo?domain=gene.com",
     "website": "http://www.gene.com/",
-    "hq": "South San Francisco",
+    "hq": "South San Francisco, California",
     "founded": 1976,
     "size": "5000+",
     "description": "Genentech, Inc. is an American biotechnology corporation headquartered in South San Francisco, California. It operates as an independent subsidiary of holding company Roche. Genentech Research and...",
-    "stage": "scaleup",
+    "stage": "public",
     "domains": [
       "Pharma/Biotech"
     ],
     "sector": "Pharma/Biotech",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE",
+    "ats": "workday",
+    "atsSlug": "roche/ROG-A2O-GENE",
+    "logoDomain": "gene.com"
   },
   {
-    "id": "state-farm",
-    "name": "State Farm",
-    "logo": "https://logo.clearbit.com/statefarm.com",
-    "website": "https://www.statefarm.com/",
-    "hq": "Bloomington",
-    "founded": 1922,
-    "size": "5000+",
-    "description": "State Farm Insurance is a group of mutual insurance companies throughout the United States with corporate headquarters in Bloomington, Illinois. Founded in 1922, it is the largest property, casualty...",
-    "stage": "scaleup",
+    "id": "lemonade",
+    "name": "Lemonade",
+    "logo": "/api/logo?domain=lemonade.com",
+    "website": "https://www.lemonade.com/",
+    "hq": "New York, New York",
+    "founded": 2015,
+    "size": "1001-5000",
+    "description": "Lemonade is an insurance technology company offering renters, homeowners, car, pet, and life insurance products.",
+    "stage": "public",
     "domains": [
       "Insurance"
     ],
     "sector": "Insurance",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "lemonade.com"
+  },
+  {
+    "id": "allstate",
+    "name": "Allstate",
+    "logo": "/api/logo?domain=allstate.com",
+    "website": "https://www.allstate.com/",
+    "hq": "Northbrook, Illinois",
+    "founded": 1931,
+    "size": "5000+",
+    "description": "The Allstate Corporation is an American insurance company, headquartered in Glenview, Illinois since 2022. Founded in 1931 as part of Sears, Roebuck and Co., it was spun off in 1993, but was still...",
+    "stage": "public",
+    "domains": [
+      "Insurance"
+    ],
+    "sector": "Insurance",
+    "careersUrl": "https://www.allstatecorporation.com/careers.aspx",
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "allstate.com"
+  },
+  {
+    "id": "state-farm",
+    "name": "State Farm",
+    "logo": "/api/logo?domain=statefarm.com",
+    "website": "https://www.statefarm.com/",
+    "hq": "Bloomington, Illinois",
+    "founded": 1922,
+    "size": "5000+",
+    "description": "State Farm Insurance is a group of mutual insurance companies throughout the United States with corporate headquarters in Bloomington, Illinois. Founded in 1922, it is the largest property,...",
+    "stage": "private",
+    "domains": [
+      "Insurance"
+    ],
+    "sector": "Insurance",
+    "careersUrl": "https://www.statefarm.com/careers",
+    "ats": "icims",
+    "atsSlug": "11308",
+    "logoDomain": "statefarm.com"
   },
   {
     "id": "progressive",
     "name": "Progressive",
-    "logo": "https://logo.clearbit.com/progressive.com",
+    "logo": "/api/logo?domain=progressive.com",
     "website": "https://www.progressive.com/",
-    "hq": "Mayfield",
+    "hq": "Mayfield Village, Ohio",
     "founded": 1937,
     "size": "5000+",
     "description": "The Progressive Corporation is an American insurance company. Progressive is currently the #2 auto insurer in the United States behind State Farm. The company was co-founded in 1937 by Jack Green...",
@@ -1614,37 +3883,78 @@
       "Insurance"
     ],
     "sector": "Insurance",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.progressive.com/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "progressive.com",
+    "jobCount": 0
+  },
+  {
+    "id": "geico",
+    "name": "Geico",
+    "logo": "/api/logo?domain=geico.com",
+    "website": "https://www.geico.com/",
+    "hq": "Chevy Chase, Maryland",
+    "founded": 1936,
+    "size": "5000+",
+    "description": "The Government Employees Insurance Company is an American vehicle insurance company headquartered in Bethesda, Maryland. It is the third largest auto insurer in the United States, after State Farm...",
+    "stage": "public",
+    "domains": [
+      "Insurance"
+    ],
+    "sector": "Insurance",
+    "careersUrl": "https://geico.wd1.myworkdayjobs.com/External",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "geico.com"
   },
   {
     "id": "waymo",
     "name": "Waymo",
-    "logo": "https://logo.clearbit.com/waymo.com",
+    "logo": "/api/logo?domain=waymo.com",
     "website": "https://waymo.com/",
-    "hq": "Mountain View",
+    "hq": "Mountain View, California",
     "founded": 2016,
     "size": "1001-5000",
     "description": "Waymo LLC is an American autonomous driving technology company headquartered in Mountain View, California. It is a subsidiary of Alphabet Inc., Google's parent company. As of March 2026, Waymo...",
-    "stage": "scaleup",
+    "stage": "public",
     "domains": [
       "Transportation/Automotive"
     ],
     "sector": "Transportation/Automotive",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://careers.withwaymo.com/jobs/search",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "waymo.com"
+  },
+  {
+    "id": "rivian",
+    "name": "Rivian",
+    "logo": "/api/logo?domain=rivian.com",
+    "website": "https://rivian.com/",
+    "hq": "Detroit, Michigan",
+    "founded": 2009,
+    "size": "5000+",
+    "description": "Rivian Automotive, Inc., is an American electric vehicle manufacturer and automotive technology company founded in 2009. It produces an electric sport utility vehicle (SUV), a pickup truck on a...",
+    "stage": "public",
+    "domains": [
+      "Transportation/Automotive"
+    ],
+    "sector": "Transportation/Automotive",
+    "careersUrl": "https://careers.rivian.com/careers-home/",
+    "ats": "icims",
+    "atsSlug": "13315",
+    "logoDomain": "rivian.com"
   },
   {
     "id": "tesla",
     "name": "Tesla",
-    "logo": "https://logo.clearbit.com/tesla.com",
+    "logo": "/api/logo?domain=tesla.com",
     "website": "https://www.tesla.com/",
-    "hq": "Palo Alto",
+    "hq": "Austin, Texas",
     "founded": 2003,
     "size": "5000+",
-    "description": "Tesla, Inc. is an American multinational automotive and clean energy company. Headquartered in Austin, Texas, it designs, manufactures, and sells battery electric vehicles (BEVs), stationary battery...",
+    "description": "Tesla, Inc. is an American multinational automotive and clean energy company. Headquartered in Austin, Texas, it designs, manufactures, and sells battery electric vehicles (BEVs), stationary...",
     "stage": "public",
     "domains": [
       "Transportation/Automotive"
@@ -1652,14 +3962,15 @@
     "sector": "Transportation/Automotive",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "tesla.com"
   },
   {
     "id": "ford",
     "name": "Ford",
-    "logo": "https://logo.clearbit.com/ford.com",
-    "website": "https://www.ford.com",
-    "hq": "Dearborn",
+    "logo": "/api/logo?domain=ford.com",
+    "website": "https://www.ford.com/",
+    "hq": "Dearborn, Michigan",
     "founded": 1903,
     "size": "5000+",
     "description": "The Ford Motor Company is an American multinational automobile manufacturer headquartered in Dearborn, Michigan, United States. It was founded by Henry Ford and incorporated on June 16, 1903. The...",
@@ -1668,16 +3979,17 @@
       "Transportation/Automotive"
     ],
     "sector": "Transportation/Automotive",
-    "careersUrl": null,
+    "careersUrl": "https://www.careers.ford.com/",
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "ford.com"
   },
   {
     "id": "general-motors",
     "name": "General Motors",
-    "logo": "https://logo.clearbit.com/gm.com",
+    "logo": "/api/logo?domain=gm.com",
     "website": "https://www.gm.com/",
-    "hq": "Detroit",
+    "hq": "Detroit, Michigan",
     "founded": 1908,
     "size": "5000+",
     "description": "General Motors Company (GM) is an American multinational automotive manufacturing company headquartered in Detroit, Michigan, United States. The company is most known for owning and manufacturing...",
@@ -1686,35 +3998,114 @@
       "Transportation/Automotive"
     ],
     "sector": "Transportation/Automotive",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "gm.com"
+  },
+  {
+    "id": "toyota-research-institute",
+    "name": "Toyota Research Institute",
+    "logo": "/api/logo?domain=tri.global",
+    "website": "https://www.tri.global/",
+    "hq": "Los Altos, California",
+    "founded": 2015,
+    "size": "501-1000",
+    "description": "Toyota Research Institute develops robotics, automated driving, machine learning, materials discovery, and human-centered AI research for Toyota.",
+    "stage": "public",
+    "domains": [
+      "Transportation/Automotive",
+      "AI/ML"
+    ],
+    "sector": "Transportation/Automotive",
+    "careersUrl": "https://jobs.lever.co/tri",
+    "ats": "lever",
+    "atsSlug": "tri",
+    "logoDomain": "tri.global"
+  },
+  {
+    "id": "snowflake",
+    "name": "Snowflake",
+    "logo": "/api/logo?domain=snowflake.com",
+    "website": "https://www.snowflake.com/",
+    "hq": "Bozeman, Montana",
+    "founded": 2012,
+    "size": "5000+",
+    "description": "Snowflake is a cloud data platform company providing data warehousing, data lakes, analytics, sharing, and AI data services.",
+    "stage": "public",
+    "domains": [
+      "Cloud/Infrastructure"
+    ],
+    "sector": "Cloud/Infrastructure",
+    "careersUrl": "https://careers.snowflake.com/us/en",
+    "ats": "ashby",
+    "atsSlug": "snowflake",
+    "logoDomain": "snowflake.com"
   },
   {
     "id": "databricks",
     "name": "Databricks",
-    "logo": "https://logo.clearbit.com/databricks.com",
+    "logo": "/api/logo?domain=databricks.com",
     "website": "http://databricks.com/",
-    "hq": "San Francisco",
+    "hq": "San Francisco, California",
     "founded": 2013,
     "size": "1001-5000",
     "description": "Databricks, Inc. is an American software company based in San Francisco. It was founded in 2013 by the original creators of Apache Spark. It offers a cloud-based platform for data analytics and...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Cloud/Infrastructure",
       "Software/SaaS"
     ],
     "sector": "Cloud/Infrastructure",
+    "careersUrl": "https://www.databricks.com/company/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "databricks.com"
+  },
+  {
+    "id": "hashicorp",
+    "name": "HashiCorp",
+    "logo": "/api/logo?domain=hashicorp.com",
+    "website": "https://hashicorp.com/",
+    "hq": "San Francisco, California",
+    "founded": 2012,
+    "size": "1001-5000",
+    "description": "HashiCorp, Inc. is an American software company and subsidiary of IBM based in San Francisco, California. HashiCorp provides tools and products that enable developers, operators and security...",
+    "stage": "public",
+    "domains": [
+      "Cloud/Infrastructure"
+    ],
+    "sector": "Cloud/Infrastructure",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "hashicorp.com"
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana",
+    "logo": "/api/logo?domain=grafana.com",
+    "website": "https://grafana.com/",
+    "hq": "New York, New York",
+    "founded": 2014,
+    "size": "1001-5000",
+    "description": "Grafana is an open-source analytics and visualization web application. It connects to time series databases and other data sources, allowing users to build dashboards that display metrics, logs,...",
+    "stage": "private",
+    "domains": [
+      "Cloud/Infrastructure"
+    ],
+    "sector": "Cloud/Infrastructure",
+    "careersUrl": "https://grafana.com/careers/",
+    "ats": "greenhouse",
+    "atsSlug": "grafanalabs",
+    "logoDomain": "grafana.com"
   },
   {
     "id": "palo-alto-networks",
     "name": "Palo Alto Networks",
-    "logo": "https://logo.clearbit.com/paloaltonetworks.com",
-    "website": "https://www.paloaltonetworks.com",
-    "hq": "Santa Clara",
+    "logo": "/api/logo?domain=paloaltonetworks.com",
+    "website": "https://www.paloaltonetworks.com/",
+    "hq": "Santa Clara, California",
     "founded": 2005,
     "size": "5000+",
     "description": "Palo Alto Networks, Inc. is an American multinational cybersecurity company with headquarters in Santa Clara, California. The core product is a platform that includes advanced firewalls and...",
@@ -1725,42 +4116,219 @@
     "sector": "Cybersecurity",
     "careersUrl": null,
     "ats": null,
-    "atsSlug": null
+    "atsSlug": null,
+    "logoDomain": "paloaltonetworks.com"
+  },
+  {
+    "id": "sentinelone",
+    "name": "SentinelOne",
+    "logo": "/api/logo?domain=sentinelone.com",
+    "website": "http://www.sentinelone.com/",
+    "hq": "Mountain View, California",
+    "founded": 2013,
+    "size": "1001-5000",
+    "description": "SentinelOne, Inc. is an American cybersecurity company listed on NYSE based in Mountain View, California. The company was founded in 2013 by Tomer Weingarten, Almog Cohen and Ehud (\"Udi\") Shamir....",
+    "stage": "public",
+    "domains": [
+      "Cybersecurity"
+    ],
+    "sector": "Cybersecurity",
+    "careersUrl": "https://www.sentinelone.com/jobs",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "sentinelone.com",
+    "jobCount": 0
+  },
+  {
+    "id": "wiz",
+    "name": "Wiz",
+    "logo": "/api/logo?domain=wiz.io",
+    "website": "https://www.wiz.io/",
+    "hq": "New York, New York",
+    "founded": 2020,
+    "size": "1001-5000",
+    "description": "Wiz provides cloud security software for finding, prioritizing, and reducing risks across cloud environments.",
+    "stage": "startup",
+    "domains": [
+      "Cybersecurity",
+      "Cloud/Infrastructure"
+    ],
+    "sector": "Cybersecurity",
+    "careersUrl": null,
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "wiz.io"
+  },
+  {
+    "id": "coursera",
+    "name": "Coursera",
+    "logo": "/api/logo?domain=coursera.org",
+    "website": "https://www.coursera.org/",
+    "hq": "Mountain View, California",
+    "founded": 2012,
+    "size": "1001-5000",
+    "description": "Coursera Inc. is an American for-profit online learning platform, originally known for offering massive open online courses (MOOCs). It was founded in 2012 by Stanford University computer science...",
+    "stage": "public",
+    "domains": [
+      "Edtech"
+    ],
+    "sector": "Edtech",
+    "careersUrl": "https://careers.coursera.com/jobs/search",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "coursera.org"
+  },
+  {
+    "id": "chegg",
+    "name": "Chegg",
+    "logo": "/api/logo?domain=chegg.com",
+    "website": "http://www.chegg.com/",
+    "hq": "Santa Clara, California",
+    "founded": 2005,
+    "size": "1001-5000",
+    "description": "Chegg, Inc., is an American educational technology company based in Santa Clara, California. It provides homework help, digital and physical textbook rentals, textbooks, online tutoring, and other...",
+    "stage": "public",
+    "domains": [
+      "Edtech"
+    ],
+    "sector": "Edtech",
+    "careersUrl": null,
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "chegg.com"
+  },
+  {
+    "id": "khan-academy",
+    "name": "Khan Academy",
+    "logo": "/api/logo?domain=khanacademy.org",
+    "website": "https://www.khanacademy.org/",
+    "hq": "Mountain View, California",
+    "founded": 2008,
+    "size": "501-1000",
+    "description": "Khan Academy is a nonprofit education platform offering free online lessons, exercises, and learning tools.",
+    "stage": "private",
+    "domains": [
+      "Edtech"
+    ],
+    "sector": "Edtech",
+    "careersUrl": "https://job-boards.greenhouse.io/khanacademy",
+    "ats": "greenhouse",
+    "atsSlug": "khanacademy",
+    "logoDomain": "khanacademy.org"
+  },
+  {
+    "id": "quizlet",
+    "name": "Quizlet",
+    "logo": "/api/logo?domain=quizlet.com",
+    "website": "http://quizlet.com/",
+    "hq": "San Francisco, California",
+    "founded": 2007,
+    "size": "201-500",
+    "description": "Quizlet is a multi-national American education technology company that provides digital study tools, including flashcards, practice quizzes, and collaborative learning games. The service was...",
+    "stage": "private",
+    "domains": [
+      "Edtech"
+    ],
+    "sector": "Edtech",
+    "careersUrl": null,
+    "ats": null,
+    "atsSlug": null,
+    "logoDomain": "quizlet.com"
+  },
+  {
+    "id": "commonwealth-fusion-systems",
+    "name": "Commonwealth Fusion Systems",
+    "logo": "/api/logo?domain=cfs.energy",
+    "website": "https://cfs.energy/",
+    "hq": "Cambridge, Massachusetts",
+    "founded": 2018,
+    "size": "501-1000",
+    "description": "Commonwealth Fusion Systems (CFS) is an American fusion power company founded in 2018 in Cambridge, Massachusetts, after a spin-off from the Massachusetts Institute of Technology (MIT). Its stated...",
+    "stage": "private",
+    "domains": [
+      "Climate/Energy"
+    ],
+    "sector": "Climate/Energy",
+    "careersUrl": "https://cfs.energy/careers/",
+    "ats": "lever",
+    "atsSlug": "cfsenergy",
+    "logoDomain": "cfs.energy"
+  },
+  {
+    "id": "arcadia",
+    "name": "Arcadia",
+    "logo": "/api/logo?domain=arcadia.com",
+    "website": "https://arcadia.com/",
+    "hq": "Washington, D.C.",
+    "founded": 2014,
+    "size": "201-500",
+    "description": "Arcadia is a climate technology company providing energy data, utility data APIs, and community solar products.",
+    "stage": "private",
+    "domains": [
+      "Climate/Energy"
+    ],
+    "sector": "Climate/Energy",
+    "careersUrl": "https://job-boards.greenhouse.io/arcadiacareers",
+    "ats": "greenhouse",
+    "atsSlug": "arcadiacareers",
+    "logoDomain": "arcadia.com"
   },
   {
     "id": "spacex",
     "name": "SpaceX",
-    "logo": "https://logo.clearbit.com/spacex.com",
-    "website": "https://spacex.com",
-    "hq": "Hawthorne",
+    "logo": "/api/logo?domain=spacex.com",
+    "website": "https://spacex.com/",
+    "hq": "Hawthorne, California",
     "founded": 2002,
     "size": "5000+",
     "description": "Space Exploration Technologies Corporation, doing business as SpaceX, is a private American aerospace and artificial intelligence company headquartered at the Starbase development site in Starbase,...",
-    "stage": "scaleup",
+    "stage": "private",
     "domains": [
       "Space"
     ],
     "sector": "Space",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://www.spacex.com/careers",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "spacex.com"
+  },
+  {
+    "id": "rocket-lab",
+    "name": "Rocket Lab",
+    "logo": "/api/logo?domain=rocketlabusa.com",
+    "website": "https://www.rocketlabusa.com/",
+    "hq": "Long Beach, California",
+    "founded": 2006,
+    "size": "1001-5000",
+    "description": "Rocket Lab Corporation is a publicly traded aerospace manufacturer and launch service provider. Its Electron orbital rocket launches small satellites and has successfully completed over 75 missions...",
+    "stage": "public",
+    "domains": [
+      "Space",
+      "Defense"
+    ],
+    "sector": "Space",
+    "careersUrl": "https://rocketlabcorp.com/careers/positions/",
+    "ats": "custom",
+    "atsSlug": null,
+    "logoDomain": "rocketlabusa.com"
   },
   {
     "id": "planet-labs",
     "name": "Planet Labs",
-    "logo": "https://logo.clearbit.com/planet-labs.com",
+    "logo": "/api/logo?domain=planet-labs.com",
     "website": "http://planet-labs.com/",
-    "hq": "San Francisco",
+    "hq": "San Francisco, California",
     "founded": 2010,
     "size": "501-1000",
-    "description": "Planet Labs PBC, known as \"Planet.\", is a publicly traded American Earth imaging company based in San Francisco, California. Their goal is to image the entirety of the Earth daily to monitor changes...",
+    "description": "Planet Labs PBC, known as \"Planet.\", is a publicly traded American Earth imaging company based in San Francisco, California. Their goal is to image the entirety of the Earth daily to monitor...",
     "stage": "public",
     "domains": [
       "Space"
     ],
     "sector": "Space",
-    "careersUrl": null,
-    "ats": null,
-    "atsSlug": null
+    "careersUrl": "https://job-boards.greenhouse.io/planetlabs",
+    "ats": "greenhouse",
+    "atsSlug": "planetlabs",
+    "logoDomain": "planet-labs.com"
   }
 ]
